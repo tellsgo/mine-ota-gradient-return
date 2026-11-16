@@ -1,0 +1,7316 @@
+[
+ {
+  "cell": {
+   "name": "E1_s-10_d0.0",
+   "block": "E1",
+   "snr_ul": 10,
+   "snr_dl": -10,
+   "d": 0.0,
+   "spectrum": "iso"
+  },
+  "ota_cfg": {
+   "f": 1.0,
+   "lr": 0.03,
+   "npp": 0
+  },
+  "dig_cfg": {
+   "B": 2,
+   "Np": 4,
+   "f": 0.0625,
+   "lr": 0.03
+  },
+  "rho_eff": [
+   1.0,
+   0.0
+  ],
+  "T": {
+   "ce_ota": 0.4846102349496016,
+   "ce_dig": 0.5880527463977063,
+   "ce_none": 0.5331246040460211,
+   "delta": -0.10344251144810482,
+   "ci": [
+    -0.1124350752545646,
+    -0.09435750029650865
+   ],
+   "class": "ota",
+   "none_noninferior": false,
+   "acc_ota": 0.881072998046875,
+   "acc_dig": 0.8493423461914062,
+   "acc_none": 0.8290214538574219,
+   "ref_dig_grad_best_ce": 1.2353779658951103
+  },
+  "4T": {
+   "ce_ota": 0.36267258445237205,
+   "ce_dig": 0.4593317746104871,
+   "ce_none": 0.431227850364698,
+   "delta": -0.09665919015811494,
+   "ci": [
+    -0.11072934203857845,
+    -0.08330265704248296
+   ],
+   "class": "ota",
+   "none_noninferior": false,
+   "acc_ota": 0.8841667175292969,
+   "acc_dig": 0.8501358032226562,
+   "acc_none": 0.83990478515625,
+   "ref_dig_grad_best_ce": 0.5713561475367623
+  },
+  "uses_ota_to_dig_T": 19119.524007492,
+  "uses_ratio_dig_over_ota": 1.7138501976911054,
+  "ledger": {
+   "ota": {
+    "per_update_uses": 319.06060177135055,
+    "per_update_bits": 16,
+    "once_uses": 0,
+    "updates_at_T": 102
+   },
+   "dig_seed": {
+    "per_update_uses": 388.2424070854022,
+    "per_update_bits": 64,
+    "once_uses": 0,
+    "updates_at_T": 84
+   },
+   "none": {
+    "per_update_uses": 128,
+    "per_update_bits": 0,
+    "once_uses": 0,
+    "updates_at_T": 256
+   }
+  }
+ },
+ {
+  "cell": {
+   "name": "E1_s-10_d0.1",
+   "block": "E1",
+   "snr_ul": 10,
+   "snr_dl": -10,
+   "d": 0.1,
+   "spectrum": "iso"
+  },
+  "ota_cfg": {
+   "f": 1.0,
+   "lr": 0.03,
+   "npp": 0
+  },
+  "dig_cfg": {
+   "B": 2,
+   "Np": 4,
+   "f": 0.0625,
+   "lr": 0.03
+  },
+  "rho_eff": [
+   0.9037126420924663,
+   1.3877787807814457e-17
+  ],
+  "T": {
+   "ce_ota": 0.4935942663057962,
+   "ce_dig": 0.5880527463977063,
+   "ce_none": 0.5331246040460211,
+   "delta": -0.09445848009191016,
+   "ci": [
+    -0.10404305768973855,
+    -0.08466432168374766
+   ],
+   "class": "ota",
+   "none_noninferior": false,
+   "acc_ota": 0.8770408630371094,
+   "acc_dig": 0.8493423461914062,
+   "acc_none": 0.8290214538574219,
+   "ref_dig_grad_best_ce": 1.2353779658951103
+  },
+  "4T": {
+   "ce_ota": 0.37199145583462234,
+   "ce_dig": 0.4593317746104871,
+   "ce_none": 0.431227850364698,
+   "delta": -0.0873403187758647,
+   "ci": [
+    -0.10232989251219862,
+    -0.07343724092627629
+   ],
+   "class": "ota",
+   "none_noninferior": false,
+   "acc_ota": 0.8810195922851562,
+   "acc_dig": 0.8501358032226562,
+   "acc_none": 0.83990478515625,
+   "ref_dig_grad_best_ce": 0.5713561475367623
+  },
+  "uses_ota_to_dig_T": 19867.802073123912,
+  "uses_ratio_dig_over_ota": 1.6493017133650016,
+  "ledger": {
+   "ota": {
+    "per_update_uses": 319.06060177135055,
+    "per_update_bits": 16,
+    "once_uses": 0,
+    "updates_at_T": 102
+   },
+   "dig_seed": {
+    "per_update_uses": 388.2424070854022,
+    "per_update_bits": 64,
+    "once_uses": 0,
+    "updates_at_T": 84
+   },
+   "none": {
+    "per_update_uses": 128,
+    "per_update_bits": 0,
+    "once_uses": 0,
+    "updates_at_T": 256
+   }
+  }
+ },
+ {
+  "cell": {
+   "name": "E1_s-10_d0.2",
+   "block": "E1",
+   "snr_ul": 10,
+   "snr_dl": -10,
+   "d": 0.2,
+   "spectrum": "iso"
+  },
+  "ota_cfg": {
+   "f": 0.25,
+   "lr": 0.01,
+   "npp": 0
+  },
+  "dig_cfg": {
+   "B": 2,
+   "Np": 4,
+   "f": 0.0625,
+   "lr": 0.03
+  },
+  "rho_eff": [
+   0.642511836577573,
+   2.7755575615628914e-17
+  ],
+  "T": {
+   "ce_ota": 0.5338221775151675,
+   "ce_dig": 0.5880527463977063,
+   "ce_none": 0.5331246040460211,
+   "delta": -0.05423056888253895,
+   "ci": [
+    -0.0655113784136596,
+    -0.04300126008964674
+   ],
+   "class": "ota",
+   "none_noninferior": true,
+   "acc_ota": 0.8520469665527344,
+   "acc_dig": 0.8493423461914062,
+   "acc_none": 0.8290214538574219,
+   "ref_dig_grad_best_ce": 1.2353779658951103
+  },
+  "4T": {
+   "ce_ota": 0.3550979247431127,
+   "ce_dig": 0.4593317746104871,
+   "ce_none": 0.431227850364698,
+   "delta": -0.10423384986737433,
+   "ci": [
+    -0.1200463355487629,
+    -0.08849544243376739
+   ],
+   "class": "ota",
+   "none_noninferior": false,
+   "acc_ota": 0.8827667236328125,
+   "acc_dig": 0.8501358032226562,
+   "acc_none": 0.83990478515625,
+   "ref_dig_grad_best_ce": 0.5713561475367623
+  },
+  "uses_ota_to_dig_T": 25307.086144847977,
+  "uses_ratio_dig_over_ota": 1.2948152075844939,
+  "ledger": {
+   "ota": {
+    "per_update_uses": 223.06060177135055,
+    "per_update_bits": 16,
+    "once_uses": 0,
+    "updates_at_T": 146
+   },
+   "dig_seed": {
+    "per_update_uses": 388.2424070854022,
+    "per_update_bits": 64,
+    "once_uses": 0,
+    "updates_at_T": 84
+   },
+   "none": {
+    "per_update_uses": 128,
+    "per_update_bits": 0,
+    "once_uses": 0,
+    "updates_at_T": 256
+   }
+  }
+ },
+ {
+  "cell": {
+   "name": "E1_s-10_d0.3",
+   "block": "E1",
+   "snr_ul": 10,
+   "snr_dl": -10,
+   "d": 0.3,
+   "spectrum": "iso"
+  },
+  "ota_cfg": {
+   "f": 0.25,
+   "lr": 0.01,
+   "npp": 0
+  },
+  "dig_cfg": {
+   "B": 2,
+   "Np": 4,
+   "f": 0.0625,
+   "lr": 0.03
+  },
+  "rho_eff": [
+   0.29056421408912425,
+   2.7755575615628914e-17
+  ],
+  "T": {
+   "ce_ota": 0.5828955651717428,
+   "ce_dig": 0.5880527463977063,
+   "ce_none": 0.5331246040460211,
+   "delta": -0.0051571812259635814,
+   "ci": [
+    -0.019238047674698278,
+    0.009554043784426121
+   ],
+   "class": "tie",
+   "none_noninferior": true,
+   "acc_ota": 0.8308563232421875,
+   "acc_dig": 0.8493423461914062,
+   "acc_none": 0.8290214538574219,
+   "ref_dig_grad_best_ce": 1.2353779658951103
+  },
+  "4T": {
+   "ce_ota": 0.408835149939639,
+   "ce_dig": 0.4593317746104871,
+   "ce_none": 0.431227850364698,
+   "delta": -0.05049662467084806,
+   "ci": [
+    -0.0664181751210352,
+    -0.03431405463151709
+   ],
+   "class": "ota",
+   "none_noninferior": false,
+   "acc_ota": 0.8592262268066406,
+   "acc_dig": 0.8501358032226562,
+   "acc_none": 0.83990478515625,
+   "ref_dig_grad_best_ce": 0.5713561475367623
+  },
+  "uses_ota_to_dig_T": 31951.096397282086,
+  "uses_ratio_dig_over_ota": 1.0255673105098015,
+  "ledger": {
+   "ota": {
+    "per_update_uses": 223.06060177135055,
+    "per_update_bits": 16,
+    "once_uses": 0,
+    "updates_at_T": 146
+   },
+   "dig_seed": {
+    "per_update_uses": 388.2424070854022,
+    "per_update_bits": 64,
+    "once_uses": 0,
+    "updates_at_T": 84
+   },
+   "none": {
+    "per_update_uses": 128,
+    "per_update_bits": 0,
+    "once_uses": 0,
+    "updates_at_T": 256
+   }
+  }
+ },
+ {
+  "cell": {
+   "name": "E1_s-10_d0.4",
+   "block": "E1",
+   "snr_ul": 10,
+   "snr_dl": -10,
+   "d": 0.4,
+   "spectrum": "iso"
+  },
+  "ota_cfg": {
+   "f": 0.03125,
+   "lr": 0.01,
+   "npp": 64
+  },
+  "dig_cfg": {
+   "B": 2,
+   "Np": 4,
+   "f": 0.0625,
+   "lr": 0.03
+  },
+  "rho_eff": [
+   -0.05496036024345223,
+   0.0
+  ],
+  "T": {
+   "ce_ota": 0.6168967748870802,
+   "ce_dig": 0.5880527463977063,
+   "ce_none": 0.5331246040460211,
+   "delta": 0.028844028489373792,
+   "ci": [
+    0.014046728242191936,
+    0.04388266997675625
+   ],
+   "class": "dig",
+   "none_noninferior": true,
+   "acc_ota": 0.8079261779785156,
+   "acc_dig": 0.8493423461914062,
+   "acc_none": 0.8290214538574219,
+   "ref_dig_grad_best_ce": 1.2353779658951103
+  },
+  "4T": {
+   "ce_ota": 0.49679945661135716,
+   "ce_dig": 0.4593317746104871,
+   "ce_none": 0.431227850364698,
+   "delta": 0.03746768200087008,
+   "ci": [
+    0.010231808463552945,
+    0.06466881872678848
+   ],
+   "class": "dig",
+   "none_noninferior": true,
+   "acc_ota": 0.8182830810546875,
+   "acc_dig": 0.8501358032226562,
+   "acc_none": 0.83990478515625,
+   "ref_dig_grad_best_ce": 0.5713561475367623
+  },
+  "uses_ota_to_dig_T": 40126.47857419156,
+  "uses_ratio_dig_over_ota": 0.8166178833613282,
+  "ledger": {
+   "ota": {
+    "per_update_uses": 195.06060177135055,
+    "per_update_bits": 16,
+    "once_uses": 192,
+    "updates_at_T": 167
+   },
+   "dig_seed": {
+    "per_update_uses": 388.2424070854022,
+    "per_update_bits": 64,
+    "once_uses": 0,
+    "updates_at_T": 84
+   },
+   "none": {
+    "per_update_uses": 128,
+    "per_update_bits": 0,
+    "once_uses": 0,
+    "updates_at_T": 256
+   }
+  }
+ },
+ {
+  "cell": {
+   "name": "E1_s-10_d0.61",
+   "block": "E1",
+   "snr_ul": 10,
+   "snr_dl": -10,
+   "d": 0.61,
+   "spectrum": "iso"
+  },
+  "ota_cfg": {
+   "f": 1.0,
+   "lr": 0.03,
+   "npp": 64
+  },
+  "dig_cfg": {
+   "B": 2,
+   "Np": 4,
+   "f": 0.0625,
+   "lr": 0.03
+  },
+  "rho_eff": [
+   -0.4027591791365679,
+   -2.0816681711721685e-17
+  ],
+  "T": {
+   "ce_ota": 0.6191211867379616,
+   "ce_dig": 0.5880527463977063,
+   "ce_none": 0.5331246040460211,
+   "delta": 0.031068440340255216,
+   "ci": [
+    0.00818118666238988,
+    0.05851449685338031
+   ],
+   "class": "dig",
+   "none_noninferior": true,
+   "acc_ota": 0.8241195678710938,
+   "acc_dig": 0.8493423461914062,
+   "acc_none": 0.8290214538574219,
+   "ref_dig_grad_best_ce": 1.2353779658951103
+  },
+  "4T": {
+   "ce_ota": 0.5453827645346847,
+   "ce_dig": 0.4593317746104871,
+   "ce_none": 0.431227850364698,
+   "delta": 0.08605098992419766,
+   "ci": [
+    0.04239039120315055,
+    0.14088020798055328
+   ],
+   "class": "dig",
+   "none_noninferior": true,
+   "acc_ota": 0.8127861022949219,
+   "acc_dig": 0.8501358032226562,
+   "acc_none": 0.83990478515625,
+   "ref_dig_grad_best_ce": 0.5713561475367623
+  },
+  "uses_ota_to_dig_T": 43710.76155495247,
+  "uses_ratio_dig_over_ota": 0.749655206963269,
+  "ledger": {
+   "ota": {
+    "per_update_uses": 319.06060177135055,
+    "per_update_bits": 16,
+    "once_uses": 192,
+    "updates_at_T": 102
+   },
+   "dig_seed": {
+    "per_update_uses": 388.2424070854022,
+    "per_update_bits": 64,
+    "once_uses": 0,
+    "updates_at_T": 84
+   },
+   "none": {
+    "per_update_uses": 128,
+    "per_update_bits": 0,
+    "once_uses": 0,
+    "updates_at_T": 256
+   }
+  }
+ },
+ {
+  "cell": {
+   "name": "E1_s-5_d0.0",
+   "block": "E1",
+   "snr_ul": 10,
+   "snr_dl": -5,
+   "d": 0.0,
+   "spectrum": "iso"
+  },
+  "ota_cfg": {
+   "f": 0.25,
+   "lr": 0.01,
+   "npp": 0
+  },
+  "dig_cfg": {
+   "B": 2,
+   "Np": 4,
+   "f": 0.0625,
+   "lr": 0.03
+  },
+  "rho_eff": [
+   1.0,
+   0.0
+  ],
+  "T": {
+   "ce_ota": 0.42573449673858055,
+   "ce_dig": 0.45882703588883966,
+   "ce_none": 0.5331246040460211,
+   "delta": -0.03309253915025908,
+   "ci": [
+    -0.03965759342766826,
+    -0.026534113555222887
+   ],
+   "class": "ota",
+   "none_noninferior": false,
+   "acc_ota": 0.8894538879394531,
+   "acc_dig": 0.8788566589355469,
+   "acc_none": 0.8290214538574219,
+   "ref_dig_grad_best_ce": 0.7516002871482159
+  },
+  "4T": {
+   "ce_ota": 0.2885992123940271,
+   "ce_dig": 0.4237323315633727,
+   "ce_none": 0.431227850364698,
+   "delta": -0.1351331191693456,
+   "ci": [
+    -0.15888004579752257,
+    -0.11589668844403743
+   ],
+   "class": "ota",
+   "none_noninferior": false,
+   "acc_ota": 0.9077873229980469,
+   "acc_dig": 0.8606719970703125,
+   "acc_none": 0.83990478515625,
+   "ref_dig_grad_best_ce": 0.40823719356379895
+  },
+  "uses_ota_to_dig_T": 27442.110176361384,
+  "uses_ratio_dig_over_ota": 1.194077269911493,
+  "ledger": {
+   "ota": {
+    "per_update_uses": 184.26423075572185,
+    "per_update_bits": 16,
+    "once_uses": 0,
+    "updates_at_T": 177
+   },
+   "dig_seed": {
+    "per_update_uses": 233.0569230228874,
+    "per_update_bits": 64,
+    "once_uses": 0,
+    "updates_at_T": 140
+   },
+   "none": {
+    "per_update_uses": 128,
+    "per_update_bits": 0,
+    "once_uses": 0,
+    "updates_at_T": 256
+   }
+  }
+ },
+ {
+  "cell": {
+   "name": "E1_s-5_d0.1",
+   "block": "E1",
+   "snr_ul": 10,
+   "snr_dl": -5,
+   "d": 0.1,
+   "spectrum": "iso"
+  },
+  "ota_cfg": {
+   "f": 0.25,
+   "lr": 0.01,
+   "npp": 0
+  },
+  "dig_cfg": {
+   "B": 2,
+   "Np": 4,
+   "f": 0.0625,
+   "lr": 0.03
+  },
+  "rho_eff": [
+   0.9037126420924663,
+   1.3877787807814457e-17
+  ],
+  "T": {
+   "ce_ota": 0.4327450863868198,
+   "ce_dig": 0.45882703588883966,
+   "ce_none": 0.5331246040460211,
+   "delta": -0.026081949502019846,
+   "ci": [
+    -0.03280477053979872,
+    -0.019436575009193734
+   ],
+   "class": "ota",
+   "none_noninferior": false,
+   "acc_ota": 0.8867874145507812,
+   "acc_dig": 0.8788566589355469,
+   "acc_none": 0.8290214538574219,
+   "ref_dig_grad_best_ce": 0.7516002871482159
+  },
+  "4T": {
+   "ce_ota": 0.2932367330770019,
+   "ce_dig": 0.4237323315633727,
+   "ce_none": 0.431227850364698,
+   "delta": -0.13049559848637085,
+   "ci": [
+    -0.15516611994493448,
+    -0.11054828405035048
+   ],
+   "class": "ota",
+   "none_noninferior": false,
+   "acc_ota": 0.9061927795410156,
+   "acc_dig": 0.8606719970703125,
+   "acc_none": 0.83990478515625,
+   "ref_dig_grad_best_ce": 0.40823719356379895
+  },
+  "uses_ota_to_dig_T": 28496.904501737965,
+  "uses_ratio_dig_over_ota": 1.149879278923139,
+  "ledger": {
+   "ota": {
+    "per_update_uses": 184.26423075572185,
+    "per_update_bits": 16,
+    "once_uses": 0,
+    "updates_at_T": 177
+   },
+   "dig_seed": {
+    "per_update_uses": 233.0569230228874,
+    "per_update_bits": 64,
+    "once_uses": 0,
+    "updates_at_T": 140
+   },
+   "none": {
+    "per_update_uses": 128,
+    "per_update_bits": 0,
+    "once_uses": 0,
+    "updates_at_T": 256
+   }
+  }
+ },
+ {
+  "cell": {
+   "name": "E1_s-5_d0.2",
+   "block": "E1",
+   "snr_ul": 10,
+   "snr_dl": -5,
+   "d": 0.2,
+   "spectrum": "iso"
+  },
+  "ota_cfg": {
+   "f": 0.25,
+   "lr": 0.01,
+   "npp": 0
+  },
+  "dig_cfg": {
+   "B": 2,
+   "Np": 4,
+   "f": 0.0625,
+   "lr": 0.03
+  },
+  "rho_eff": [
+   0.642511836577573,
+   2.7755575615628914e-17
+  ],
+  "T": {
+   "ce_ota": 0.4582104882794595,
+   "ce_dig": 0.45882703588883966,
+   "ce_none": 0.5331246040460211,
+   "delta": -0.0006165476093801248,
+   "ci": [
+    -0.008154036831780174,
+    0.006987203931445431
+   ],
+   "class": "tie",
+   "none_noninferior": false,
+   "acc_ota": 0.8764533996582031,
+   "acc_dig": 0.8788566589355469,
+   "acc_none": 0.8290214538574219,
+   "ref_dig_grad_best_ce": 0.7516002871482159
+  },
+  "4T": {
+   "ce_ota": 0.31299051872414313,
+   "ce_dig": 0.4237323315633727,
+   "ce_none": 0.431227850364698,
+   "delta": -0.11074181283922954,
+   "ci": [
+    -0.1359397645165176,
+    -0.0896487666919621
+   ],
+   "class": "ota",
+   "none_noninferior": false,
+   "acc_ota": 0.8975105285644531,
+   "acc_dig": 0.8606719970703125,
+   "acc_none": 0.83990478515625,
+   "ref_dig_grad_best_ce": 0.40823719356379895
+  },
+  "uses_ota_to_dig_T": 32669.655617350392,
+  "uses_ratio_dig_over_ota": 1.0030102668911325,
+  "ledger": {
+   "ota": {
+    "per_update_uses": 184.26423075572185,
+    "per_update_bits": 16,
+    "once_uses": 0,
+    "updates_at_T": 177
+   },
+   "dig_seed": {
+    "per_update_uses": 233.0569230228874,
+    "per_update_bits": 64,
+    "once_uses": 0,
+    "updates_at_T": 140
+   },
+   "none": {
+    "per_update_uses": 128,
+    "per_update_bits": 0,
+    "once_uses": 0,
+    "updates_at_T": 256
+   }
+  }
+ },
+ {
+  "cell": {
+   "name": "E1_s-5_d0.3",
+   "block": "E1",
+   "snr_ul": 10,
+   "snr_dl": -5,
+   "d": 0.3,
+   "spectrum": "iso"
+  },
+  "ota_cfg": {
+   "f": 0.25,
+   "lr": 0.01,
+   "npp": 0
+  },
+  "dig_cfg": {
+   "B": 2,
+   "Np": 4,
+   "f": 0.0625,
+   "lr": 0.03
+  },
+  "rho_eff": [
+   0.29056421408912425,
+   2.7755575615628914e-17
+  ],
+  "T": {
+   "ce_ota": 0.5158756191687178,
+   "ce_dig": 0.45882703588883966,
+   "ce_none": 0.5331246040460211,
+   "delta": 0.057048583279878176,
+   "ci": [
+    0.04654177710943558,
+    0.06798704198486709
+   ],
+   "class": "dig",
+   "none_noninferior": false,
+   "acc_ota": 0.8524208068847656,
+   "acc_dig": 0.8788566589355469,
+   "acc_none": 0.8290214538574219,
+   "ref_dig_grad_best_ce": 0.7516002871482159
+  },
+  "4T": {
+   "ce_ota": 0.37346650268437553,
+   "ce_dig": 0.4237323315633727,
+   "ce_none": 0.431227850364698,
+   "delta": -0.05026582887899712,
+   "ci": [
+    -0.0753469130970729,
+    -0.02918885716527776
+   ],
+   "class": "ota",
+   "none_noninferior": false,
+   "acc_ota": 0.8711738586425781,
+   "acc_dig": 0.8606719970703125,
+   "acc_none": 0.83990478515625,
+   "ref_dig_grad_best_ce": 0.40823719356379895
+  },
+  "uses_ota_to_dig_T": 47511.09957444055,
+  "uses_ratio_dig_over_ota": 0.6896914677518458,
+  "ledger": {
+   "ota": {
+    "per_update_uses": 184.26423075572185,
+    "per_update_bits": 16,
+    "once_uses": 0,
+    "updates_at_T": 177
+   },
+   "dig_seed": {
+    "per_update_uses": 233.0569230228874,
+    "per_update_bits": 64,
+    "once_uses": 0,
+    "updates_at_T": 140
+   },
+   "none": {
+    "per_update_uses": 128,
+    "per_update_bits": 0,
+    "once_uses": 0,
+    "updates_at_T": 256
+   }
+  }
+ },
+ {
+  "cell": {
+   "name": "E1_s-5_d0.4",
+   "block": "E1",
+   "snr_ul": 10,
+   "snr_dl": -5,
+   "d": 0.4,
+   "spectrum": "iso"
+  },
+  "ota_cfg": {
+   "f": 0.0625,
+   "lr": 0.01,
+   "npp": 64
+  },
+  "dig_cfg": {
+   "B": 2,
+   "Np": 4,
+   "f": 0.0625,
+   "lr": 0.03
+  },
+  "rho_eff": [
+   -0.05496036024345223,
+   0.0
+  ],
+  "T": {
+   "ce_ota": 0.5899005841319238,
+   "ce_dig": 0.45882703588883966,
+   "ce_none": 0.5331246040460211,
+   "delta": 0.13107354824308423,
+   "ci": [
+    0.11309183904346498,
+    0.14875714613336896
+   ],
+   "class": "dig",
+   "none_noninferior": false,
+   "acc_ota": 0.8127822875976562,
+   "acc_dig": 0.8788566589355469,
+   "acc_none": 0.8290214538574219,
+   "ref_dig_grad_best_ce": 0.7516002871482159
+  },
+  "4T": {
+   "ce_ota": 0.5080357899291066,
+   "ce_dig": 0.4237323315633727,
+   "ce_none": 0.431227850364698,
+   "delta": 0.08430345836573386,
+   "ci": [
+    0.06206496909093387,
+    0.10669976837866058
+   ],
+   "class": "dig",
+   "none_noninferior": true,
+   "acc_ota": 0.8129043579101562,
+   "acc_dig": 0.8606719970703125,
+   "acc_none": 0.83990478515625,
+   "ref_dig_grad_best_ce": 0.40823719356379895
+  },
+  "uses_ota_to_dig_T": Infinity,
+  "uses_ratio_dig_over_ota": 0.0,
+  "ledger": {
+   "ota": {
+    "per_update_uses": 160.26423075572185,
+    "per_update_bits": 16,
+    "once_uses": 192,
+    "updates_at_T": 203
+   },
+   "dig_seed": {
+    "per_update_uses": 233.0569230228874,
+    "per_update_bits": 64,
+    "once_uses": 0,
+    "updates_at_T": 140
+   },
+   "none": {
+    "per_update_uses": 128,
+    "per_update_bits": 0,
+    "once_uses": 0,
+    "updates_at_T": 256
+   }
+  }
+ },
+ {
+  "cell": {
+   "name": "E1_s-5_d0.61",
+   "block": "E1",
+   "snr_ul": 10,
+   "snr_dl": -5,
+   "d": 0.61,
+   "spectrum": "iso"
+  },
+  "ota_cfg": {
+   "f": 1.0,
+   "lr": 0.03,
+   "npp": 64
+  },
+  "dig_cfg": {
+   "B": 2,
+   "Np": 4,
+   "f": 0.0625,
+   "lr": 0.03
+  },
+  "rho_eff": [
+   -0.4027591791365679,
+   -2.0816681711721685e-17
+  ],
+  "T": {
+   "ce_ota": 0.507822098107475,
+   "ce_dig": 0.45882703588883966,
+   "ce_none": 0.5331246040460211,
+   "delta": 0.048995062218635387,
+   "ci": [
+    0.040766083334997656,
+    0.05781014203692743
+   ],
+   "class": "dig",
+   "none_noninferior": false,
+   "acc_ota": 0.8653450012207031,
+   "acc_dig": 0.8788566589355469,
+   "acc_none": 0.8290214538574219,
+   "ref_dig_grad_best_ce": 0.7516002871482159
+  },
+  "4T": {
+   "ce_ota": 0.4233130852233616,
+   "ce_dig": 0.4237323315633727,
+   "ce_none": 0.431227850364698,
+   "delta": -0.0004192463400111285,
+   "ci": [
+    -0.030238396532883394,
+    0.0273232201387045
+   ],
+   "class": "tie",
+   "none_noninferior": true,
+   "acc_ota": 0.8601226806640625,
+   "acc_dig": 0.8606719970703125,
+   "acc_none": 0.83990478515625,
+   "ref_dig_grad_best_ce": 0.40823719356379895
+  },
+  "uses_ota_to_dig_T": 55227.38675062572,
+  "uses_ratio_dig_over_ota": 0.5933288161534954,
+  "ledger": {
+   "ota": {
+    "per_update_uses": 280.2642307557218,
+    "per_update_bits": 16,
+    "once_uses": 192,
+    "updates_at_T": 116
+   },
+   "dig_seed": {
+    "per_update_uses": 233.0569230228874,
+    "per_update_bits": 64,
+    "once_uses": 0,
+    "updates_at_T": 140
+   },
+   "none": {
+    "per_update_uses": 128,
+    "per_update_bits": 0,
+    "once_uses": 0,
+    "updates_at_T": 256
+   }
+  }
+ },
+ {
+  "cell": {
+   "name": "E1_s0_d0.0",
+   "block": "E1",
+   "snr_ul": 10,
+   "snr_dl": 0,
+   "d": 0.0,
+   "spectrum": "iso"
+  },
+  "ota_cfg": {
+   "f": 0.25,
+   "lr": 0.01,
+   "npp": 0
+  },
+  "dig_cfg": {
+   "B": 4,
+   "Np": 4,
+   "f": 0.0625,
+   "lr": 0.03
+  },
+  "rho_eff": [
+   1.0,
+   0.0
+  ],
+  "T": {
+   "ce_ota": 0.3887260081229881,
+   "ce_dig": 0.4089233300298192,
+   "ce_none": 0.5331246040460211,
+   "delta": -0.02019732190683112,
+   "ci": [
+    -0.026833748722429673,
+    -0.013559340348399151
+   ],
+   "class": "ota",
+   "none_noninferior": false,
+   "acc_ota": 0.9011993408203125,
+   "acc_dig": 0.8939361572265625,
+   "acc_none": 0.8290214538574219,
+   "ref_dig_grad_best_ce": 0.5418091444716202
+  },
+  "4T": {
+   "ce_ota": 0.2712205341333489,
+   "ce_dig": 0.368242222862695,
+   "ce_none": 0.431227850364698,
+   "delta": -0.09702168872934601,
+   "ci": [
+    -0.11136673909924681,
+    -0.08324178454911363
+   ],
+   "class": "ota",
+   "none_noninferior": false,
+   "acc_ota": 0.9136199951171875,
+   "acc_dig": 0.8787269592285156,
+   "acc_none": 0.83990478515625,
+   "ref_dig_grad_best_ce": 0.34372215774949016
+  },
+  "uses_ota_to_dig_T": 28809.248764928154,
+  "uses_ratio_dig_over_ota": 1.1374125117726483,
+  "ledger": {
+   "ota": {
+    "per_update_uses": 171.09387530218615,
+    "per_update_bits": 16,
+    "once_uses": 0,
+    "updates_at_T": 191
+   },
+   "dig_seed": {
+    "per_update_uses": 202.56325181311684,
+    "per_update_bits": 96,
+    "once_uses": 0,
+    "updates_at_T": 161
+   },
+   "none": {
+    "per_update_uses": 128,
+    "per_update_bits": 0,
+    "once_uses": 0,
+    "updates_at_T": 256
+   }
+  }
+ },
+ {
+  "cell": {
+   "name": "E1_s0_d0.1",
+   "block": "E1",
+   "snr_ul": 10,
+   "snr_dl": 0,
+   "d": 0.1,
+   "spectrum": "iso"
+  },
+  "ota_cfg": {
+   "f": 0.25,
+   "lr": 0.01,
+   "npp": 0
+  },
+  "dig_cfg": {
+   "B": 4,
+   "Np": 4,
+   "f": 0.0625,
+   "lr": 0.03
+  },
+  "rho_eff": [
+   0.9037126420924663,
+   1.3877787807814457e-17
+  ],
+  "T": {
+   "ce_ota": 0.3944281823204218,
+   "ce_dig": 0.4089233300298192,
+   "ce_none": 0.5331246040460211,
+   "delta": -0.014495147709397329,
+   "ci": [
+    -0.021141614525191255,
+    -0.007911966451947342
+   ],
+   "class": "tie",
+   "none_noninferior": false,
+   "acc_ota": 0.8984603881835938,
+   "acc_dig": 0.8939361572265625,
+   "acc_none": 0.8290214538574219,
+   "ref_dig_grad_best_ce": 0.5418091444716202
+  },
+  "4T": {
+   "ce_ota": 0.27437123480427533,
+   "ce_dig": 0.368242222862695,
+   "ce_none": 0.431227850364698,
+   "delta": -0.09387098805841962,
+   "ci": [
+    -0.10852321512537218,
+    -0.08004474362630974
+   ],
+   "class": "ota",
+   "none_noninferior": false,
+   "acc_ota": 0.9120254516601562,
+   "acc_dig": 0.8787269592285156,
+   "acc_none": 0.83990478515625,
+   "ref_dig_grad_best_ce": 0.34372215774949016
+  },
+  "uses_ota_to_dig_T": 30016.22978837146,
+  "uses_ratio_dig_over_ota": 1.0916760776096737,
+  "ledger": {
+   "ota": {
+    "per_update_uses": 171.09387530218615,
+    "per_update_bits": 16,
+    "once_uses": 0,
+    "updates_at_T": 191
+   },
+   "dig_seed": {
+    "per_update_uses": 202.56325181311684,
+    "per_update_bits": 96,
+    "once_uses": 0,
+    "updates_at_T": 161
+   },
+   "none": {
+    "per_update_uses": 128,
+    "per_update_bits": 0,
+    "once_uses": 0,
+    "updates_at_T": 256
+   }
+  }
+ },
+ {
+  "cell": {
+   "name": "E1_s0_d0.2",
+   "block": "E1",
+   "snr_ul": 10,
+   "snr_dl": 0,
+   "d": 0.2,
+   "spectrum": "iso"
+  },
+  "ota_cfg": {
+   "f": 0.25,
+   "lr": 0.01,
+   "npp": 0
+  },
+  "dig_cfg": {
+   "B": 4,
+   "Np": 4,
+   "f": 0.0625,
+   "lr": 0.03
+  },
+  "rho_eff": [
+   0.642511836577573,
+   2.7755575615628914e-17
+  ],
+  "T": {
+   "ce_ota": 0.4168907827074662,
+   "ce_dig": 0.4089233300298192,
+   "ce_none": 0.5331246040460211,
+   "delta": 0.00796745267764705,
+   "ci": [
+    0.0006005309722849703,
+    0.015390367733456188
+   ],
+   "class": "tie",
+   "none_noninferior": false,
+   "acc_ota": 0.8893852233886719,
+   "acc_dig": 0.8939361572265625,
+   "acc_none": 0.8290214538574219,
+   "ref_dig_grad_best_ce": 0.5418091444716202
+  },
+  "4T": {
+   "ce_ota": 0.2884730986092088,
+   "ce_dig": 0.368242222862695,
+   "ce_none": 0.431227850364698,
+   "delta": -0.07976912425348615,
+   "ci": [
+    -0.0943114378546025,
+    -0.06575714725865126
+   ],
+   "class": "ota",
+   "none_noninferior": false,
+   "acc_ota": 0.9065361022949219,
+   "acc_dig": 0.8787269592285156,
+   "acc_none": 0.83990478515625,
+   "ref_dig_grad_best_ce": 0.34372215774949016
+  },
+  "uses_ota_to_dig_T": 34629.182184639714,
+  "uses_ratio_dig_over_ota": 0.946253937655355,
+  "ledger": {
+   "ota": {
+    "per_update_uses": 171.09387530218615,
+    "per_update_bits": 16,
+    "once_uses": 0,
+    "updates_at_T": 191
+   },
+   "dig_seed": {
+    "per_update_uses": 202.56325181311684,
+    "per_update_bits": 96,
+    "once_uses": 0,
+    "updates_at_T": 161
+   },
+   "none": {
+    "per_update_uses": 128,
+    "per_update_bits": 0,
+    "once_uses": 0,
+    "updates_at_T": 256
+   }
+  }
+ },
+ {
+  "cell": {
+   "name": "E1_s0_d0.3",
+   "block": "E1",
+   "snr_ul": 10,
+   "snr_dl": 0,
+   "d": 0.3,
+   "spectrum": "iso"
+  },
+  "ota_cfg": {
+   "f": 0.25,
+   "lr": 0.01,
+   "npp": 0
+  },
+  "dig_cfg": {
+   "B": 4,
+   "Np": 4,
+   "f": 0.0625,
+   "lr": 0.03
+  },
+  "rho_eff": [
+   0.29056421408912425,
+   2.7755575615628914e-17
+  ],
+  "T": {
+   "ce_ota": 0.47476156123285146,
+   "ce_dig": 0.4089233300298192,
+   "ce_none": 0.5331246040460211,
+   "delta": 0.06583823120303228,
+   "ci": [
+    0.05594941057370934,
+    0.07577318581674124
+   ],
+   "class": "dig",
+   "none_noninferior": false,
+   "acc_ota": 0.8659095764160156,
+   "acc_dig": 0.8939361572265625,
+   "acc_none": 0.8290214538574219,
+   "ref_dig_grad_best_ce": 0.5418091444716202
+  },
+  "4T": {
+   "ce_ota": 0.3479915894363489,
+   "ce_dig": 0.368242222862695,
+   "ce_none": 0.431227850364698,
+   "delta": -0.020250633426346067,
+   "ci": [
+    -0.03604434842093116,
+    -0.004674537602476108
+   ],
+   "class": "ota",
+   "none_noninferior": false,
+   "acc_ota": 0.8809738159179688,
+   "acc_dig": 0.8787269592285156,
+   "acc_none": 0.83990478515625,
+   "ref_dig_grad_best_ce": 0.34372215774949016
+  },
+  "uses_ota_to_dig_T": 52397.777314634746,
+  "uses_ratio_dig_over_ota": 0.6253700381838119,
+  "ledger": {
+   "ota": {
+    "per_update_uses": 171.09387530218615,
+    "per_update_bits": 16,
+    "once_uses": 0,
+    "updates_at_T": 191
+   },
+   "dig_seed": {
+    "per_update_uses": 202.56325181311684,
+    "per_update_bits": 96,
+    "once_uses": 0,
+    "updates_at_T": 161
+   },
+   "none": {
+    "per_update_uses": 128,
+    "per_update_bits": 0,
+    "once_uses": 0,
+    "updates_at_T": 256
+   }
+  }
+ },
+ {
+  "cell": {
+   "name": "E1_s0_d0.4",
+   "block": "E1",
+   "snr_ul": 10,
+   "snr_dl": 0,
+   "d": 0.4,
+   "spectrum": "iso"
+  },
+  "ota_cfg": {
+   "f": 0.0625,
+   "lr": 0.01,
+   "npp": 64
+  },
+  "dig_cfg": {
+   "B": 4,
+   "Np": 4,
+   "f": 0.0625,
+   "lr": 0.03
+  },
+  "rho_eff": [
+   -0.05496036024345223,
+   0.0
+  ],
+  "T": {
+   "ce_ota": 0.574519937288579,
+   "ce_dig": 0.4089233300298192,
+   "ce_none": 0.5331246040460211,
+   "delta": 0.1655966072587598,
+   "ci": [
+    0.14812894156172146,
+    0.18263736041495496
+   ],
+   "class": "dig",
+   "none_noninferior": false,
+   "acc_ota": 0.8145828247070312,
+   "acc_dig": 0.8939361572265625,
+   "acc_none": 0.8290214538574219,
+   "ref_dig_grad_best_ce": 0.5418091444716202
+  },
+  "4T": {
+   "ce_ota": 0.5057106390696905,
+   "ce_dig": 0.368242222862695,
+   "ce_none": 0.431227850364698,
+   "delta": 0.13746841620699551,
+   "ci": [
+    0.11490835020049604,
+    0.16102380264538158
+   ],
+   "class": "dig",
+   "none_noninferior": false,
+   "acc_ota": 0.8114280700683594,
+   "acc_dig": 0.8787269592285156,
+   "acc_none": 0.83990478515625,
+   "ref_dig_grad_best_ce": 0.34372215774949016
+  },
+  "uses_ota_to_dig_T": Infinity,
+  "uses_ratio_dig_over_ota": 0.0,
+  "ledger": {
+   "ota": {
+    "per_update_uses": 147.09387530218615,
+    "per_update_bits": 16,
+    "once_uses": 192,
+    "updates_at_T": 221
+   },
+   "dig_seed": {
+    "per_update_uses": 202.56325181311684,
+    "per_update_bits": 96,
+    "once_uses": 0,
+    "updates_at_T": 161
+   },
+   "none": {
+    "per_update_uses": 128,
+    "per_update_bits": 0,
+    "once_uses": 0,
+    "updates_at_T": 256
+   }
+  }
+ },
+ {
+  "cell": {
+   "name": "E1_s0_d0.61",
+   "block": "E1",
+   "snr_ul": 10,
+   "snr_dl": 0,
+   "d": 0.61,
+   "spectrum": "iso"
+  },
+  "ota_cfg": {
+   "f": 0.25,
+   "lr": 0.01,
+   "npp": 64
+  },
+  "dig_cfg": {
+   "B": 4,
+   "Np": 4,
+   "f": 0.0625,
+   "lr": 0.03
+  },
+  "rho_eff": [
+   -0.4027591791365679,
+   -2.0816681711721685e-17
+  ],
+  "T": {
+   "ce_ota": 0.45255070450398255,
+   "ce_dig": 0.4089233300298192,
+   "ce_none": 0.5331246040460211,
+   "delta": 0.04362737447416337,
+   "ci": [
+    0.0356904267734941,
+    0.05165185415968727
+   ],
+   "class": "dig",
+   "none_noninferior": false,
+   "acc_ota": 0.8750381469726562,
+   "acc_dig": 0.8939361572265625,
+   "acc_none": 0.8290214538574219,
+   "ref_dig_grad_best_ce": 0.5418091444716202
+  },
+  "4T": {
+   "ce_ota": 0.3148421547092162,
+   "ce_dig": 0.368242222862695,
+   "ce_none": 0.431227850364698,
+   "delta": -0.053400068153478766,
+   "ci": [
+    -0.06824569300006517,
+    -0.03963396970555532
+   ],
+   "class": "ota",
+   "none_noninferior": false,
+   "acc_ota": 0.8957138061523438,
+   "acc_dig": 0.8787269592285156,
+   "acc_none": 0.83990478515625,
+   "ref_dig_grad_best_ce": 0.34372215774949016
+  },
+  "uses_ota_to_dig_T": 43791.253041783115,
+  "uses_ratio_dig_over_ota": 0.7482772865333323,
+  "ledger": {
+   "ota": {
+    "per_update_uses": 171.09387530218615,
+    "per_update_bits": 16,
+    "once_uses": 192,
+    "updates_at_T": 190
+   },
+   "dig_seed": {
+    "per_update_uses": 202.56325181311684,
+    "per_update_bits": 96,
+    "once_uses": 0,
+    "updates_at_T": 161
+   },
+   "none": {
+    "per_update_uses": 128,
+    "per_update_bits": 0,
+    "once_uses": 0,
+    "updates_at_T": 256
+   }
+  }
+ },
+ {
+  "cell": {
+   "name": "E1_s5_d0.0",
+   "block": "E1",
+   "snr_ul": 10,
+   "snr_dl": 5,
+   "d": 0.0,
+   "spectrum": "iso"
+  },
+  "ota_cfg": {
+   "f": 0.25,
+   "lr": 0.01,
+   "npp": 0
+  },
+  "dig_cfg": {
+   "B": 4,
+   "Np": 1,
+   "f": 0.0625,
+   "lr": 0.03
+  },
+  "rho_eff": [
+   1.0,
+   0.0
+  ],
+  "T": {
+   "ce_ota": 0.37089910405507853,
+   "ce_dig": 0.39314395578430217,
+   "ce_none": 0.5331246040460211,
+   "delta": -0.022244851729223556,
+   "ci": [
+    -0.029281224361932975,
+    -0.015623900717277865
+   ],
+   "class": "ota",
+   "none_noninferior": false,
+   "acc_ota": 0.9063568115234375,
+   "acc_dig": 0.892822265625,
+   "acc_none": 0.8290214538574219,
+   "ref_dig_grad_best_ce": 0.45858179585471703
+  },
+  "4T": {
+   "ce_ota": 0.2639437911797939,
+   "ce_dig": 0.360138357387162,
+   "ce_none": 0.431227850364698,
+   "delta": -0.09619456620736813,
+   "ci": [
+    -0.1090956005310809,
+    -0.08421543830427777
+   ],
+   "class": "ota",
+   "none_noninferior": false,
+   "acc_ota": 0.9167366027832031,
+   "acc_dig": 0.8812789916992188,
+   "acc_none": 0.83990478515625,
+   "ref_dig_grad_best_ce": 0.3168825420083657
+  },
+  "uses_ota_to_dig_T": 28268.943528548203,
+  "uses_ratio_dig_over_ota": 1.1591519140751863,
+  "ledger": {
+   "ota": {
+    "per_update_uses": 166.11788257258192,
+    "per_update_bits": 16,
+    "once_uses": 0,
+    "updates_at_T": 197
+   },
+   "dig_seed": {
+    "per_update_uses": 166.70729543549155,
+    "per_update_bits": 96,
+    "once_uses": 0,
+    "updates_at_T": 196
+   },
+   "none": {
+    "per_update_uses": 128,
+    "per_update_bits": 0,
+    "once_uses": 0,
+    "updates_at_T": 256
+   }
+  }
+ },
+ {
+  "cell": {
+   "name": "E1_s5_d0.1",
+   "block": "E1",
+   "snr_ul": 10,
+   "snr_dl": 5,
+   "d": 0.1,
+   "spectrum": "iso"
+  },
+  "ota_cfg": {
+   "f": 0.25,
+   "lr": 0.01,
+   "npp": 0
+  },
+  "dig_cfg": {
+   "B": 4,
+   "Np": 1,
+   "f": 0.0625,
+   "lr": 0.03
+  },
+  "rho_eff": [
+   0.9037126420924663,
+   1.3877787807814457e-17
+  ],
+  "T": {
+   "ce_ota": 0.3762214230396892,
+   "ce_dig": 0.39314395578430217,
+   "ce_none": 0.5331246040460211,
+   "delta": -0.016922532744612962,
+   "ci": [
+    -0.024021166909612944,
+    -0.010004293788240486
+   ],
+   "class": "tie",
+   "none_noninferior": false,
+   "acc_ota": 0.9044609069824219,
+   "acc_dig": 0.892822265625,
+   "acc_none": 0.8290214538574219,
+   "ref_dig_grad_best_ce": 0.45858179585471703
+  },
+  "4T": {
+   "ce_ota": 0.2658963819862237,
+   "ce_dig": 0.360138357387162,
+   "ce_none": 0.431227850364698,
+   "delta": -0.09424197540093833,
+   "ci": [
+    -0.10753936995256104,
+    -0.08169891139120533
+   ],
+   "class": "ota",
+   "none_noninferior": false,
+   "acc_ota": 0.9159393310546875,
+   "acc_dig": 0.8812789916992188,
+   "acc_none": 0.83990478515625,
+   "ref_dig_grad_best_ce": 0.3168825420083657
+  },
+  "uses_ota_to_dig_T": 29326.993076119987,
+  "uses_ratio_dig_over_ota": 1.117332415053554,
+  "ledger": {
+   "ota": {
+    "per_update_uses": 166.11788257258192,
+    "per_update_bits": 16,
+    "once_uses": 0,
+    "updates_at_T": 197
+   },
+   "dig_seed": {
+    "per_update_uses": 166.70729543549155,
+    "per_update_bits": 96,
+    "once_uses": 0,
+    "updates_at_T": 196
+   },
+   "none": {
+    "per_update_uses": 128,
+    "per_update_bits": 0,
+    "once_uses": 0,
+    "updates_at_T": 256
+   }
+  }
+ },
+ {
+  "cell": {
+   "name": "E1_s5_d0.2",
+   "block": "E1",
+   "snr_ul": 10,
+   "snr_dl": 5,
+   "d": 0.2,
+   "spectrum": "iso"
+  },
+  "ota_cfg": {
+   "f": 0.25,
+   "lr": 0.01,
+   "npp": 0
+  },
+  "dig_cfg": {
+   "B": 4,
+   "Np": 1,
+   "f": 0.0625,
+   "lr": 0.03
+  },
+  "rho_eff": [
+   0.642511836577573,
+   2.7755575615628914e-17
+  ],
+  "T": {
+   "ce_ota": 0.39657172388441186,
+   "ce_dig": 0.39314395578430217,
+   "ce_none": 0.5331246040460211,
+   "delta": 0.003427768100109715,
+   "ci": [
+    -0.003897252046939086,
+    0.01062082775944276
+   ],
+   "class": "tie",
+   "none_noninferior": false,
+   "acc_ota": 0.89642333984375,
+   "acc_dig": 0.892822265625,
+   "acc_none": 0.8290214538574219,
+   "ref_dig_grad_best_ce": 0.45858179585471703
+  },
+  "4T": {
+   "ce_ota": 0.276869263542089,
+   "ce_dig": 0.360138357387162,
+   "ce_none": 0.431227850364698,
+   "delta": -0.083269093845073,
+   "ci": [
+    -0.0964290469069355,
+    -0.07127800721290242
+   ],
+   "class": "ota",
+   "none_noninferior": false,
+   "acc_ota": 0.9113006591796875,
+   "acc_dig": 0.8812789916992188,
+   "acc_none": 0.83990478515625,
+   "ref_dig_grad_best_ce": 0.3168825420083657
+  },
+  "uses_ota_to_dig_T": 33636.157511739075,
+  "uses_ratio_dig_over_ota": 0.9741897536472147,
+  "ledger": {
+   "ota": {
+    "per_update_uses": 166.11788257258192,
+    "per_update_bits": 16,
+    "once_uses": 0,
+    "updates_at_T": 197
+   },
+   "dig_seed": {
+    "per_update_uses": 166.70729543549155,
+    "per_update_bits": 96,
+    "once_uses": 0,
+    "updates_at_T": 196
+   },
+   "none": {
+    "per_update_uses": 128,
+    "per_update_bits": 0,
+    "once_uses": 0,
+    "updates_at_T": 256
+   }
+  }
+ },
+ {
+  "cell": {
+   "name": "E1_s5_d0.3",
+   "block": "E1",
+   "snr_ul": 10,
+   "snr_dl": 5,
+   "d": 0.3,
+   "spectrum": "iso"
+  },
+  "ota_cfg": {
+   "f": 0.25,
+   "lr": 0.01,
+   "npp": 0
+  },
+  "dig_cfg": {
+   "B": 4,
+   "Np": 1,
+   "f": 0.0625,
+   "lr": 0.03
+  },
+  "rho_eff": [
+   0.29056421408912425,
+   2.7755575615628914e-17
+  ],
+  "T": {
+   "ce_ota": 0.4528691459154033,
+   "ce_dig": 0.39314395578430217,
+   "ce_none": 0.5331246040460211,
+   "delta": 0.05972519013110114,
+   "ci": [
+    0.05025285090208902,
+    0.06908562349110593
+   ],
+   "class": "dig",
+   "none_noninferior": false,
+   "acc_ota": 0.8734054565429688,
+   "acc_dig": 0.892822265625,
+   "acc_none": 0.8290214538574219,
+   "ref_dig_grad_best_ce": 0.45858179585471703
+  },
+  "4T": {
+   "ce_ota": 0.3233555263975038,
+   "ce_dig": 0.360138357387162,
+   "ce_none": 0.431227850364698,
+   "delta": -0.03678283098965822,
+   "ci": [
+    -0.049876286192141975,
+    -0.024640655090293246
+   ],
+   "class": "ota",
+   "none_noninferior": false,
+   "acc_ota": 0.8916702270507812,
+   "acc_dig": 0.8812789916992188,
+   "acc_none": 0.83990478515625,
+   "ref_dig_grad_best_ce": 0.3168825420083657
+  },
+  "uses_ota_to_dig_T": 49726.87255134294,
+  "uses_ratio_dig_over_ota": 0.6589595990813031,
+  "ledger": {
+   "ota": {
+    "per_update_uses": 166.11788257258192,
+    "per_update_bits": 16,
+    "once_uses": 0,
+    "updates_at_T": 197
+   },
+   "dig_seed": {
+    "per_update_uses": 166.70729543549155,
+    "per_update_bits": 96,
+    "once_uses": 0,
+    "updates_at_T": 196
+   },
+   "none": {
+    "per_update_uses": 128,
+    "per_update_bits": 0,
+    "once_uses": 0,
+    "updates_at_T": 256
+   }
+  }
+ },
+ {
+  "cell": {
+   "name": "E1_s5_d0.4",
+   "block": "E1",
+   "snr_ul": 10,
+   "snr_dl": 5,
+   "d": 0.4,
+   "spectrum": "iso"
+  },
+  "ota_cfg": {
+   "f": 0.0625,
+   "lr": 0.01,
+   "npp": 64
+  },
+  "dig_cfg": {
+   "B": 4,
+   "Np": 1,
+   "f": 0.0625,
+   "lr": 0.03
+  },
+  "rho_eff": [
+   -0.05496036024345223,
+   0.0
+  ],
+  "T": {
+   "ce_ota": 0.5726568235333989,
+   "ce_dig": 0.39314395578430217,
+   "ce_none": 0.5331246040460211,
+   "delta": 0.17951286774909675,
+   "ci": [
+    0.16081743140322935,
+    0.19866564680147208
+   ],
+   "class": "dig",
+   "none_noninferior": false,
+   "acc_ota": 0.813201904296875,
+   "acc_dig": 0.892822265625,
+   "acc_none": 0.8290214538574219,
+   "ref_dig_grad_best_ce": 0.45858179585471703
+  },
+  "4T": {
+   "ce_ota": 0.5038952415287675,
+   "ce_dig": 0.360138357387162,
+   "ce_none": 0.431227850364698,
+   "delta": 0.14375688414160553,
+   "ci": [
+    0.11880024177752654,
+    0.17061821872324648
+   ],
+   "class": "dig",
+   "none_noninferior": false,
+   "acc_ota": 0.8127822875976562,
+   "acc_dig": 0.8812789916992188,
+   "acc_none": 0.83990478515625,
+   "ref_dig_grad_best_ce": 0.3168825420083657
+  },
+  "uses_ota_to_dig_T": Infinity,
+  "uses_ratio_dig_over_ota": 0.0,
+  "ledger": {
+   "ota": {
+    "per_update_uses": 142.11788257258192,
+    "per_update_bits": 16,
+    "once_uses": 192,
+    "updates_at_T": 229
+   },
+   "dig_seed": {
+    "per_update_uses": 166.70729543549155,
+    "per_update_bits": 96,
+    "once_uses": 0,
+    "updates_at_T": 196
+   },
+   "none": {
+    "per_update_uses": 128,
+    "per_update_bits": 0,
+    "once_uses": 0,
+    "updates_at_T": 256
+   }
+  }
+ },
+ {
+  "cell": {
+   "name": "E1_s5_d0.61",
+   "block": "E1",
+   "snr_ul": 10,
+   "snr_dl": 5,
+   "d": 0.61,
+   "spectrum": "iso"
+  },
+  "ota_cfg": {
+   "f": 1.0,
+   "lr": 0.03,
+   "npp": 64
+  },
+  "dig_cfg": {
+   "B": 4,
+   "Np": 1,
+   "f": 0.0625,
+   "lr": 0.03
+  },
+  "rho_eff": [
+   -0.4027591791365679,
+   -2.0816681711721685e-17
+  ],
+  "T": {
+   "ce_ota": 0.4258812967156777,
+   "ce_dig": 0.39314395578430217,
+   "ce_none": 0.5331246040460211,
+   "delta": 0.032737340931375584,
+   "ci": [
+    0.026014245658230864,
+    0.03926790638036387
+   ],
+   "class": "dig",
+   "none_noninferior": false,
+   "acc_ota": 0.8971366882324219,
+   "acc_dig": 0.892822265625,
+   "acc_none": 0.8290214538574219,
+   "ref_dig_grad_best_ce": 0.45858179585471703
+  },
+  "4T": {
+   "ce_ota": 0.32751233212405784,
+   "ce_dig": 0.360138357387162,
+   "ce_none": 0.431227850364698,
+   "delta": -0.03262602526310419,
+   "ci": [
+    -0.04836744630427282,
+    -0.017285496140047246
+   ],
+   "class": "ota",
+   "none_noninferior": false,
+   "acc_ota": 0.8954925537109375,
+   "acc_dig": 0.8812789916992188,
+   "acc_none": 0.83990478515625,
+   "ref_dig_grad_best_ce": 0.3168825420083657
+  },
+  "uses_ota_to_dig_T": 44866.896524210984,
+  "uses_ratio_dig_over_ota": 0.7303380117302697,
+  "ledger": {
+   "ota": {
+    "per_update_uses": 262.11788257258195,
+    "per_update_bits": 16,
+    "once_uses": 192,
+    "updates_at_T": 124
+   },
+   "dig_seed": {
+    "per_update_uses": 166.70729543549155,
+    "per_update_bits": 96,
+    "once_uses": 0,
+    "updates_at_T": 196
+   },
+   "none": {
+    "per_update_uses": 128,
+    "per_update_bits": 0,
+    "once_uses": 0,
+    "updates_at_T": 256
+   }
+  }
+ },
+ {
+  "cell": {
+   "name": "E1_s10_d0.0",
+   "block": "E1",
+   "snr_ul": 10,
+   "snr_dl": 10,
+   "d": 0.0,
+   "spectrum": "iso"
+  },
+  "ota_cfg": {
+   "f": 0.25,
+   "lr": 0.03,
+   "npp": 0
+  },
+  "dig_cfg": {
+   "B": 4,
+   "Np": 4,
+   "f": 0.0625,
+   "lr": 0.03
+  },
+  "rho_eff": [
+   1.0,
+   0.0
+  ],
+  "T": {
+   "ce_ota": 0.35548000233224786,
+   "ce_dig": 0.37695991706007104,
+   "ce_none": 0.5331246040460211,
+   "delta": -0.021479914727823228,
+   "ci": [
+    -0.026800379424844513,
+    -0.01612777437497096
+   ],
+   "class": "ota",
+   "none_noninferior": false,
+   "acc_ota": 0.9071044921875,
+   "acc_dig": 0.89678955078125,
+   "acc_none": 0.8290214538574219,
+   "ref_dig_grad_best_ce": 0.41929456869234866
+  },
+  "4T": {
+   "ce_ota": 0.2952975218358263,
+   "ce_dig": 0.3486656892060102,
+   "ce_none": 0.431227850364698,
+   "delta": -0.05336816737018385,
+   "ci": [
+    -0.07078710796235506,
+    -0.036869701924852144
+   ],
+   "class": "ota",
+   "none_noninferior": false,
+   "acc_ota": 0.9048957824707031,
+   "acc_dig": 0.8857154846191406,
+   "acc_none": 0.83990478515625,
+   "ref_dig_grad_best_ce": 0.3104607313458112
+  },
+  "uses_ota_to_dig_T": 26910.88010464303,
+  "uses_ratio_dig_over_ota": 1.2176487678062382,
+  "ledger": {
+   "ota": {
+    "per_update_uses": 163.94321427808495,
+    "per_update_bits": 16,
+    "once_uses": 0,
+    "updates_at_T": 199
+   },
+   "dig_seed": {
+    "per_update_uses": 159.65928566850977,
+    "per_update_bits": 96,
+    "once_uses": 0,
+    "updates_at_T": 205
+   },
+   "none": {
+    "per_update_uses": 128,
+    "per_update_bits": 0,
+    "once_uses": 0,
+    "updates_at_T": 256
+   }
+  }
+ },
+ {
+  "cell": {
+   "name": "E1_s10_d0.1",
+   "block": "E1",
+   "snr_ul": 10,
+   "snr_dl": 10,
+   "d": 0.1,
+   "spectrum": "iso"
+  },
+  "ota_cfg": {
+   "f": 0.25,
+   "lr": 0.03,
+   "npp": 0
+  },
+  "dig_cfg": {
+   "B": 4,
+   "Np": 4,
+   "f": 0.0625,
+   "lr": 0.03
+  },
+  "rho_eff": [
+   0.9037126420924663,
+   1.3877787807814457e-17
+  ],
+  "T": {
+   "ce_ota": 0.35991815742843014,
+   "ce_dig": 0.37695991706007104,
+   "ce_none": 0.5331246040460211,
+   "delta": -0.017041759631640917,
+   "ci": [
+    -0.02292232493981476,
+    -0.011133939129383028
+   ],
+   "class": "tie",
+   "none_noninferior": false,
+   "acc_ota": 0.9042320251464844,
+   "acc_dig": 0.89678955078125,
+   "acc_none": 0.8290214538574219,
+   "ref_dig_grad_best_ce": 0.41929456869234866
+  },
+  "4T": {
+   "ce_ota": 0.3060598427175257,
+   "ce_dig": 0.3486656892060102,
+   "ce_none": 0.431227850364698,
+   "delta": -0.04260584648848452,
+   "ci": [
+    -0.05930817077986313,
+    -0.026883191461550944
+   ],
+   "class": "ota",
+   "none_noninferior": false,
+   "acc_ota": 0.9000320434570312,
+   "acc_dig": 0.8857154846191406,
+   "acc_none": 0.83990478515625,
+   "ref_dig_grad_best_ce": 0.3104607313458112
+  },
+  "uses_ota_to_dig_T": 27279.380770221145,
+  "uses_ratio_dig_over_ota": 1.201200286619789,
+  "ledger": {
+   "ota": {
+    "per_update_uses": 163.94321427808495,
+    "per_update_bits": 16,
+    "once_uses": 0,
+    "updates_at_T": 199
+   },
+   "dig_seed": {
+    "per_update_uses": 159.65928566850977,
+    "per_update_bits": 96,
+    "once_uses": 0,
+    "updates_at_T": 205
+   },
+   "none": {
+    "per_update_uses": 128,
+    "per_update_bits": 0,
+    "once_uses": 0,
+    "updates_at_T": 256
+   }
+  }
+ },
+ {
+  "cell": {
+   "name": "E1_s10_d0.2",
+   "block": "E1",
+   "snr_ul": 10,
+   "snr_dl": 10,
+   "d": 0.2,
+   "spectrum": "iso"
+  },
+  "ota_cfg": {
+   "f": 0.25,
+   "lr": 0.03,
+   "npp": 64
+  },
+  "dig_cfg": {
+   "B": 4,
+   "Np": 4,
+   "f": 0.0625,
+   "lr": 0.03
+  },
+  "rho_eff": [
+   0.642511836577573,
+   2.7755575615628914e-17
+  ],
+  "T": {
+   "ce_ota": 0.37467525261257734,
+   "ce_dig": 0.37695991706007104,
+   "ce_none": 0.5331246040460211,
+   "delta": -0.0022846644474936954,
+   "ci": [
+    -0.008805173919657273,
+    0.004137341675777095
+   ],
+   "class": "tie",
+   "none_noninferior": false,
+   "acc_ota": 0.8992042541503906,
+   "acc_dig": 0.89678955078125,
+   "acc_none": 0.8290214538574219,
+   "ref_dig_grad_best_ce": 0.41929456869234866
+  },
+  "4T": {
+   "ce_ota": 0.3338176367238527,
+   "ce_dig": 0.3486656892060102,
+   "ce_none": 0.431227850364698,
+   "delta": -0.014848052482157488,
+   "ci": [
+    -0.03303039871490932,
+    0.0021247416770006876
+   ],
+   "class": "tie",
+   "none_noninferior": false,
+   "acc_ota": 0.8896942138671875,
+   "acc_dig": 0.8857154846191406,
+   "acc_none": 0.83990478515625,
+   "ref_dig_grad_best_ce": 0.3104607313458112
+  },
+  "uses_ota_to_dig_T": 31924.5327630331,
+  "uses_ratio_dig_over_ota": 1.0264206603500738,
+  "ledger": {
+   "ota": {
+    "per_update_uses": 163.94321427808495,
+    "per_update_bits": 16,
+    "once_uses": 192,
+    "updates_at_T": 198
+   },
+   "dig_seed": {
+    "per_update_uses": 159.65928566850977,
+    "per_update_bits": 96,
+    "once_uses": 0,
+    "updates_at_T": 205
+   },
+   "none": {
+    "per_update_uses": 128,
+    "per_update_bits": 0,
+    "once_uses": 0,
+    "updates_at_T": 256
+   }
+  }
+ },
+ {
+  "cell": {
+   "name": "E1_s10_d0.3",
+   "block": "E1",
+   "snr_ul": 10,
+   "snr_dl": 10,
+   "d": 0.3,
+   "spectrum": "iso"
+  },
+  "ota_cfg": {
+   "f": 0.25,
+   "lr": 0.01,
+   "npp": 0
+  },
+  "dig_cfg": {
+   "B": 4,
+   "Np": 4,
+   "f": 0.0625,
+   "lr": 0.03
+  },
+  "rho_eff": [
+   0.29056421408912425,
+   2.7755575615628914e-17
+  ],
+  "T": {
+   "ce_ota": 0.44307086300799425,
+   "ce_dig": 0.37695991706007104,
+   "ce_none": 0.5331246040460211,
+   "delta": 0.06611094594792319,
+   "ci": [
+    0.059694352030013206,
+    0.07256385120229167
+   ],
+   "class": "dig",
+   "none_noninferior": false,
+   "acc_ota": 0.8770828247070312,
+   "acc_dig": 0.89678955078125,
+   "acc_none": 0.8290214538574219,
+   "ref_dig_grad_best_ce": 0.41929456869234866
+  },
+  "4T": {
+   "ce_ota": 0.31231587334922395,
+   "ce_dig": 0.3486656892060102,
+   "ce_none": 0.431227850364698,
+   "delta": -0.03634981585678622,
+   "ci": [
+    -0.05280215906881552,
+    -0.02011143721734687
+   ],
+   "class": "ota",
+   "none_noninferior": false,
+   "acc_ota": 0.8966026306152344,
+   "acc_dig": 0.8857154846191406,
+   "acc_none": 0.83990478515625,
+   "ref_dig_grad_best_ce": 0.3104607313458112
+  },
+  "uses_ota_to_dig_T": 52183.63783253875,
+  "uses_ratio_dig_over_ota": 0.6279362911638127,
+  "ledger": {
+   "ota": {
+    "per_update_uses": 163.94321427808495,
+    "per_update_bits": 16,
+    "once_uses": 0,
+    "updates_at_T": 199
+   },
+   "dig_seed": {
+    "per_update_uses": 159.65928566850977,
+    "per_update_bits": 96,
+    "once_uses": 0,
+    "updates_at_T": 205
+   },
+   "none": {
+    "per_update_uses": 128,
+    "per_update_bits": 0,
+    "once_uses": 0,
+    "updates_at_T": 256
+   }
+  }
+ },
+ {
+  "cell": {
+   "name": "E1_s10_d0.4",
+   "block": "E1",
+   "snr_ul": 10,
+   "snr_dl": 10,
+   "d": 0.4,
+   "spectrum": "iso"
+  },
+  "ota_cfg": {
+   "f": 0.0625,
+   "lr": 0.01,
+   "npp": 64
+  },
+  "dig_cfg": {
+   "B": 4,
+   "Np": 4,
+   "f": 0.0625,
+   "lr": 0.03
+  },
+  "rho_eff": [
+   -0.05496036024345223,
+   0.0
+  ],
+  "T": {
+   "ce_ota": 0.5689694287316598,
+   "ce_dig": 0.37695991706007104,
+   "ce_none": 0.5331246040460211,
+   "delta": 0.1920095116715888,
+   "ci": [
+    0.17554034543042407,
+    0.20859704440947766
+   ],
+   "class": "dig",
+   "none_noninferior": false,
+   "acc_ota": 0.814422607421875,
+   "acc_dig": 0.89678955078125,
+   "acc_none": 0.8290214538574219,
+   "ref_dig_grad_best_ce": 0.41929456869234866
+  },
+  "4T": {
+   "ce_ota": 0.4874417749390506,
+   "ce_dig": 0.3486656892060102,
+   "ce_none": 0.431227850364698,
+   "delta": 0.13877608573304046,
+   "ci": [
+    0.11586098210597122,
+    0.16156614466232724
+   ],
+   "class": "dig",
+   "none_noninferior": false,
+   "acc_ota": 0.8197097778320312,
+   "acc_dig": 0.8857154846191406,
+   "acc_none": 0.83990478515625,
+   "ref_dig_grad_best_ce": 0.3104607313458112
+  },
+  "uses_ota_to_dig_T": Infinity,
+  "uses_ratio_dig_over_ota": 0.0,
+  "ledger": {
+   "ota": {
+    "per_update_uses": 139.94321427808495,
+    "per_update_bits": 16,
+    "once_uses": 192,
+    "updates_at_T": 232
+   },
+   "dig_seed": {
+    "per_update_uses": 159.65928566850977,
+    "per_update_bits": 96,
+    "once_uses": 0,
+    "updates_at_T": 205
+   },
+   "none": {
+    "per_update_uses": 128,
+    "per_update_bits": 0,
+    "once_uses": 0,
+    "updates_at_T": 256
+   }
+  }
+ },
+ {
+  "cell": {
+   "name": "E1_s10_d0.61",
+   "block": "E1",
+   "snr_ul": 10,
+   "snr_dl": 10,
+   "d": 0.61,
+   "spectrum": "iso"
+  },
+  "ota_cfg": {
+   "f": 0.25,
+   "lr": 0.03,
+   "npp": 64
+  },
+  "dig_cfg": {
+   "B": 4,
+   "Np": 4,
+   "f": 0.0625,
+   "lr": 0.03
+  },
+  "rho_eff": [
+   -0.4027591791365679,
+   -2.0816681711721685e-17
+  ],
+  "T": {
+   "ce_ota": 0.41195611310782587,
+   "ce_dig": 0.37695991706007104,
+   "ce_none": 0.5331246040460211,
+   "delta": 0.034996196047754814,
+   "ci": [
+    0.026829112673887295,
+    0.04294814673237618
+   ],
+   "class": "dig",
+   "none_noninferior": false,
+   "acc_ota": 0.8839836120605469,
+   "acc_dig": 0.89678955078125,
+   "acc_none": 0.8290214538574219,
+   "ref_dig_grad_best_ce": 0.41929456869234866
+  },
+  "4T": {
+   "ce_ota": 0.3780854775941947,
+   "ce_dig": 0.3486656892060102,
+   "ce_none": 0.431227850364698,
+   "delta": 0.02941978838818453,
+   "ci": [
+    0.004615275264574445,
+    0.053880720991899264
+   ],
+   "class": "dig",
+   "none_noninferior": false,
+   "acc_ota": 0.8741989135742188,
+   "acc_dig": 0.8857154846191406,
+   "acc_none": 0.83990478515625,
+   "ref_dig_grad_best_ce": 0.3104607313458112
+  },
+  "uses_ota_to_dig_T": Infinity,
+  "uses_ratio_dig_over_ota": 0.0,
+  "ledger": {
+   "ota": {
+    "per_update_uses": 163.94321427808495,
+    "per_update_bits": 16,
+    "once_uses": 192,
+    "updates_at_T": 198
+   },
+   "dig_seed": {
+    "per_update_uses": 159.65928566850977,
+    "per_update_bits": 96,
+    "once_uses": 0,
+    "updates_at_T": 205
+   },
+   "none": {
+    "per_update_uses": 128,
+    "per_update_bits": 0,
+    "once_uses": 0,
+    "updates_at_T": 256
+   }
+  }
+ },
+ {
+  "cell": {
+   "name": "E1_s15_d0.0",
+   "block": "E1",
+   "snr_ul": 10,
+   "snr_dl": 15,
+   "d": 0.0,
+   "spectrum": "iso"
+  },
+  "ota_cfg": {
+   "f": 0.25,
+   "lr": 0.03,
+   "npp": 0
+  },
+  "dig_cfg": {
+   "B": 4,
+   "Np": 1,
+   "f": 0.0625,
+   "lr": 0.03
+  },
+  "rho_eff": [
+   1.0,
+   0.0
+  ],
+  "T": {
+   "ce_ota": 0.3518500886116486,
+   "ce_dig": 0.37608627936503236,
+   "ce_none": 0.5331246040460211,
+   "delta": -0.02423619075338375,
+   "ci": [
+    -0.03239695559416019,
+    -0.016899332119695614
+   ],
+   "class": "ota",
+   "none_noninferior": false,
+   "acc_ota": 0.9082679748535156,
+   "acc_dig": 0.8952217102050781,
+   "acc_none": 0.8290214538574219,
+   "ref_dig_grad_best_ce": 0.39826852654205447
+  },
+  "4T": {
+   "ce_ota": 0.29718750498022134,
+   "ce_dig": 0.3457526875757877,
+   "ce_none": 0.431227850364698,
+   "delta": -0.04856518259556643,
+   "ci": [
+    -0.059994258396817476,
+    -0.0373279366057677
+   ],
+   "class": "ota",
+   "none_noninferior": false,
+   "acc_ota": 0.9039726257324219,
+   "acc_dig": 0.8855857849121094,
+   "acc_none": 0.83990478515625,
+   "ref_dig_grad_best_ce": 0.30436065574491034
+  },
+  "uses_ota_to_dig_T": 26014.10053812657,
+  "uses_ratio_dig_over_ota": 1.259624562147549,
+  "ledger": {
+   "ota": {
+    "per_update_uses": 162.83944403015005,
+    "per_update_bits": 16,
+    "once_uses": 0,
+    "updates_at_T": 201
+   },
+   "dig_seed": {
+    "per_update_uses": 147.03666418090023,
+    "per_update_bits": 96,
+    "once_uses": 0,
+    "updates_at_T": 222
+   },
+   "none": {
+    "per_update_uses": 128,
+    "per_update_bits": 0,
+    "once_uses": 0,
+    "updates_at_T": 256
+   }
+  }
+ },
+ {
+  "cell": {
+   "name": "E1_s15_d0.1",
+   "block": "E1",
+   "snr_ul": 10,
+   "snr_dl": 15,
+   "d": 0.1,
+   "spectrum": "iso"
+  },
+  "ota_cfg": {
+   "f": 0.25,
+   "lr": 0.03,
+   "npp": 0
+  },
+  "dig_cfg": {
+   "B": 4,
+   "Np": 1,
+   "f": 0.0625,
+   "lr": 0.03
+  },
+  "rho_eff": [
+   0.9037126420924663,
+   1.3877787807814457e-17
+  ],
+  "T": {
+   "ce_ota": 0.3538444374420821,
+   "ce_dig": 0.37608627936503236,
+   "ce_none": 0.5331246040460211,
+   "delta": -0.02224184192295031,
+   "ci": [
+    -0.030959624633438876,
+    -0.014683701977955398
+   ],
+   "class": "ota",
+   "none_noninferior": false,
+   "acc_ota": 0.9074974060058594,
+   "acc_dig": 0.8952217102050781,
+   "acc_none": 0.8290214538574219,
+   "ref_dig_grad_best_ce": 0.39826852654205447
+  },
+  "4T": {
+   "ce_ota": 0.2977372675500751,
+   "ce_dig": 0.3457526875757877,
+   "ce_none": 0.431227850364698,
+   "delta": -0.04801542002571259,
+   "ci": [
+    -0.06010307606948029,
+    -0.03662818128441215
+   ],
+   "class": "ota",
+   "none_noninferior": false,
+   "acc_ota": 0.9034881591796875,
+   "acc_dig": 0.8855857849121094,
+   "acc_none": 0.83990478515625,
+   "ref_dig_grad_best_ce": 0.30436065574491034
+  },
+  "uses_ota_to_dig_T": 26480.14379258182,
+  "uses_ratio_dig_over_ota": 1.237455515977208,
+  "ledger": {
+   "ota": {
+    "per_update_uses": 162.83944403015005,
+    "per_update_bits": 16,
+    "once_uses": 0,
+    "updates_at_T": 201
+   },
+   "dig_seed": {
+    "per_update_uses": 147.03666418090023,
+    "per_update_bits": 96,
+    "once_uses": 0,
+    "updates_at_T": 222
+   },
+   "none": {
+    "per_update_uses": 128,
+    "per_update_bits": 0,
+    "once_uses": 0,
+    "updates_at_T": 256
+   }
+  }
+ },
+ {
+  "cell": {
+   "name": "E1_s15_d0.2",
+   "block": "E1",
+   "snr_ul": 10,
+   "snr_dl": 15,
+   "d": 0.2,
+   "spectrum": "iso"
+  },
+  "ota_cfg": {
+   "f": 0.25,
+   "lr": 0.03,
+   "npp": 0
+  },
+  "dig_cfg": {
+   "B": 4,
+   "Np": 1,
+   "f": 0.0625,
+   "lr": 0.03
+  },
+  "rho_eff": [
+   0.642511836577573,
+   2.7755575615628914e-17
+  ],
+  "T": {
+   "ce_ota": 0.3661569500186551,
+   "ce_dig": 0.37608627936503236,
+   "ce_none": 0.5331246040460211,
+   "delta": -0.009929329346377283,
+   "ci": [
+    -0.018216244131125374,
+    -0.0026568349992214684
+   ],
+   "class": "tie",
+   "none_noninferior": false,
+   "acc_ota": 0.9023590087890625,
+   "acc_dig": 0.8952217102050781,
+   "acc_none": 0.8290214538574219,
+   "ref_dig_grad_best_ce": 0.39826852654205447
+  },
+  "4T": {
+   "ce_ota": 0.3233612974903457,
+   "ce_dig": 0.3457526875757877,
+   "ce_none": 0.431227850364698,
+   "delta": -0.02239139008544206,
+   "ci": [
+    -0.03488502259082539,
+    -0.00966374781257782
+   ],
+   "class": "ota",
+   "none_noninferior": false,
+   "acc_ota": 0.8939781188964844,
+   "acc_dig": 0.8855857849121094,
+   "acc_none": 0.83990478515625,
+   "ref_dig_grad_best_ce": 0.30436065574491034
+  },
+  "uses_ota_to_dig_T": 29623.93678235223,
+  "uses_ratio_dig_over_ota": 1.106132525219294,
+  "ledger": {
+   "ota": {
+    "per_update_uses": 162.83944403015005,
+    "per_update_bits": 16,
+    "once_uses": 0,
+    "updates_at_T": 201
+   },
+   "dig_seed": {
+    "per_update_uses": 147.03666418090023,
+    "per_update_bits": 96,
+    "once_uses": 0,
+    "updates_at_T": 222
+   },
+   "none": {
+    "per_update_uses": 128,
+    "per_update_bits": 0,
+    "once_uses": 0,
+    "updates_at_T": 256
+   }
+  }
+ },
+ {
+  "cell": {
+   "name": "E1_s15_d0.3",
+   "block": "E1",
+   "snr_ul": 10,
+   "snr_dl": 15,
+   "d": 0.3,
+   "spectrum": "iso"
+  },
+  "ota_cfg": {
+   "f": 0.25,
+   "lr": 0.01,
+   "npp": 0
+  },
+  "dig_cfg": {
+   "B": 4,
+   "Np": 1,
+   "f": 0.0625,
+   "lr": 0.03
+  },
+  "rho_eff": [
+   0.29056421408912425,
+   2.7755575615628914e-17
+  ],
+  "T": {
+   "ce_ota": 0.4388806776697012,
+   "ce_dig": 0.37608627936503236,
+   "ce_none": 0.5331246040460211,
+   "delta": 0.06279439830466878,
+   "ci": [
+    0.0529595620221804,
+    0.07192619360245213
+   ],
+   "class": "dig",
+   "none_noninferior": false,
+   "acc_ota": 0.8784637451171875,
+   "acc_dig": 0.8952217102050781,
+   "acc_none": 0.8290214538574219,
+   "ref_dig_grad_best_ce": 0.39826852654205447
+  },
+  "4T": {
+   "ce_ota": 0.30975016897758945,
+   "ce_dig": 0.3457526875757877,
+   "ce_none": 0.431227850364698,
+   "delta": -0.036002518598198294,
+   "ci": [
+    -0.04821199448968775,
+    -0.023874575976024475
+   ],
+   "class": "ota",
+   "none_noninferior": false,
+   "acc_ota": 0.8975334167480469,
+   "acc_dig": 0.8855857849121094,
+   "acc_none": 0.83990478515625,
+   "ref_dig_grad_best_ce": 0.30436065574491034
+  },
+  "uses_ota_to_dig_T": 51036.00003344843,
+  "uses_ratio_dig_over_ota": 0.6420565870860612,
+  "ledger": {
+   "ota": {
+    "per_update_uses": 162.83944403015005,
+    "per_update_bits": 16,
+    "once_uses": 0,
+    "updates_at_T": 201
+   },
+   "dig_seed": {
+    "per_update_uses": 147.03666418090023,
+    "per_update_bits": 96,
+    "once_uses": 0,
+    "updates_at_T": 222
+   },
+   "none": {
+    "per_update_uses": 128,
+    "per_update_bits": 0,
+    "once_uses": 0,
+    "updates_at_T": 256
+   }
+  }
+ },
+ {
+  "cell": {
+   "name": "E1_s15_d0.4",
+   "block": "E1",
+   "snr_ul": 10,
+   "snr_dl": 15,
+   "d": 0.4,
+   "spectrum": "iso"
+  },
+  "ota_cfg": {
+   "f": 0.0625,
+   "lr": 0.01,
+   "npp": 64
+  },
+  "dig_cfg": {
+   "B": 4,
+   "Np": 1,
+   "f": 0.0625,
+   "lr": 0.03
+  },
+  "rho_eff": [
+   -0.05496036024345223,
+   0.0
+  ],
+  "T": {
+   "ce_ota": 0.5662914502076808,
+   "ce_dig": 0.37608627936503236,
+   "ce_none": 0.5331246040460211,
+   "delta": 0.19020517084264835,
+   "ci": [
+    0.17495460548586086,
+    0.20644549949186417
+   ],
+   "class": "dig",
+   "none_noninferior": false,
+   "acc_ota": 0.8143577575683594,
+   "acc_dig": 0.8952217102050781,
+   "acc_none": 0.8290214538574219,
+   "ref_dig_grad_best_ce": 0.39826852654205447
+  },
+  "4T": {
+   "ce_ota": 0.48423231201997935,
+   "ce_dig": 0.3457526875757877,
+   "ce_none": 0.431227850364698,
+   "delta": 0.13847962444419165,
+   "ci": [
+    0.11630696897719243,
+    0.1626008440138828
+   ],
+   "class": "dig",
+   "none_noninferior": false,
+   "acc_ota": 0.8204727172851562,
+   "acc_dig": 0.8855857849121094,
+   "acc_none": 0.83990478515625,
+   "ref_dig_grad_best_ce": 0.30436065574491034
+  },
+  "uses_ota_to_dig_T": Infinity,
+  "uses_ratio_dig_over_ota": 0.0,
+  "ledger": {
+   "ota": {
+    "per_update_uses": 138.83944403015005,
+    "per_update_bits": 16,
+    "once_uses": 192,
+    "updates_at_T": 234
+   },
+   "dig_seed": {
+    "per_update_uses": 147.03666418090023,
+    "per_update_bits": 96,
+    "once_uses": 0,
+    "updates_at_T": 222
+   },
+   "none": {
+    "per_update_uses": 128,
+    "per_update_bits": 0,
+    "once_uses": 0,
+    "updates_at_T": 256
+   }
+  }
+ },
+ {
+  "cell": {
+   "name": "E1_s15_d0.61",
+   "block": "E1",
+   "snr_ul": 10,
+   "snr_dl": 15,
+   "d": 0.61,
+   "spectrum": "iso"
+  },
+  "ota_cfg": {
+   "f": 1.0,
+   "lr": 0.03,
+   "npp": 64
+  },
+  "dig_cfg": {
+   "B": 4,
+   "Np": 1,
+   "f": 0.0625,
+   "lr": 0.03
+  },
+  "rho_eff": [
+   -0.4027591791365679,
+   -2.0816681711721685e-17
+  ],
+  "T": {
+   "ce_ota": 0.4084038155042703,
+   "ce_dig": 0.37608627936503236,
+   "ce_none": 0.5331246040460211,
+   "delta": 0.032317536139237914,
+   "ci": [
+    0.023408436241611836,
+    0.040298173322159146
+   ],
+   "class": "dig",
+   "none_noninferior": false,
+   "acc_ota": 0.9053611755371094,
+   "acc_dig": 0.8952217102050781,
+   "acc_none": 0.8290214538574219,
+   "ref_dig_grad_best_ce": 0.39826852654205447
+  },
+  "4T": {
+   "ce_ota": 0.31655347487314733,
+   "ce_dig": 0.3457526875757877,
+   "ce_none": 0.431227850364698,
+   "delta": -0.029199212702640413,
+   "ci": [
+    -0.03968275040112671,
+    -0.019379310444389095
+   ],
+   "class": "ota",
+   "none_noninferior": false,
+   "acc_ota": 0.9003143310546875,
+   "acc_dig": 0.8855857849121094,
+   "acc_none": 0.83990478515625,
+   "ref_dig_grad_best_ce": 0.30436065574491034
+  },
+  "uses_ota_to_dig_T": 44311.24937992008,
+  "uses_ratio_dig_over_ota": 0.7394961879555809,
+  "ledger": {
+   "ota": {
+    "per_update_uses": 258.83944403015005,
+    "per_update_bits": 16,
+    "once_uses": 192,
+    "updates_at_T": 125
+   },
+   "dig_seed": {
+    "per_update_uses": 147.03666418090023,
+    "per_update_bits": 96,
+    "once_uses": 0,
+    "updates_at_T": 222
+   },
+   "none": {
+    "per_update_uses": 128,
+    "per_update_bits": 0,
+    "once_uses": 0,
+    "updates_at_T": 256
+   }
+  }
+ },
+ {
+  "cell": {
+   "name": "E1_s20_d0.0",
+   "block": "E1",
+   "snr_ul": 10,
+   "snr_dl": 20,
+   "d": 0.0,
+   "spectrum": "iso"
+  },
+  "ota_cfg": {
+   "f": 0.25,
+   "lr": 0.03,
+   "npp": 0
+  },
+  "dig_cfg": {
+   "B": 2,
+   "Np": 1,
+   "f": 0.25,
+   "lr": 0.03
+  },
+  "rho_eff": [
+   1.0,
+   0.0
+  ],
+  "T": {
+   "ce_ota": 0.3511121644806799,
+   "ce_dig": 0.36293545268170396,
+   "ce_none": 0.5331246040460211,
+   "delta": -0.011823288201024058,
+   "ci": [
+    -0.016633281679396622,
+    -0.007295448762137028
+   ],
+   "class": "tie",
+   "none_noninferior": false,
+   "acc_ota": 0.9089508056640625,
+   "acc_dig": 0.9048919677734375,
+   "acc_none": 0.8290214538574219,
+   "ref_dig_grad_best_ce": 0.3868636891019317
+  },
+  "4T": {
+   "ce_ota": 0.29619066727634125,
+   "ce_dig": 0.30255455773563933,
+   "ce_none": 0.431227850364698,
+   "delta": -0.006363890459298067,
+   "ci": [
+    -0.014641396329870299,
+    0.001910712006486158
+   ],
+   "class": "tie",
+   "none_noninferior": false,
+   "acc_ota": 0.904022216796875,
+   "acc_dig": 0.9023246765136719,
+   "acc_none": 0.83990478515625,
+   "ref_dig_grad_best_ce": 0.3010507212172776
+  },
+  "uses_ota_to_dig_T": 28912.772726913605,
+  "uses_ratio_dig_over_ota": 1.1333399362800558,
+  "ledger": {
+   "ota": {
+    "per_update_uses": 162.2017934484685,
+    "per_update_bits": 16,
+    "once_uses": 0,
+    "updates_at_T": 202
+   },
+   "dig_seed": {
+    "per_update_uses": 171.2286951754961,
+    "per_update_bits": 256,
+    "once_uses": 0,
+    "updates_at_T": 191
+   },
+   "none": {
+    "per_update_uses": 128,
+    "per_update_bits": 0,
+    "once_uses": 0,
+    "updates_at_T": 256
+   }
+  }
+ },
+ {
+  "cell": {
+   "name": "E1_s20_d0.1",
+   "block": "E1",
+   "snr_ul": 10,
+   "snr_dl": 20,
+   "d": 0.1,
+   "spectrum": "iso"
+  },
+  "ota_cfg": {
+   "f": 0.25,
+   "lr": 0.03,
+   "npp": 64
+  },
+  "dig_cfg": {
+   "B": 2,
+   "Np": 1,
+   "f": 0.25,
+   "lr": 0.03
+  },
+  "rho_eff": [
+   0.9037126420924663,
+   1.3877787807814457e-17
+  ],
+  "T": {
+   "ce_ota": 0.3532427675099542,
+   "ce_dig": 0.36293545268170396,
+   "ce_none": 0.5331246040460211,
+   "delta": -0.00969268517174973,
+   "ci": [
+    -0.01364329520146812,
+    -0.006127452862867875
+   ],
+   "class": "tie",
+   "none_noninferior": false,
+   "acc_ota": 0.9084739685058594,
+   "acc_dig": 0.9048919677734375,
+   "acc_none": 0.8290214538574219,
+   "ref_dig_grad_best_ce": 0.3868636891019317
+  },
+  "4T": {
+   "ce_ota": 0.29457259202949493,
+   "ce_dig": 0.30255455773563933,
+   "ce_none": 0.431227850364698,
+   "delta": -0.007981965706144385,
+   "ci": [
+    -0.014655862323408767,
+    -0.0015546204854976465
+   ],
+   "class": "tie",
+   "none_noninferior": false,
+   "acc_ota": 0.9048118591308594,
+   "acc_dig": 0.9023246765136719,
+   "acc_none": 0.83990478515625,
+   "ref_dig_grad_best_ce": 0.3010507212172776
+  },
+  "uses_ota_to_dig_T": 29253.62676710503,
+  "uses_ratio_dig_over_ota": 1.1201346164998178,
+  "ledger": {
+   "ota": {
+    "per_update_uses": 162.2017934484685,
+    "per_update_bits": 16,
+    "once_uses": 192,
+    "updates_at_T": 200
+   },
+   "dig_seed": {
+    "per_update_uses": 171.2286951754961,
+    "per_update_bits": 256,
+    "once_uses": 0,
+    "updates_at_T": 191
+   },
+   "none": {
+    "per_update_uses": 128,
+    "per_update_bits": 0,
+    "once_uses": 0,
+    "updates_at_T": 256
+   }
+  }
+ },
+ {
+  "cell": {
+   "name": "E1_s20_d0.2",
+   "block": "E1",
+   "snr_ul": 10,
+   "snr_dl": 20,
+   "d": 0.2,
+   "spectrum": "iso"
+  },
+  "ota_cfg": {
+   "f": 0.25,
+   "lr": 0.03,
+   "npp": 64
+  },
+  "dig_cfg": {
+   "B": 2,
+   "Np": 1,
+   "f": 0.25,
+   "lr": 0.03
+  },
+  "rho_eff": [
+   0.642511836577573,
+   2.7755575615628914e-17
+  ],
+  "T": {
+   "ce_ota": 0.36399657213542064,
+   "ce_dig": 0.36293545268170396,
+   "ce_none": 0.5331246040460211,
+   "delta": 0.0010611194537167024,
+   "ci": [
+    -0.003033182488582563,
+    0.005100689975843933
+   ],
+   "class": "tie",
+   "none_noninferior": false,
+   "acc_ota": 0.9041786193847656,
+   "acc_dig": 0.9048919677734375,
+   "acc_none": 0.8290214538574219,
+   "ref_dig_grad_best_ce": 0.3868636891019317
+  },
+  "4T": {
+   "ce_ota": 0.3298231341908021,
+   "ce_dig": 0.30255455773563933,
+   "ce_none": 0.431227850364698,
+   "delta": 0.027268576455162848,
+   "ci": [
+    0.01801247764732026,
+    0.03692663317624179
+   ],
+   "class": "dig",
+   "none_noninferior": false,
+   "acc_ota": 0.8913612365722656,
+   "acc_dig": 0.9023246765136719,
+   "acc_none": 0.83990478515625,
+   "ref_dig_grad_best_ce": 0.3010507212172776
+  },
+  "uses_ota_to_dig_T": 33312.45558177701,
+  "uses_ratio_dig_over_ota": 0.9836560958275665,
+  "ledger": {
+   "ota": {
+    "per_update_uses": 162.2017934484685,
+    "per_update_bits": 16,
+    "once_uses": 192,
+    "updates_at_T": 200
+   },
+   "dig_seed": {
+    "per_update_uses": 171.2286951754961,
+    "per_update_bits": 256,
+    "once_uses": 0,
+    "updates_at_T": 191
+   },
+   "none": {
+    "per_update_uses": 128,
+    "per_update_bits": 0,
+    "once_uses": 0,
+    "updates_at_T": 256
+   }
+  }
+ },
+ {
+  "cell": {
+   "name": "E1_s20_d0.3",
+   "block": "E1",
+   "snr_ul": 10,
+   "snr_dl": 20,
+   "d": 0.3,
+   "spectrum": "iso"
+  },
+  "ota_cfg": {
+   "f": 0.25,
+   "lr": 0.03,
+   "npp": 0
+  },
+  "dig_cfg": {
+   "B": 2,
+   "Np": 1,
+   "f": 0.25,
+   "lr": 0.03
+  },
+  "rho_eff": [
+   0.29056421408912425,
+   2.7755575615628914e-17
+  ],
+  "T": {
+   "ce_ota": 0.4424289733032499,
+   "ce_dig": 0.36293545268170396,
+   "ce_none": 0.5331246040460211,
+   "delta": 0.07949352062154591,
+   "ci": [
+    0.06759496541664604,
+    0.09329527438006906
+   ],
+   "class": "dig",
+   "none_noninferior": false,
+   "acc_ota": 0.8697891235351562,
+   "acc_dig": 0.9048919677734375,
+   "acc_none": 0.8290214538574219,
+   "ref_dig_grad_best_ce": 0.3868636891019317
+  },
+  "4T": {
+   "ce_ota": 0.4129431124233077,
+   "ce_dig": 0.30255455773563933,
+   "ce_none": 0.431227850364698,
+   "delta": 0.11038855468766845,
+   "ci": [
+    0.09259344451055776,
+    0.12848649922578192
+   ],
+   "class": "dig",
+   "none_noninferior": false,
+   "acc_ota": 0.8629646301269531,
+   "acc_dig": 0.9023246765136719,
+   "acc_none": 0.83990478515625,
+   "ref_dig_grad_best_ce": 0.3010507212172776
+  },
+  "uses_ota_to_dig_T": Infinity,
+  "uses_ratio_dig_over_ota": 0.0,
+  "ledger": {
+   "ota": {
+    "per_update_uses": 162.2017934484685,
+    "per_update_bits": 16,
+    "once_uses": 0,
+    "updates_at_T": 202
+   },
+   "dig_seed": {
+    "per_update_uses": 171.2286951754961,
+    "per_update_bits": 256,
+    "once_uses": 0,
+    "updates_at_T": 191
+   },
+   "none": {
+    "per_update_uses": 128,
+    "per_update_bits": 0,
+    "once_uses": 0,
+    "updates_at_T": 256
+   }
+  }
+ },
+ {
+  "cell": {
+   "name": "E1_s20_d0.4",
+   "block": "E1",
+   "snr_ul": 10,
+   "snr_dl": 20,
+   "d": 0.4,
+   "spectrum": "iso"
+  },
+  "ota_cfg": {
+   "f": 0.0625,
+   "lr": 0.01,
+   "npp": 64
+  },
+  "dig_cfg": {
+   "B": 2,
+   "Np": 1,
+   "f": 0.25,
+   "lr": 0.03
+  },
+  "rho_eff": [
+   -0.05496036024345223,
+   0.0
+  ],
+  "T": {
+   "ce_ota": 0.565638965830981,
+   "ce_dig": 0.36293545268170396,
+   "ce_none": 0.5331246040460211,
+   "delta": 0.20270351314927718,
+   "ci": [
+    0.18627616618849224,
+    0.2194627971547862
+   ],
+   "class": "dig",
+   "none_noninferior": false,
+   "acc_ota": 0.8146324157714844,
+   "acc_dig": 0.9048919677734375,
+   "acc_none": 0.8290214538574219,
+   "ref_dig_grad_best_ce": 0.3868636891019317
+  },
+  "4T": {
+   "ce_ota": 0.4988971054470871,
+   "ce_dig": 0.30255455773563933,
+   "ce_none": 0.431227850364698,
+   "delta": 0.1963425477114478,
+   "ci": [
+    0.17242476754513422,
+    0.22144510995162087
+   ],
+   "class": "dig",
+   "none_noninferior": false,
+   "acc_ota": 0.8136177062988281,
+   "acc_dig": 0.9023246765136719,
+   "acc_none": 0.83990478515625,
+   "ref_dig_grad_best_ce": 0.3010507212172776
+  },
+  "uses_ota_to_dig_T": Infinity,
+  "uses_ratio_dig_over_ota": 0.0,
+  "ledger": {
+   "ota": {
+    "per_update_uses": 138.2017934484685,
+    "per_update_bits": 16,
+    "once_uses": 192,
+    "updates_at_T": 235
+   },
+   "dig_seed": {
+    "per_update_uses": 171.2286951754961,
+    "per_update_bits": 256,
+    "once_uses": 0,
+    "updates_at_T": 191
+   },
+   "none": {
+    "per_update_uses": 128,
+    "per_update_bits": 0,
+    "once_uses": 0,
+    "updates_at_T": 256
+   }
+  }
+ },
+ {
+  "cell": {
+   "name": "E1_s20_d0.61",
+   "block": "E1",
+   "snr_ul": 10,
+   "snr_dl": 20,
+   "d": 0.61,
+   "spectrum": "iso"
+  },
+  "ota_cfg": {
+   "f": 1.0,
+   "lr": 0.03,
+   "npp": 64
+  },
+  "dig_cfg": {
+   "B": 2,
+   "Np": 1,
+   "f": 0.25,
+   "lr": 0.03
+  },
+  "rho_eff": [
+   -0.4027591791365679,
+   -2.0816681711721685e-17
+  ],
+  "T": {
+   "ce_ota": 0.4057941976968389,
+   "ce_dig": 0.36293545268170396,
+   "ce_none": 0.5331246040460211,
+   "delta": 0.04285874501513493,
+   "ci": [
+    0.038396170606270166,
+    0.04727534113110506
+   ],
+   "class": "dig",
+   "none_noninferior": false,
+   "acc_ota": 0.9063529968261719,
+   "acc_dig": 0.9048919677734375,
+   "acc_none": 0.8290214538574219,
+   "ref_dig_grad_best_ce": 0.3868636891019317
+  },
+  "4T": {
+   "ce_ota": 0.3138740783644104,
+   "ce_dig": 0.30255455773563933,
+   "ce_none": 0.431227850364698,
+   "delta": 0.011319520628771155,
+   "ci": [
+    0.003275152452597239,
+    0.019000286423884585
+   ],
+   "class": "tie",
+   "none_noninferior": false,
+   "acc_ota": 0.901153564453125,
+   "acc_dig": 0.9023246765136719,
+   "acc_none": 0.83990478515625,
+   "ref_dig_grad_best_ce": 0.3010507212172776
+  },
+  "uses_ota_to_dig_T": 49849.824581867215,
+  "uses_ratio_dig_over_ota": 0.6573343090944256,
+  "ledger": {
+   "ota": {
+    "per_update_uses": 258.2017934484685,
+    "per_update_bits": 16,
+    "once_uses": 192,
+    "updates_at_T": 126
+   },
+   "dig_seed": {
+    "per_update_uses": 171.2286951754961,
+    "per_update_bits": 256,
+    "once_uses": 0,
+    "updates_at_T": 191
+   },
+   "none": {
+    "per_update_uses": 128,
+    "per_update_bits": 0,
+    "once_uses": 0,
+    "updates_at_T": 256
+   }
+  }
+ },
+ {
+  "cell": {
+   "name": "E2_iso_pedestrian_s5",
+   "block": "E2",
+   "scenario": "iso",
+   "mover": "pedestrian",
+   "speed_mps": 0.83,
+   "snr_ul": 5,
+   "snr_dl": 5,
+   "d": 0.0484,
+   "spectrum": "iso"
+  },
+  "ota_cfg": {
+   "f": 1.0,
+   "lr": 0.03,
+   "npp": 0
+  },
+  "dig_cfg": {
+   "B": 4,
+   "Np": 4,
+   "f": 0.25,
+   "lr": 0.03
+  },
+  "rho_eff": [
+   0.9770131519376845,
+   1.3877787807814457e-17
+  ],
+  "T": {
+   "ce_ota": 0.6703730597466261,
+   "ce_dig": 0.7063074973279033,
+   "ce_none": 0.9837976841895574,
+   "delta": -0.03593443758127721,
+   "ci": [
+    -0.04199171129424471,
+    -0.030076078516468777
+   ],
+   "class": "ota",
+   "none_noninferior": false,
+   "acc_ota": 0.7702445983886719,
+   "acc_dig": 0.7580718994140625,
+   "acc_none": 0.6237030029296875,
+   "ref_dig_grad_best_ce": 0.7320504715178722
+  },
+  "4T": {
+   "ce_ota": 0.6501223847641933,
+   "ce_dig": 0.6758279355253728,
+   "ce_none": 0.980397551738692,
+   "delta": -0.025705550761179502,
+   "ci": [
+    -0.031846146963561646,
+    -0.01926145774779452
+   ],
+   "class": "ota",
+   "none_noninferior": false,
+   "acc_ota": 0.7741279602050781,
+   "acc_dig": 0.7656707763671875,
+   "acc_none": 0.6249237060546875,
+   "ref_dig_grad_best_ce": 0.6707171959868672
+  },
+  "uses_ota_to_dig_T": 19713.793910968045,
+  "uses_ratio_dig_over_ota": 1.6621863933440566,
+  "ledger": {
+   "ota": {
+    "per_update_uses": 262.11788257258195,
+    "per_update_bits": 16,
+    "once_uses": 0,
+    "updates_at_T": 125
+   },
+   "dig_seed": {
+    "per_update_uses": 306.8291817419662,
+    "per_update_bits": 384,
+    "once_uses": 0,
+    "updates_at_T": 106
+   },
+   "none": {
+    "per_update_uses": 128,
+    "per_update_bits": 0,
+    "once_uses": 0,
+    "updates_at_T": 256
+   }
+  }
+ },
+ {
+  "cell": {
+   "name": "E2_tunnel_pedestrian_s5",
+   "block": "E2",
+   "scenario": "tunnel",
+   "mover": "pedestrian",
+   "speed_mps": 0.83,
+   "snr_ul": 5,
+   "snr_dl": 5,
+   "d": 0.0484,
+   "spectrum": "vm",
+   "kappa": 10
+  },
+  "ota_cfg": {
+   "f": 1.0,
+   "lr": 0.03,
+   "npp": 64
+  },
+  "dig_cfg": {
+   "B": 4,
+   "Np": 4,
+   "f": 0.25,
+   "lr": 0.03
+  },
+  "rho_eff": [
+   0.9584426312952057,
+   0.28442589148127906
+  ],
+  "T": {
+   "ce_ota": 0.6692986929211775,
+   "ce_dig": 0.7063074973279033,
+   "ce_none": 0.9837976841895574,
+   "delta": -0.03700880440672586,
+   "ci": [
+    -0.0428100441348377,
+    -0.031367359990655895
+   ],
+   "class": "ota",
+   "none_noninferior": false,
+   "acc_ota": 0.7709579467773438,
+   "acc_dig": 0.7580718994140625,
+   "acc_none": 0.6237030029296875,
+   "ref_dig_grad_best_ce": 0.7320504715178722
+  },
+  "4T": {
+   "ce_ota": 0.6484458986244088,
+   "ce_dig": 0.6758279355253728,
+   "ce_none": 0.980397551738692,
+   "delta": -0.02738203690096383,
+   "ci": [
+    -0.033571669138320125,
+    -0.021028659357826947
+   ],
+   "class": "ota",
+   "none_noninferior": false,
+   "acc_ota": 0.7750816345214844,
+   "acc_dig": 0.7656707763671875,
+   "acc_none": 0.6249237060546875,
+   "ref_dig_grad_best_ce": 0.6707171959868672
+  },
+  "uses_ota_to_dig_T": 19782.181927923408,
+  "uses_ratio_dig_over_ota": 1.6564401297789375,
+  "ledger": {
+   "ota": {
+    "per_update_uses": 262.11788257258195,
+    "per_update_bits": 16,
+    "once_uses": 192,
+    "updates_at_T": 124
+   },
+   "dig_seed": {
+    "per_update_uses": 306.8291817419662,
+    "per_update_bits": 384,
+    "once_uses": 0,
+    "updates_at_T": 106
+   },
+   "none": {
+    "per_update_uses": 128,
+    "per_update_bits": 0,
+    "once_uses": 0,
+    "updates_at_T": 256
+   }
+  }
+ },
+ {
+  "cell": {
+   "name": "E2_tunnel_wide_pedestrian_s5",
+   "block": "E2",
+   "scenario": "tunnel_wide",
+   "mover": "pedestrian",
+   "speed_mps": 0.83,
+   "snr_ul": 5,
+   "snr_dl": 5,
+   "d": 0.0484,
+   "spectrum": "vm",
+   "kappa": 5
+  },
+  "ota_cfg": {
+   "f": 1.0,
+   "lr": 0.03,
+   "npp": 64
+  },
+  "dig_cfg": {
+   "B": 4,
+   "Np": 4,
+   "f": 0.25,
+   "lr": 0.03
+  },
+  "rho_eff": [
+   0.9622775593726772,
+   0.26811295871021623
+  ],
+  "T": {
+   "ce_ota": 0.6691409957092402,
+   "ce_dig": 0.7063074973279033,
+   "ce_none": 0.9837976841895574,
+   "delta": -0.03716650161866307,
+   "ci": [
+    -0.04291568488237444,
+    -0.03152029687550008
+   ],
+   "class": "ota",
+   "none_noninferior": false,
+   "acc_ota": 0.7708740234375,
+   "acc_dig": 0.7580718994140625,
+   "acc_none": 0.6237030029296875,
+   "ref_dig_grad_best_ce": 0.7320504715178722
+  },
+  "4T": {
+   "ce_ota": 0.6481977821266167,
+   "ce_dig": 0.6758279355253728,
+   "ce_none": 0.980397551738692,
+   "delta": -0.027630153398756054,
+   "ci": [
+    -0.03385269191697958,
+    -0.0213556763280265
+   ],
+   "class": "ota",
+   "none_noninferior": false,
+   "acc_ota": 0.775360107421875,
+   "acc_dig": 0.7656707763671875,
+   "acc_none": 0.6249237060546875,
+   "ref_dig_grad_best_ce": 0.6707171959868672
+  },
+  "uses_ota_to_dig_T": 19763.790805736167,
+  "uses_ratio_dig_over_ota": 1.6579815239943514,
+  "ledger": {
+   "ota": {
+    "per_update_uses": 262.11788257258195,
+    "per_update_bits": 16,
+    "once_uses": 192,
+    "updates_at_T": 124
+   },
+   "dig_seed": {
+    "per_update_uses": 306.8291817419662,
+    "per_update_bits": 384,
+    "once_uses": 0,
+    "updates_at_T": 106
+   },
+   "none": {
+    "per_update_uses": 128,
+    "per_update_bits": 0,
+    "once_uses": 0,
+    "updates_at_T": 256
+   }
+  }
+ },
+ {
+  "cell": {
+   "name": "E2_tunnel_los_pedestrian_s5",
+   "block": "E2",
+   "scenario": "tunnel_los",
+   "mover": "pedestrian",
+   "speed_mps": 0.83,
+   "snr_ul": 5,
+   "snr_dl": 5,
+   "d": 0.0484,
+   "spectrum": "vm",
+   "kappa": 10,
+   "K": 2.29,
+   "beta_deg": 0.0
+  },
+  "ota_cfg": {
+   "f": 1.0,
+   "lr": 0.03,
+   "npp": 64
+  },
+  "dig_cfg": {
+   "B": 2,
+   "Np": 4,
+   "f": 0.25,
+   "lr": 0.03
+  },
+  "rho_eff": [
+   0.9554303775423643,
+   0.2948767733784756
+  ],
+  "T": {
+   "ce_ota": 0.17749030288083006,
+   "ce_dig": 0.19079711081556883,
+   "ce_none": 0.7000259626134818,
+   "delta": -0.013306807934738759,
+   "ci": [
+    -0.016153856416343655,
+    -0.010550710596315498
+   ],
+   "class": "tie",
+   "none_noninferior": false,
+   "acc_ota": 0.9469985961914062,
+   "acc_dig": 0.9416656494140625,
+   "acc_none": 0.7450370788574219,
+   "ref_dig_grad_best_ce": 0.2142681686638911
+  },
+  "4T": {
+   "ce_ota": 0.1592369151260909,
+   "ce_dig": 0.17556260202335505,
+   "ce_none": 0.6949413801516966,
+   "delta": -0.016325686897264165,
+   "ci": [
+    -0.022166526111165666,
+    -0.010688762445740217
+   ],
+   "class": "tie",
+   "none_noninferior": false,
+   "acc_ota": 0.9469375610351562,
+   "acc_dig": 0.9410476684570312,
+   "acc_none": 0.7459487915039062,
+   "ref_dig_grad_best_ce": 0.1796359093658053
+  },
+  "uses_ota_to_dig_T": 23430.47684044187,
+  "uses_ratio_dig_over_ota": 1.3985204066970256,
+  "ledger": {
+   "ota": {
+    "per_update_uses": 261.862602434118,
+    "per_update_bits": 16,
+    "once_uses": 192,
+    "updates_at_T": 124
+   },
+   "dig_seed": {
+    "per_update_uses": 253.8016389458876,
+    "per_update_bits": 256,
+    "once_uses": 0,
+    "updates_at_T": 129
+   },
+   "none": {
+    "per_update_uses": 128,
+    "per_update_bits": 0,
+    "once_uses": 0,
+    "updates_at_T": 256
+   }
+  }
+ },
+ {
+  "cell": {
+   "name": "E2_iso_rail_train_s5",
+   "block": "E2",
+   "scenario": "iso",
+   "mover": "rail_train",
+   "speed_mps": 4.0,
+   "snr_ul": 5,
+   "snr_dl": 5,
+   "d": 0.2333,
+   "spectrum": "iso"
+  },
+  "ota_cfg": {
+   "f": 1.0,
+   "lr": 0.03,
+   "npp": 64
+  },
+  "dig_cfg": {
+   "B": 4,
+   "Np": 4,
+   "f": 0.25,
+   "lr": 0.03
+  },
+  "rho_eff": [
+   0.5307874989748709,
+   2.7755575615628914e-17
+  ],
+  "T": {
+   "ce_ota": 0.7069058600234484,
+   "ce_dig": 0.7063074973279033,
+   "ce_none": 0.9837976841895574,
+   "delta": 0.0005983626955450051,
+   "ci": [
+    -0.0071110220651062345,
+    0.008508493557180122
+   ],
+   "class": "tie",
+   "none_noninferior": false,
+   "acc_ota": 0.7572250366210938,
+   "acc_dig": 0.7580718994140625,
+   "acc_none": 0.6237030029296875,
+   "ref_dig_grad_best_ce": 0.7320504715178722
+  },
+  "4T": {
+   "ce_ota": 0.678958263754492,
+   "ce_dig": 0.6758279355253728,
+   "ce_none": 0.980397551738692,
+   "delta": 0.0031303282291191455,
+   "ci": [
+    -0.003500869493041845,
+    0.009958077443791
+   ],
+   "class": "tie",
+   "none_noninferior": false,
+   "acc_ota": 0.7642936706542969,
+   "acc_dig": 0.7656707763671875,
+   "acc_none": 0.6249237060546875,
+   "ref_dig_grad_best_ce": 0.6707171959868672
+  },
+  "uses_ota_to_dig_T": 33410.00069247456,
+  "uses_ratio_dig_over_ota": 0.980784176020111,
+  "ledger": {
+   "ota": {
+    "per_update_uses": 262.11788257258195,
+    "per_update_bits": 16,
+    "once_uses": 192,
+    "updates_at_T": 124
+   },
+   "dig_seed": {
+    "per_update_uses": 306.8291817419662,
+    "per_update_bits": 384,
+    "once_uses": 0,
+    "updates_at_T": 106
+   },
+   "none": {
+    "per_update_uses": 128,
+    "per_update_bits": 0,
+    "once_uses": 0,
+    "updates_at_T": 256
+   }
+  }
+ },
+ {
+  "cell": {
+   "name": "E2_tunnel_rail_train_s5",
+   "block": "E2",
+   "scenario": "tunnel",
+   "mover": "rail_train",
+   "speed_mps": 4.0,
+   "snr_ul": 5,
+   "snr_dl": 5,
+   "d": 0.2333,
+   "spectrum": "vm",
+   "kappa": 10
+  },
+  "ota_cfg": {
+   "f": 1.0,
+   "lr": 0.03,
+   "npp": 64
+  },
+  "dig_cfg": {
+   "B": 4,
+   "Np": 4,
+   "f": 0.25,
+   "lr": 0.03
+  },
+  "rho_eff": [
+   0.17773878095464324,
+   0.9783743556322264
+  ],
+  "T": {
+   "ce_ota": 0.6693253652740152,
+   "ce_dig": 0.7063074973279033,
+   "ce_none": 0.9837976841895574,
+   "delta": -0.03698213205388817,
+   "ci": [
+    -0.0431046269999681,
+    -0.03102786061580777
+   ],
+   "class": "ota",
+   "none_noninferior": false,
+   "acc_ota": 0.7715950012207031,
+   "acc_dig": 0.7580718994140625,
+   "acc_none": 0.6237030029296875,
+   "ref_dig_grad_best_ce": 0.7320504715178722
+  },
+  "4T": {
+   "ce_ota": 0.6507241289386094,
+   "ce_dig": 0.6758279355253728,
+   "ce_none": 0.980397551738692,
+   "delta": -0.02510380658676325,
+   "ci": [
+    -0.03201494305788258,
+    -0.018215139771134495
+   ],
+   "class": "ota",
+   "none_noninferior": false,
+   "acc_ota": 0.7743034362792969,
+   "acc_dig": 0.7656707763671875,
+   "acc_none": 0.6249237060546875,
+   "ref_dig_grad_best_ce": 0.6707171959868672
+  },
+  "uses_ota_to_dig_T": 19642.669126322577,
+  "uses_ratio_dig_over_ota": 1.6682050585522792,
+  "ledger": {
+   "ota": {
+    "per_update_uses": 262.11788257258195,
+    "per_update_bits": 16,
+    "once_uses": 192,
+    "updates_at_T": 124
+   },
+   "dig_seed": {
+    "per_update_uses": 306.8291817419662,
+    "per_update_bits": 384,
+    "once_uses": 0,
+    "updates_at_T": 106
+   },
+   "none": {
+    "per_update_uses": 128,
+    "per_update_bits": 0,
+    "once_uses": 0,
+    "updates_at_T": 256
+   }
+  }
+ },
+ {
+  "cell": {
+   "name": "E2_tunnel_wide_rail_train_s5",
+   "block": "E2",
+   "scenario": "tunnel_wide",
+   "mover": "rail_train",
+   "speed_mps": 4.0,
+   "snr_ul": 5,
+   "snr_dl": 5,
+   "d": 0.2333,
+   "spectrum": "vm",
+   "kappa": 5
+  },
+  "ota_cfg": {
+   "f": 1.0,
+   "lr": 0.03,
+   "npp": 64
+  },
+  "dig_cfg": {
+   "B": 4,
+   "Np": 4,
+   "f": 0.25,
+   "lr": 0.03
+  },
+  "rho_eff": [
+   0.24740940288930774,
+   0.944768496878094
+  ],
+  "T": {
+   "ce_ota": 0.6698828331847955,
+   "ce_dig": 0.7063074973279033,
+   "ce_none": 0.9837976841895574,
+   "delta": -0.036424664143107986,
+   "ci": [
+    -0.042423121288744425,
+    -0.0304425482347709
+   ],
+   "class": "ota",
+   "none_noninferior": false,
+   "acc_ota": 0.7710342407226562,
+   "acc_dig": 0.7580718994140625,
+   "acc_none": 0.6237030029296875,
+   "ref_dig_grad_best_ce": 0.7320504715178722
+  },
+  "4T": {
+   "ce_ota": 0.6499342590407944,
+   "ce_dig": 0.6758279355253728,
+   "ce_none": 0.980397551738692,
+   "delta": -0.02589367648457837,
+   "ci": [
+    -0.03253670438235412,
+    -0.019330816157351667
+   ],
+   "class": "ota",
+   "none_noninferior": false,
+   "acc_ota": 0.7742156982421875,
+   "acc_dig": 0.7656707763671875,
+   "acc_none": 0.6249237060546875,
+   "ref_dig_grad_best_ce": 0.6707171959868672
+  },
+  "uses_ota_to_dig_T": 19896.286056799174,
+  "uses_ratio_dig_over_ota": 1.646940534854351,
+  "ledger": {
+   "ota": {
+    "per_update_uses": 262.11788257258195,
+    "per_update_bits": 16,
+    "once_uses": 192,
+    "updates_at_T": 124
+   },
+   "dig_seed": {
+    "per_update_uses": 306.8291817419662,
+    "per_update_bits": 384,
+    "once_uses": 0,
+    "updates_at_T": 106
+   },
+   "none": {
+    "per_update_uses": 128,
+    "per_update_bits": 0,
+    "once_uses": 0,
+    "updates_at_T": 256
+   }
+  }
+ },
+ {
+  "cell": {
+   "name": "E2_tunnel_los_rail_train_s5",
+   "block": "E2",
+   "scenario": "tunnel_los",
+   "mover": "rail_train",
+   "speed_mps": 4.0,
+   "snr_ul": 5,
+   "snr_dl": 5,
+   "d": 0.2333,
+   "spectrum": "vm",
+   "kappa": 10,
+   "K": 2.29,
+   "beta_deg": 0.0
+  },
+  "ota_cfg": {
+   "f": 1.0,
+   "lr": 0.03,
+   "npp": 64
+  },
+  "dig_cfg": {
+   "B": 2,
+   "Np": 4,
+   "f": 0.25,
+   "lr": 0.03
+  },
+  "rho_eff": [
+   0.1269258193535876,
+   0.9895985752286651
+  ],
+  "T": {
+   "ce_ota": 0.17759446429841885,
+   "ce_dig": 0.19079711081556883,
+   "ce_none": 0.7000259626134818,
+   "delta": -0.013202646517149967,
+   "ci": [
+    -0.01663469098630984,
+    -0.009861102334888603
+   ],
+   "class": "tie",
+   "none_noninferior": false,
+   "acc_ota": 0.9466667175292969,
+   "acc_dig": 0.9416656494140625,
+   "acc_none": 0.7450370788574219,
+   "ref_dig_grad_best_ce": 0.2142681686638911
+  },
+  "4T": {
+   "ce_ota": 0.15932650803575282,
+   "ce_dig": 0.17556260202335505,
+   "ce_none": 0.6949413801516966,
+   "delta": -0.016236093987602257,
+   "ci": [
+    -0.022476471165800392,
+    -0.010235887217546386
+   ],
+   "class": "tie",
+   "none_noninferior": false,
+   "acc_ota": 0.94635009765625,
+   "acc_dig": 0.9410476684570312,
+   "acc_none": 0.7459487915039062,
+   "ref_dig_grad_best_ce": 0.1796359093658053
+  },
+  "uses_ota_to_dig_T": 23496.49405202097,
+  "uses_ratio_dig_over_ota": 1.3945910367500793,
+  "ledger": {
+   "ota": {
+    "per_update_uses": 261.862602434118,
+    "per_update_bits": 16,
+    "once_uses": 192,
+    "updates_at_T": 124
+   },
+   "dig_seed": {
+    "per_update_uses": 253.8016389458876,
+    "per_update_bits": 256,
+    "once_uses": 0,
+    "updates_at_T": 129
+   },
+   "none": {
+    "per_update_uses": 128,
+    "per_update_bits": 0,
+    "once_uses": 0,
+    "updates_at_T": 256
+   }
+  }
+ },
+ {
+  "cell": {
+   "name": "E2_iso_vehicle_people_s5",
+   "block": "E2",
+   "scenario": "iso",
+   "mover": "vehicle_people",
+   "speed_mps": 6.944444444444445,
+   "snr_ul": 5,
+   "snr_dl": 5,
+   "d": 0.4051,
+   "spectrum": "iso"
+  },
+  "ota_cfg": {
+   "f": 0.0625,
+   "lr": 0.01,
+   "npp": 64
+  },
+  "dig_cfg": {
+   "B": 4,
+   "Np": 4,
+   "f": 0.25,
+   "lr": 0.03
+  },
+  "rho_eff": [
+   -0.0706525017496978,
+   0.0
+  ],
+  "T": {
+   "ce_ota": 1.0044737541191222,
+   "ce_dig": 0.7063074973279033,
+   "ce_none": 0.9837976841895574,
+   "delta": 0.2981662567912188,
+   "ci": [
+    0.2777931993219251,
+    0.318414128562996
+   ],
+   "class": "dig",
+   "none_noninferior": false,
+   "acc_ota": 0.6174697875976562,
+   "acc_dig": 0.7580718994140625,
+   "acc_none": 0.6237030029296875,
+   "ref_dig_grad_best_ce": 0.7320504715178722
+  },
+  "4T": {
+   "ce_ota": 0.9818011281342724,
+   "ce_dig": 0.6758279355253728,
+   "ce_none": 0.980397551738692,
+   "delta": 0.30597319260889966,
+   "ci": [
+    0.2853324356351878,
+    0.3272512346264145
+   ],
+   "class": "dig",
+   "none_noninferior": false,
+   "acc_ota": 0.6290817260742188,
+   "acc_dig": 0.7656707763671875,
+   "acc_none": 0.6249237060546875,
+   "ref_dig_grad_best_ce": 0.6707171959868672
+  },
+  "uses_ota_to_dig_T": Infinity,
+  "uses_ratio_dig_over_ota": 0.0,
+  "ledger": {
+   "ota": {
+    "per_update_uses": 142.11788257258192,
+    "per_update_bits": 16,
+    "once_uses": 192,
+    "updates_at_T": 229
+   },
+   "dig_seed": {
+    "per_update_uses": 306.8291817419662,
+    "per_update_bits": 384,
+    "once_uses": 0,
+    "updates_at_T": 106
+   },
+   "none": {
+    "per_update_uses": 128,
+    "per_update_bits": 0,
+    "once_uses": 0,
+    "updates_at_T": 256
+   }
+  }
+ },
+ {
+  "cell": {
+   "name": "E2_tunnel_vehicle_people_s5",
+   "block": "E2",
+   "scenario": "tunnel",
+   "mover": "vehicle_people",
+   "speed_mps": 6.944444444444445,
+   "snr_ul": 5,
+   "snr_dl": 5,
+   "d": 0.4051,
+   "spectrum": "vm",
+   "kappa": 10
+  },
+  "ota_cfg": {
+   "f": 1.0,
+   "lr": 0.03,
+   "npp": 64
+  },
+  "dig_cfg": {
+   "B": 4,
+   "Np": 4,
+   "f": 0.25,
+   "lr": 0.03
+  },
+  "rho_eff": [
+   -0.7366953280554086,
+   0.6516431609382998
+  ],
+  "T": {
+   "ce_ota": 0.6694302394055399,
+   "ce_dig": 0.7063074973279033,
+   "ce_none": 0.9837976841895574,
+   "delta": -0.03687725792236347,
+   "ci": [
+    -0.0440830211259842,
+    -0.029578184786880367
+   ],
+   "class": "ota",
+   "none_noninferior": false,
+   "acc_ota": 0.7708740234375,
+   "acc_dig": 0.7580718994140625,
+   "acc_none": 0.6237030029296875,
+   "ref_dig_grad_best_ce": 0.7320504715178722
+  },
+  "4T": {
+   "ce_ota": 0.6472175058654401,
+   "ce_dig": 0.6758279355253728,
+   "ce_none": 0.980397551738692,
+   "delta": -0.02861042965993256,
+   "ci": [
+    -0.035635481705736126,
+    -0.021548325828175063
+   ],
+   "class": "ota",
+   "none_noninferior": false,
+   "acc_ota": 0.7753067016601562,
+   "acc_dig": 0.7656707763671875,
+   "acc_none": 0.6249237060546875,
+   "ref_dig_grad_best_ce": 0.6707171959868672
+  },
+  "uses_ota_to_dig_T": 19424.20419764755,
+  "uses_ratio_dig_over_ota": 1.6869674384893725,
+  "ledger": {
+   "ota": {
+    "per_update_uses": 262.11788257258195,
+    "per_update_bits": 16,
+    "once_uses": 192,
+    "updates_at_T": 124
+   },
+   "dig_seed": {
+    "per_update_uses": 306.8291817419662,
+    "per_update_bits": 384,
+    "once_uses": 0,
+    "updates_at_T": 106
+   },
+   "none": {
+    "per_update_uses": 128,
+    "per_update_bits": 0,
+    "once_uses": 0,
+    "updates_at_T": 256
+   }
+  }
+ },
+ {
+  "cell": {
+   "name": "E2_tunnel_wide_vehicle_people_s5",
+   "block": "E2",
+   "scenario": "tunnel_wide",
+   "mover": "vehicle_people",
+   "speed_mps": 6.944444444444445,
+   "snr_ul": 5,
+   "snr_dl": 5,
+   "d": 0.4051,
+   "spectrum": "vm",
+   "kappa": 5
+  },
+  "ota_cfg": {
+   "f": 1.0,
+   "lr": 0.03,
+   "npp": 64
+  },
+  "dig_cfg": {
+   "B": 4,
+   "Np": 4,
+   "f": 0.25,
+   "lr": 0.03
+  },
+  "rho_eff": [
+   -0.6227432280367013,
+   0.7002136323385898
+  ],
+  "T": {
+   "ce_ota": 0.6712143734657599,
+   "ce_dig": 0.7063074973279033,
+   "ce_none": 0.9837976841895574,
+   "delta": -0.035093123862143576,
+   "ci": [
+    -0.04259679111082218,
+    -0.02764972795431628
+   ],
+   "class": "ota",
+   "none_noninferior": false,
+   "acc_ota": 0.770263671875,
+   "acc_dig": 0.7580718994140625,
+   "acc_none": 0.6237030029296875,
+   "ref_dig_grad_best_ce": 0.7320504715178722
+  },
+  "4T": {
+   "ce_ota": 0.6477400435891969,
+   "ce_dig": 0.6758279355253728,
+   "ce_none": 0.980397551738692,
+   "delta": -0.028087891936175887,
+   "ci": [
+    -0.03500090658154355,
+    -0.02137369513130895
+   ],
+   "class": "ota",
+   "none_noninferior": false,
+   "acc_ota": 0.7755508422851562,
+   "acc_dig": 0.7656707763671875,
+   "acc_none": 0.6249237060546875,
+   "ref_dig_grad_best_ce": 0.6707171959868672
+  },
+  "uses_ota_to_dig_T": 19773.217252241182,
+  "uses_ratio_dig_over_ota": 1.657191117762383,
+  "ledger": {
+   "ota": {
+    "per_update_uses": 262.11788257258195,
+    "per_update_bits": 16,
+    "once_uses": 192,
+    "updates_at_T": 124
+   },
+   "dig_seed": {
+    "per_update_uses": 306.8291817419662,
+    "per_update_bits": 384,
+    "once_uses": 0,
+    "updates_at_T": 106
+   },
+   "none": {
+    "per_update_uses": 128,
+    "per_update_bits": 0,
+    "once_uses": 0,
+    "updates_at_T": 256
+   }
+  }
+ },
+ {
+  "cell": {
+   "name": "E2_tunnel_los_vehicle_people_s5",
+   "block": "E2",
+   "scenario": "tunnel_los",
+   "mover": "vehicle_people",
+   "speed_mps": 6.944444444444445,
+   "snr_ul": 5,
+   "snr_dl": 5,
+   "d": 0.4051,
+   "spectrum": "vm",
+   "kappa": 10,
+   "K": 2.29,
+   "beta_deg": 0.0
+  },
+  "ota_cfg": {
+   "f": 1.0,
+   "lr": 0.03,
+   "npp": 64
+  },
+  "dig_cfg": {
+   "B": 2,
+   "Np": 4,
+   "f": 0.25,
+   "lr": 0.03
+  },
+  "rho_eff": [
+   -0.7998535630937119,
+   0.5889434035876449
+  ],
+  "T": {
+   "ce_ota": 0.17575656001976628,
+   "ce_dig": 0.19079711081556883,
+   "ce_none": 0.7000259626134818,
+   "delta": -0.015040550795802543,
+   "ci": [
+    -0.018478808003238114,
+    -0.011633532525909632
+   ],
+   "class": "tie",
+   "none_noninferior": false,
+   "acc_ota": 0.9473114013671875,
+   "acc_dig": 0.9416656494140625,
+   "acc_none": 0.7450370788574219,
+   "ref_dig_grad_best_ce": 0.2142681686638911
+  },
+  "4T": {
+   "ce_ota": 0.16072918404287045,
+   "ce_dig": 0.17556260202335505,
+   "ce_none": 0.6949413801516966,
+   "delta": -0.01483341798048461,
+   "ci": [
+    -0.020952474644699445,
+    -0.008752377438924475
+   ],
+   "class": "tie",
+   "none_noninferior": false,
+   "acc_ota": 0.9461326599121094,
+   "acc_dig": 0.9410476684570312,
+   "acc_none": 0.7459487915039062,
+   "ref_dig_grad_best_ce": 0.1796359093658053
+  },
+  "uses_ota_to_dig_T": 23115.162024443176,
+  "uses_ratio_dig_over_ota": 1.4175976774616337,
+  "ledger": {
+   "ota": {
+    "per_update_uses": 261.862602434118,
+    "per_update_bits": 16,
+    "once_uses": 192,
+    "updates_at_T": 124
+   },
+   "dig_seed": {
+    "per_update_uses": 253.8016389458876,
+    "per_update_bits": 256,
+    "once_uses": 0,
+    "updates_at_T": 129
+   },
+   "none": {
+    "per_update_uses": 128,
+    "per_update_bits": 0,
+    "once_uses": 0,
+    "updates_at_T": 256
+   }
+  }
+ },
+ {
+  "cell": {
+   "name": "E2_iso_vehicle_materials_s5",
+   "block": "E2",
+   "scenario": "iso",
+   "mover": "vehicle_materials",
+   "speed_mps": 11.11111111111111,
+   "snr_ul": 5,
+   "snr_dl": 5,
+   "d": 0.6481,
+   "spectrum": "iso"
+  },
+  "ota_cfg": {
+   "f": 1.0,
+   "lr": 0.03,
+   "npp": 64
+  },
+  "dig_cfg": {
+   "B": 4,
+   "Np": 4,
+   "f": 0.25,
+   "lr": 0.03
+  },
+  "rho_eff": [
+   -0.3914058545131627,
+   -1.3877787807814457e-17
+  ],
+  "T": {
+   "ce_ota": 0.7389356141147405,
+   "ce_dig": 0.7063074973279033,
+   "ce_none": 0.9837976841895574,
+   "delta": 0.032628116786837066,
+   "ci": [
+    0.02548251053882291,
+    0.04003493350214366
+   ],
+   "class": "dig",
+   "none_noninferior": false,
+   "acc_ota": 0.7439765930175781,
+   "acc_dig": 0.7580718994140625,
+   "acc_none": 0.6237030029296875,
+   "ref_dig_grad_best_ce": 0.7320504715178722
+  },
+  "4T": {
+   "ce_ota": 0.7063670874057292,
+   "ce_dig": 0.6758279355253728,
+   "ce_none": 0.980397551738692,
+   "delta": 0.03053915188035642,
+   "ci": [
+    0.021706857694106397,
+    0.039176677278025034
+   ],
+   "class": "dig",
+   "none_noninferior": false,
+   "acc_ota": 0.754241943359375,
+   "acc_dig": 0.7656707763671875,
+   "acc_none": 0.6249237060546875,
+   "ref_dig_grad_best_ce": 0.6707171959868672
+  },
+  "uses_ota_to_dig_T": 90759.70446541406,
+  "uses_ratio_dig_over_ota": 0.36104128140354347,
+  "ledger": {
+   "ota": {
+    "per_update_uses": 262.11788257258195,
+    "per_update_bits": 16,
+    "once_uses": 192,
+    "updates_at_T": 124
+   },
+   "dig_seed": {
+    "per_update_uses": 306.8291817419662,
+    "per_update_bits": 384,
+    "once_uses": 0,
+    "updates_at_T": 106
+   },
+   "none": {
+    "per_update_uses": 128,
+    "per_update_bits": 0,
+    "once_uses": 0,
+    "updates_at_T": 256
+   }
+  }
+ },
+ {
+  "cell": {
+   "name": "E2_tunnel_vehicle_materials_s5",
+   "block": "E2",
+   "scenario": "tunnel",
+   "mover": "vehicle_materials",
+   "speed_mps": 11.11111111111111,
+   "snr_ul": 5,
+   "snr_dl": 5,
+   "d": 0.6481,
+   "spectrum": "vm",
+   "kappa": 10
+  },
+  "ota_cfg": {
+   "f": 1.0,
+   "lr": 0.03,
+   "npp": 64
+  },
+  "dig_cfg": {
+   "B": 4,
+   "Np": 4,
+   "f": 0.25,
+   "lr": 0.03
+  },
+  "rho_eff": [
+   -0.714113417174194,
+   -0.6421502123270031
+  ],
+  "T": {
+   "ce_ota": 0.6685033417238713,
+   "ce_dig": 0.7063074973279033,
+   "ce_none": 0.9837976841895574,
+   "delta": -0.03780415560403204,
+   "ci": [
+    -0.043811123975489884,
+    -0.031831878348864584
+   ],
+   "class": "ota",
+   "none_noninferior": false,
+   "acc_ota": 0.7713737487792969,
+   "acc_dig": 0.7580718994140625,
+   "acc_none": 0.6237030029296875,
+   "ref_dig_grad_best_ce": 0.7320504715178722
+  },
+  "4T": {
+   "ce_ota": 0.6530351134211634,
+   "ce_dig": 0.6758279355253728,
+   "ce_none": 0.980397551738692,
+   "delta": -0.022792822104209305,
+   "ci": [
+    -0.029063506945603314,
+    -0.016421036185917292
+   ],
+   "class": "ota",
+   "none_noninferior": false,
+   "acc_ota": 0.7737998962402344,
+   "acc_dig": 0.7656707763671875,
+   "acc_none": 0.6249237060546875,
+   "ref_dig_grad_best_ce": 0.6707171959868672
+  },
+  "uses_ota_to_dig_T": 19439.980988809377,
+  "uses_ratio_dig_over_ota": 1.6855983562361967,
+  "ledger": {
+   "ota": {
+    "per_update_uses": 262.11788257258195,
+    "per_update_bits": 16,
+    "once_uses": 192,
+    "updates_at_T": 124
+   },
+   "dig_seed": {
+    "per_update_uses": 306.8291817419662,
+    "per_update_bits": 384,
+    "once_uses": 0,
+    "updates_at_T": 106
+   },
+   "none": {
+    "per_update_uses": 128,
+    "per_update_bits": 0,
+    "once_uses": 0,
+    "updates_at_T": 256
+   }
+  }
+ },
+ {
+  "cell": {
+   "name": "E2_tunnel_wide_vehicle_materials_s5",
+   "block": "E2",
+   "scenario": "tunnel_wide",
+   "mover": "vehicle_materials",
+   "speed_mps": 11.11111111111111,
+   "snr_ul": 5,
+   "snr_dl": 5,
+   "d": 0.6481,
+   "spectrum": "vm",
+   "kappa": 5
+  },
+  "ota_cfg": {
+   "f": 1.0,
+   "lr": 0.03,
+   "npp": 64
+  },
+  "dig_cfg": {
+   "B": 4,
+   "Np": 4,
+   "f": 0.25,
+   "lr": 0.03
+  },
+  "rho_eff": [
+   -0.7293749312861949,
+   -0.47251648835693705
+  ],
+  "T": {
+   "ce_ota": 0.67409012492769,
+   "ce_dig": 0.7063074973279033,
+   "ce_none": 0.9837976841895574,
+   "delta": -0.03221737240021336,
+   "ci": [
+    -0.038201382612153244,
+    -0.02627662240467874
+   ],
+   "class": "ota",
+   "none_noninferior": false,
+   "acc_ota": 0.7696800231933594,
+   "acc_dig": 0.7580718994140625,
+   "acc_none": 0.6237030029296875,
+   "ref_dig_grad_best_ce": 0.7320504715178722
+  },
+  "4T": {
+   "ce_ota": 0.6569319575013637,
+   "ce_dig": 0.6758279355253728,
+   "ce_none": 0.980397551738692,
+   "delta": -0.018895978024008983,
+   "ci": [
+    -0.026265314682326305,
+    -0.011782840997479041
+   ],
+   "class": "tie",
+   "none_noninferior": false,
+   "acc_ota": 0.7721710205078125,
+   "acc_dig": 0.7656707763671875,
+   "acc_none": 0.6249237060546875,
+   "ref_dig_grad_best_ce": 0.6707171959868672
+  },
+  "uses_ota_to_dig_T": 20277.661283475234,
+  "uses_ratio_dig_over_ota": 1.6159654479830694,
+  "ledger": {
+   "ota": {
+    "per_update_uses": 262.11788257258195,
+    "per_update_bits": 16,
+    "once_uses": 192,
+    "updates_at_T": 124
+   },
+   "dig_seed": {
+    "per_update_uses": 306.8291817419662,
+    "per_update_bits": 384,
+    "once_uses": 0,
+    "updates_at_T": 106
+   },
+   "none": {
+    "per_update_uses": 128,
+    "per_update_bits": 0,
+    "once_uses": 0,
+    "updates_at_T": 256
+   }
+  }
+ },
+ {
+  "cell": {
+   "name": "E2_tunnel_los_vehicle_materials_s5",
+   "block": "E2",
+   "scenario": "tunnel_los",
+   "mover": "vehicle_materials",
+   "speed_mps": 11.11111111111111,
+   "snr_ul": 5,
+   "snr_dl": 5,
+   "d": 0.6481,
+   "spectrum": "vm",
+   "kappa": 10,
+   "K": 2.29,
+   "beta_deg": 0.0
+  },
+  "ota_cfg": {
+   "f": 1.0,
+   "lr": 0.03,
+   "npp": 64
+  },
+  "dig_cfg": {
+   "B": 2,
+   "Np": 4,
+   "f": 0.25,
+   "lr": 0.03
+  },
+  "rho_eff": [
+   -0.6328760559205207,
+   -0.7533734165779188
+  ],
+  "T": {
+   "ce_ota": 0.17592239922154285,
+   "ce_dig": 0.19079711081556883,
+   "ce_none": 0.7000259626134818,
+   "delta": -0.014874711594025996,
+   "ci": [
+    -0.018139427424468724,
+    -0.011750151502995588
+   ],
+   "class": "tie",
+   "none_noninferior": false,
+   "acc_ota": 0.9476242065429688,
+   "acc_dig": 0.9416656494140625,
+   "acc_none": 0.7450370788574219,
+   "ref_dig_grad_best_ce": 0.2142681686638911
+  },
+  "4T": {
+   "ce_ota": 0.1585198427825584,
+   "ce_dig": 0.17556260202335505,
+   "ce_none": 0.6949413801516966,
+   "delta": -0.017042759240796675,
+   "ci": [
+    -0.02204318124449534,
+    -0.012365528945509213
+   ],
+   "class": "tie",
+   "none_noninferior": false,
+   "acc_ota": 0.9471778869628906,
+   "acc_dig": 0.9410476684570312,
+   "acc_none": 0.7459487915039062,
+   "ref_dig_grad_best_ce": 0.1796359093658053
+  },
+  "uses_ota_to_dig_T": 22667.412692625967,
+  "uses_ratio_dig_over_ota": 1.4455994799379948,
+  "ledger": {
+   "ota": {
+    "per_update_uses": 261.862602434118,
+    "per_update_bits": 16,
+    "once_uses": 192,
+    "updates_at_T": 124
+   },
+   "dig_seed": {
+    "per_update_uses": 253.8016389458876,
+    "per_update_bits": 256,
+    "once_uses": 0,
+    "updates_at_T": 129
+   },
+   "none": {
+    "per_update_uses": 128,
+    "per_update_bits": 0,
+    "once_uses": 0,
+    "updates_at_T": 256
+   }
+  }
+ },
+ {
+  "cell": {
+   "name": "E2_iso_pedestrian_s10",
+   "block": "E2",
+   "scenario": "iso",
+   "mover": "pedestrian",
+   "speed_mps": 0.83,
+   "snr_ul": 10,
+   "snr_dl": 10,
+   "d": 0.0484,
+   "spectrum": "iso"
+  },
+  "ota_cfg": {
+   "f": 0.25,
+   "lr": 0.03,
+   "npp": 0
+  },
+  "dig_cfg": {
+   "B": 4,
+   "Np": 4,
+   "f": 0.0625,
+   "lr": 0.03
+  },
+  "rho_eff": [
+   0.9770131519376845,
+   1.3877787807814457e-17
+  ],
+  "T": {
+   "ce_ota": 0.3567427204282261,
+   "ce_dig": 0.37695991706007104,
+   "ce_none": 0.5331246040460211,
+   "delta": -0.020217196631845017,
+   "ci": [
+    -0.025492910405596567,
+    -0.015076789109918314
+   ],
+   "class": "ota",
+   "none_noninferior": false,
+   "acc_ota": 0.9066162109375,
+   "acc_dig": 0.89678955078125,
+   "acc_none": 0.8290214538574219,
+   "ref_dig_grad_best_ce": 0.41929456869234866
+  },
+  "4T": {
+   "ce_ota": 0.3040396186813446,
+   "ce_dig": 0.3486656892060102,
+   "ce_none": 0.431227850364698,
+   "delta": -0.04462607052466562,
+   "ci": [
+    -0.06140900931555218,
+    -0.028418633866498663
+   ],
+   "class": "ota",
+   "none_noninferior": false,
+   "acc_ota": 0.9014816284179688,
+   "acc_dig": 0.8857154846191406,
+   "acc_none": 0.83990478515625,
+   "ref_dig_grad_best_ce": 0.3104607313458112
+  },
+  "uses_ota_to_dig_T": 27136.642141070184,
+  "uses_ratio_dig_over_ota": 1.2075185953241794,
+  "ledger": {
+   "ota": {
+    "per_update_uses": 163.94321427808495,
+    "per_update_bits": 16,
+    "once_uses": 0,
+    "updates_at_T": 199
+   },
+   "dig_seed": {
+    "per_update_uses": 159.65928566850977,
+    "per_update_bits": 96,
+    "once_uses": 0,
+    "updates_at_T": 205
+   },
+   "none": {
+    "per_update_uses": 128,
+    "per_update_bits": 0,
+    "once_uses": 0,
+    "updates_at_T": 256
+   }
+  }
+ },
+ {
+  "cell": {
+   "name": "E2_tunnel_pedestrian_s10",
+   "block": "E2",
+   "scenario": "tunnel",
+   "mover": "pedestrian",
+   "speed_mps": 0.83,
+   "snr_ul": 10,
+   "snr_dl": 10,
+   "d": 0.0484,
+   "spectrum": "vm",
+   "kappa": 10
+  },
+  "ota_cfg": {
+   "f": 0.25,
+   "lr": 0.03,
+   "npp": 64
+  },
+  "dig_cfg": {
+   "B": 4,
+   "Np": 4,
+   "f": 0.0625,
+   "lr": 0.03
+  },
+  "rho_eff": [
+   0.9584426312952057,
+   0.28442589148127906
+  ],
+  "T": {
+   "ce_ota": 0.35611295310343427,
+   "ce_dig": 0.37695991706007104,
+   "ce_none": 0.5331246040460211,
+   "delta": -0.020846963956636797,
+   "ci": [
+    -0.02653359628831411,
+    -0.01499203011288351
+   ],
+   "class": "ota",
+   "none_noninferior": false,
+   "acc_ota": 0.9070396423339844,
+   "acc_dig": 0.89678955078125,
+   "acc_none": 0.8290214538574219,
+   "ref_dig_grad_best_ce": 0.41929456869234866
+  },
+  "4T": {
+   "ce_ota": 0.29808647859866055,
+   "ce_dig": 0.3486656892060102,
+   "ce_none": 0.431227850364698,
+   "delta": -0.05057921060734965,
+   "ci": [
+    -0.06813356261960037,
+    -0.033441304388416256
+   ],
+   "class": "ota",
+   "none_noninferior": false,
+   "acc_ota": 0.9035720825195312,
+   "acc_dig": 0.8857154846191406,
+   "acc_none": 0.83990478515625,
+   "ref_dig_grad_best_ce": 0.3104607313458112
+  },
+  "uses_ota_to_dig_T": 26999.88877583099,
+  "uses_ratio_dig_over_ota": 1.2136346290927076,
+  "ledger": {
+   "ota": {
+    "per_update_uses": 163.94321427808495,
+    "per_update_bits": 16,
+    "once_uses": 192,
+    "updates_at_T": 198
+   },
+   "dig_seed": {
+    "per_update_uses": 159.65928566850977,
+    "per_update_bits": 96,
+    "once_uses": 0,
+    "updates_at_T": 205
+   },
+   "none": {
+    "per_update_uses": 128,
+    "per_update_bits": 0,
+    "once_uses": 0,
+    "updates_at_T": 256
+   }
+  }
+ },
+ {
+  "cell": {
+   "name": "E2_tunnel_wide_pedestrian_s10",
+   "block": "E2",
+   "scenario": "tunnel_wide",
+   "mover": "pedestrian",
+   "speed_mps": 0.83,
+   "snr_ul": 10,
+   "snr_dl": 10,
+   "d": 0.0484,
+   "spectrum": "vm",
+   "kappa": 5
+  },
+  "ota_cfg": {
+   "f": 0.25,
+   "lr": 0.03,
+   "npp": 64
+  },
+  "dig_cfg": {
+   "B": 4,
+   "Np": 4,
+   "f": 0.0625,
+   "lr": 0.03
+  },
+  "rho_eff": [
+   0.9622775593726772,
+   0.26811295871021623
+  ],
+  "T": {
+   "ce_ota": 0.3561535224321076,
+   "ce_dig": 0.37695991706007104,
+   "ce_none": 0.5331246040460211,
+   "delta": -0.020806394627963423,
+   "ci": [
+    -0.026519957578828045,
+    -0.01503369219223215
+   ],
+   "class": "ota",
+   "none_noninferior": false,
+   "acc_ota": 0.9069786071777344,
+   "acc_dig": 0.89678955078125,
+   "acc_none": 0.8290214538574219,
+   "ref_dig_grad_best_ce": 0.41929456869234866
+  },
+  "4T": {
+   "ce_ota": 0.3010552707506279,
+   "ce_dig": 0.3486656892060102,
+   "ce_none": 0.431227850364698,
+   "delta": -0.04761041845538229,
+   "ci": [
+    -0.06519653894490025,
+    -0.030740720892260993
+   ],
+   "class": "ota",
+   "none_noninferior": false,
+   "acc_ota": 0.9029464721679688,
+   "acc_dig": 0.8857154846191406,
+   "acc_none": 0.83990478515625,
+   "ref_dig_grad_best_ce": 0.3104607313458112
+  },
+  "uses_ota_to_dig_T": 27003.843431398655,
+  "uses_ratio_dig_over_ota": 1.2134568948766413,
+  "ledger": {
+   "ota": {
+    "per_update_uses": 163.94321427808495,
+    "per_update_bits": 16,
+    "once_uses": 192,
+    "updates_at_T": 198
+   },
+   "dig_seed": {
+    "per_update_uses": 159.65928566850977,
+    "per_update_bits": 96,
+    "once_uses": 0,
+    "updates_at_T": 205
+   },
+   "none": {
+    "per_update_uses": 128,
+    "per_update_bits": 0,
+    "once_uses": 0,
+    "updates_at_T": 256
+   }
+  }
+ },
+ {
+  "cell": {
+   "name": "E2_tunnel_los_pedestrian_s10",
+   "block": "E2",
+   "scenario": "tunnel_los",
+   "mover": "pedestrian",
+   "speed_mps": 0.83,
+   "snr_ul": 10,
+   "snr_dl": 10,
+   "d": 0.0484,
+   "spectrum": "vm",
+   "kappa": 10,
+   "K": 2.29,
+   "beta_deg": 0.0
+  },
+  "ota_cfg": {
+   "f": 0.25,
+   "lr": 0.03,
+   "npp": 0
+  },
+  "dig_cfg": {
+   "B": 2,
+   "Np": 1,
+   "f": 0.25,
+   "lr": 0.03
+  },
+  "rho_eff": [
+   0.9554303775423643,
+   0.2948767733784756
+  ],
+  "T": {
+   "ce_ota": 0.06710967952874455,
+   "ce_dig": 0.07383769808378474,
+   "ce_none": 0.3131087146710601,
+   "delta": -0.006728018555040191,
+   "ci": [
+    -0.008317418305636802,
+    -0.005225787620642322
+   ],
+   "class": "tie",
+   "none_noninferior": false,
+   "acc_ota": 0.9907798767089844,
+   "acc_dig": 0.9904518127441406,
+   "acc_none": 0.9030036926269531,
+   "ref_dig_grad_best_ce": 0.08768048609402206
+  },
+  "4T": {
+   "ce_ota": 0.04792425555960794,
+   "ce_dig": 0.05086346259706452,
+   "ce_none": 0.24270416435456488,
+   "delta": -0.002939207037456583,
+   "ci": [
+    -0.005374056421485238,
+    -0.0004731448653599721
+   ],
+   "class": "tie",
+   "none_noninferior": false,
+   "acc_ota": 0.989410400390625,
+   "acc_dig": 0.9890594482421875,
+   "acc_none": 0.9166336059570312,
+   "ref_dig_grad_best_ce": 0.05140862029850976
+  },
+  "uses_ota_to_dig_T": 26753.840879205756,
+  "uses_ratio_dig_over_ota": 1.2247961011635047,
+  "ledger": {
+   "ota": {
+    "per_update_uses": 163.8009260261724,
+    "per_update_bits": 16,
+    "once_uses": 0,
+    "updates_at_T": 200
+   },
+   "dig_seed": {
+    "per_update_uses": 196.81481641875817,
+    "per_update_bits": 256,
+    "once_uses": 0,
+    "updates_at_T": 166
+   },
+   "none": {
+    "per_update_uses": 128,
+    "per_update_bits": 0,
+    "once_uses": 0,
+    "updates_at_T": 256
+   }
+  }
+ },
+ {
+  "cell": {
+   "name": "E2_iso_rail_train_s10",
+   "block": "E2",
+   "scenario": "iso",
+   "mover": "rail_train",
+   "speed_mps": 4.0,
+   "snr_ul": 10,
+   "snr_dl": 10,
+   "d": 0.2333,
+   "spectrum": "iso"
+  },
+  "ota_cfg": {
+   "f": 0.25,
+   "lr": 0.03,
+   "npp": 0
+  },
+  "dig_cfg": {
+   "B": 4,
+   "Np": 4,
+   "f": 0.0625,
+   "lr": 0.03
+  },
+  "rho_eff": [
+   0.5307874989748709,
+   2.7755575615628914e-17
+  ],
+  "T": {
+   "ce_ota": 0.38594730884160144,
+   "ce_dig": 0.37695991706007104,
+   "ce_none": 0.5331246040460211,
+   "delta": 0.008987391781530353,
+   "ci": [
+    0.0023646800905232288,
+    0.015451738762516879
+   ],
+   "class": "tie",
+   "none_noninferior": false,
+   "acc_ota": 0.8935661315917969,
+   "acc_dig": 0.89678955078125,
+   "acc_none": 0.8290214538574219,
+   "ref_dig_grad_best_ce": 0.41929456869234866
+  },
+  "4T": {
+   "ce_ota": 0.33856808919845116,
+   "ce_dig": 0.3486656892060102,
+   "ce_none": 0.431227850364698,
+   "delta": -0.010097600007559082,
+   "ci": [
+    -0.031011966401178783,
+    0.009621074986821033
+   ],
+   "class": "tie",
+   "none_noninferior": false,
+   "acc_ota": 0.8885765075683594,
+   "acc_dig": 0.8857154846191406,
+   "acc_none": 0.83990478515625,
+   "ref_dig_grad_best_ce": 0.3104607313458112
+  },
+  "uses_ota_to_dig_T": 36802.14172531294,
+  "uses_ratio_dig_over_ota": 0.8903829631594997,
+  "ledger": {
+   "ota": {
+    "per_update_uses": 163.94321427808495,
+    "per_update_bits": 16,
+    "once_uses": 0,
+    "updates_at_T": 199
+   },
+   "dig_seed": {
+    "per_update_uses": 159.65928566850977,
+    "per_update_bits": 96,
+    "once_uses": 0,
+    "updates_at_T": 205
+   },
+   "none": {
+    "per_update_uses": 128,
+    "per_update_bits": 0,
+    "once_uses": 0,
+    "updates_at_T": 256
+   }
+  }
+ },
+ {
+  "cell": {
+   "name": "E2_tunnel_rail_train_s10",
+   "block": "E2",
+   "scenario": "tunnel",
+   "mover": "rail_train",
+   "speed_mps": 4.0,
+   "snr_ul": 10,
+   "snr_dl": 10,
+   "d": 0.2333,
+   "spectrum": "vm",
+   "kappa": 10
+  },
+  "ota_cfg": {
+   "f": 0.25,
+   "lr": 0.03,
+   "npp": 64
+  },
+  "dig_cfg": {
+   "B": 4,
+   "Np": 4,
+   "f": 0.0625,
+   "lr": 0.03
+  },
+  "rho_eff": [
+   0.17773878095464324,
+   0.9783743556322264
+  ],
+  "T": {
+   "ce_ota": 0.3571849126358434,
+   "ce_dig": 0.37695991706007104,
+   "ce_none": 0.5331246040460211,
+   "delta": -0.01977500442422761,
+   "ci": [
+    -0.025537867158995906,
+    -0.014089555592742324
+   ],
+   "class": "tie",
+   "none_noninferior": false,
+   "acc_ota": 0.9068336486816406,
+   "acc_dig": 0.89678955078125,
+   "acc_none": 0.8290214538574219,
+   "ref_dig_grad_best_ce": 0.41929456869234866
+  },
+  "4T": {
+   "ce_ota": 0.29752327665445866,
+   "ce_dig": 0.3486656892060102,
+   "ce_none": 0.431227850364698,
+   "delta": -0.0511424125515515,
+   "ci": [
+    -0.0683063571711896,
+    -0.035044171690002755
+   ],
+   "class": "ota",
+   "none_noninferior": false,
+   "acc_ota": 0.903411865234375,
+   "acc_dig": 0.8857154846191406,
+   "acc_none": 0.83990478515625,
+   "ref_dig_grad_best_ce": 0.3104607313458112
+  },
+  "uses_ota_to_dig_T": 26715.263009225433,
+  "uses_ratio_dig_over_ota": 1.2265647539642193,
+  "ledger": {
+   "ota": {
+    "per_update_uses": 163.94321427808495,
+    "per_update_bits": 16,
+    "once_uses": 192,
+    "updates_at_T": 198
+   },
+   "dig_seed": {
+    "per_update_uses": 159.65928566850977,
+    "per_update_bits": 96,
+    "once_uses": 0,
+    "updates_at_T": 205
+   },
+   "none": {
+    "per_update_uses": 128,
+    "per_update_bits": 0,
+    "once_uses": 0,
+    "updates_at_T": 256
+   }
+  }
+ },
+ {
+  "cell": {
+   "name": "E2_tunnel_wide_rail_train_s10",
+   "block": "E2",
+   "scenario": "tunnel_wide",
+   "mover": "rail_train",
+   "speed_mps": 4.0,
+   "snr_ul": 10,
+   "snr_dl": 10,
+   "d": 0.2333,
+   "spectrum": "vm",
+   "kappa": 5
+  },
+  "ota_cfg": {
+   "f": 0.25,
+   "lr": 0.03,
+   "npp": 64
+  },
+  "dig_cfg": {
+   "B": 4,
+   "Np": 4,
+   "f": 0.0625,
+   "lr": 0.03
+  },
+  "rho_eff": [
+   0.24740940288930774,
+   0.944768496878094
+  ],
+  "T": {
+   "ce_ota": 0.35787443779746386,
+   "ce_dig": 0.37695991706007104,
+   "ce_none": 0.5331246040460211,
+   "delta": -0.01908547926260716,
+   "ci": [
+    -0.02483619334222459,
+    -0.013367915433698276
+   ],
+   "class": "tie",
+   "none_noninferior": false,
+   "acc_ota": 0.9067497253417969,
+   "acc_dig": 0.89678955078125,
+   "acc_none": 0.8290214538574219,
+   "ref_dig_grad_best_ce": 0.41929456869234866
+  },
+  "4T": {
+   "ce_ota": 0.29952713161948474,
+   "ce_dig": 0.3486656892060102,
+   "ce_none": 0.431227850364698,
+   "delta": -0.04913855758652544,
+   "ci": [
+    -0.06615423558927261,
+    -0.03315157403629479
+   ],
+   "class": "ota",
+   "none_noninferior": false,
+   "acc_ota": 0.9028205871582031,
+   "acc_dig": 0.8857154846191406,
+   "acc_none": 0.83990478515625,
+   "ref_dig_grad_best_ce": 0.3104607313458112
+  },
+  "uses_ota_to_dig_T": 26870.505149446202,
+  "uses_ratio_dig_over_ota": 1.2194783766718782,
+  "ledger": {
+   "ota": {
+    "per_update_uses": 163.94321427808495,
+    "per_update_bits": 16,
+    "once_uses": 192,
+    "updates_at_T": 198
+   },
+   "dig_seed": {
+    "per_update_uses": 159.65928566850977,
+    "per_update_bits": 96,
+    "once_uses": 0,
+    "updates_at_T": 205
+   },
+   "none": {
+    "per_update_uses": 128,
+    "per_update_bits": 0,
+    "once_uses": 0,
+    "updates_at_T": 256
+   }
+  }
+ },
+ {
+  "cell": {
+   "name": "E2_tunnel_los_rail_train_s10",
+   "block": "E2",
+   "scenario": "tunnel_los",
+   "mover": "rail_train",
+   "speed_mps": 4.0,
+   "snr_ul": 10,
+   "snr_dl": 10,
+   "d": 0.2333,
+   "spectrum": "vm",
+   "kappa": 10,
+   "K": 2.29,
+   "beta_deg": 0.0
+  },
+  "ota_cfg": {
+   "f": 0.25,
+   "lr": 0.03,
+   "npp": 64
+  },
+  "dig_cfg": {
+   "B": 2,
+   "Np": 1,
+   "f": 0.25,
+   "lr": 0.03
+  },
+  "rho_eff": [
+   0.1269258193535876,
+   0.9895985752286651
+  ],
+  "T": {
+   "ce_ota": 0.06793149353996063,
+   "ce_dig": 0.07383769808378474,
+   "ce_none": 0.3131087146710601,
+   "delta": -0.005906204543824116,
+   "ci": [
+    -0.0073670011826202555,
+    -0.0044658775047627585
+   ],
+   "class": "tie",
+   "none_noninferior": false,
+   "acc_ota": 0.9905014038085938,
+   "acc_dig": 0.9904518127441406,
+   "acc_none": 0.9030036926269531,
+   "ref_dig_grad_best_ce": 0.08768048609402206
+  },
+  "4T": {
+   "ce_ota": 0.047145877741265614,
+   "ce_dig": 0.05086346259706452,
+   "ce_none": 0.24270416435456488,
+   "delta": -0.0037175848557989078,
+   "ci": [
+    -0.005212693274747589,
+    -0.002180746191819334
+   ],
+   "class": "tie",
+   "none_noninferior": false,
+   "acc_ota": 0.98980712890625,
+   "acc_dig": 0.9890594482421875,
+   "acc_none": 0.9166336059570312,
+   "ref_dig_grad_best_ce": 0.05140862029850976
+  },
+  "uses_ota_to_dig_T": 27184.162920552466,
+  "uses_ratio_dig_over_ota": 1.2054077256587474,
+  "ledger": {
+   "ota": {
+    "per_update_uses": 163.8009260261724,
+    "per_update_bits": 16,
+    "once_uses": 192,
+    "updates_at_T": 198
+   },
+   "dig_seed": {
+    "per_update_uses": 196.81481641875817,
+    "per_update_bits": 256,
+    "once_uses": 0,
+    "updates_at_T": 166
+   },
+   "none": {
+    "per_update_uses": 128,
+    "per_update_bits": 0,
+    "once_uses": 0,
+    "updates_at_T": 256
+   }
+  }
+ },
+ {
+  "cell": {
+   "name": "E2_iso_vehicle_people_s10",
+   "block": "E2",
+   "scenario": "iso",
+   "mover": "vehicle_people",
+   "speed_mps": 6.944444444444445,
+   "snr_ul": 10,
+   "snr_dl": 10,
+   "d": 0.4051,
+   "spectrum": "iso"
+  },
+  "ota_cfg": {
+   "f": 0.0625,
+   "lr": 0.01,
+   "npp": 64
+  },
+  "dig_cfg": {
+   "B": 4,
+   "Np": 4,
+   "f": 0.0625,
+   "lr": 0.03
+  },
+  "rho_eff": [
+   -0.0706525017496978,
+   0.0
+  ],
+  "T": {
+   "ce_ota": 0.5621184254977416,
+   "ce_dig": 0.37695991706007104,
+   "ce_none": 0.5331246040460211,
+   "delta": 0.18515850843767057,
+   "ci": [
+    0.16864243490188022,
+    0.20163030500438078
+   ],
+   "class": "dig",
+   "none_noninferior": false,
+   "acc_ota": 0.8185310363769531,
+   "acc_dig": 0.89678955078125,
+   "acc_none": 0.8290214538574219,
+   "ref_dig_grad_best_ce": 0.41929456869234866
+  },
+  "4T": {
+   "ce_ota": 0.4827913230875496,
+   "ce_dig": 0.3486656892060102,
+   "ce_none": 0.431227850364698,
+   "delta": 0.1341256338815394,
+   "ci": [
+    0.10806677554634257,
+    0.16006844017123792
+   ],
+   "class": "dig",
+   "none_noninferior": false,
+   "acc_ota": 0.8205184936523438,
+   "acc_dig": 0.8857154846191406,
+   "acc_none": 0.83990478515625,
+   "ref_dig_grad_best_ce": 0.3104607313458112
+  },
+  "uses_ota_to_dig_T": Infinity,
+  "uses_ratio_dig_over_ota": 0.0,
+  "ledger": {
+   "ota": {
+    "per_update_uses": 139.94321427808495,
+    "per_update_bits": 16,
+    "once_uses": 192,
+    "updates_at_T": 232
+   },
+   "dig_seed": {
+    "per_update_uses": 159.65928566850977,
+    "per_update_bits": 96,
+    "once_uses": 0,
+    "updates_at_T": 205
+   },
+   "none": {
+    "per_update_uses": 128,
+    "per_update_bits": 0,
+    "once_uses": 0,
+    "updates_at_T": 256
+   }
+  }
+ },
+ {
+  "cell": {
+   "name": "E2_tunnel_vehicle_people_s10",
+   "block": "E2",
+   "scenario": "tunnel",
+   "mover": "vehicle_people",
+   "speed_mps": 6.944444444444445,
+   "snr_ul": 10,
+   "snr_dl": 10,
+   "d": 0.4051,
+   "spectrum": "vm",
+   "kappa": 10
+  },
+  "ota_cfg": {
+   "f": 0.25,
+   "lr": 0.03,
+   "npp": 64
+  },
+  "dig_cfg": {
+   "B": 4,
+   "Np": 4,
+   "f": 0.0625,
+   "lr": 0.03
+  },
+  "rho_eff": [
+   -0.7366953280554086,
+   0.6516431609382998
+  ],
+  "T": {
+   "ce_ota": 0.3570190822977331,
+   "ce_dig": 0.37695991706007104,
+   "ce_none": 0.5331246040460211,
+   "delta": -0.019940834762337968,
+   "ci": [
+    -0.025816351233168944,
+    -0.013959470879654847
+   ],
+   "class": "tie",
+   "none_noninferior": false,
+   "acc_ota": 0.9072990417480469,
+   "acc_dig": 0.89678955078125,
+   "acc_none": 0.8290214538574219,
+   "ref_dig_grad_best_ce": 0.41929456869234866
+  },
+  "4T": {
+   "ce_ota": 0.2908726612771925,
+   "ce_dig": 0.3486656892060102,
+   "ce_none": 0.431227850364698,
+   "delta": -0.05779302792881765,
+   "ci": [
+    -0.07506515018811287,
+    -0.04138025867583605
+   ],
+   "class": "ota",
+   "none_noninferior": false,
+   "acc_ota": 0.9059982299804688,
+   "acc_dig": 0.8857154846191406,
+   "acc_none": 0.83990478515625,
+   "ref_dig_grad_best_ce": 0.3104607313458112
+  },
+  "uses_ota_to_dig_T": 26703.366026731797,
+  "uses_ratio_dig_over_ota": 1.2271112176344028,
+  "ledger": {
+   "ota": {
+    "per_update_uses": 163.94321427808495,
+    "per_update_bits": 16,
+    "once_uses": 192,
+    "updates_at_T": 198
+   },
+   "dig_seed": {
+    "per_update_uses": 159.65928566850977,
+    "per_update_bits": 96,
+    "once_uses": 0,
+    "updates_at_T": 205
+   },
+   "none": {
+    "per_update_uses": 128,
+    "per_update_bits": 0,
+    "once_uses": 0,
+    "updates_at_T": 256
+   }
+  }
+ },
+ {
+  "cell": {
+   "name": "E2_tunnel_wide_vehicle_people_s10",
+   "block": "E2",
+   "scenario": "tunnel_wide",
+   "mover": "vehicle_people",
+   "speed_mps": 6.944444444444445,
+   "snr_ul": 10,
+   "snr_dl": 10,
+   "d": 0.4051,
+   "spectrum": "vm",
+   "kappa": 5
+  },
+  "ota_cfg": {
+   "f": 0.25,
+   "lr": 0.03,
+   "npp": 64
+  },
+  "dig_cfg": {
+   "B": 4,
+   "Np": 4,
+   "f": 0.0625,
+   "lr": 0.03
+  },
+  "rho_eff": [
+   -0.6227432280367013,
+   0.7002136323385898
+  ],
+  "T": {
+   "ce_ota": 0.3575992286983284,
+   "ce_dig": 0.37695991706007104,
+   "ce_none": 0.5331246040460211,
+   "delta": -0.019360688361742626,
+   "ci": [
+    -0.02442181265759153,
+    -0.014511094293794631
+   ],
+   "class": "tie",
+   "none_noninferior": false,
+   "acc_ota": 0.9067840576171875,
+   "acc_dig": 0.89678955078125,
+   "acc_none": 0.8290214538574219,
+   "ref_dig_grad_best_ce": 0.41929456869234866
+  },
+  "4T": {
+   "ce_ota": 0.29552183627888273,
+   "ce_dig": 0.3486656892060102,
+   "ce_none": 0.431227850364698,
+   "delta": -0.05314385292712741,
+   "ci": [
+    -0.06972812373777039,
+    -0.03793600524925532
+   ],
+   "class": "ota",
+   "none_noninferior": false,
+   "acc_ota": 0.9048080444335938,
+   "acc_dig": 0.8857154846191406,
+   "acc_none": 0.83990478515625,
+   "ref_dig_grad_best_ce": 0.3104607313458112
+  },
+  "uses_ota_to_dig_T": 27118.48763160964,
+  "uses_ratio_dig_over_ota": 1.2083269703361046,
+  "ledger": {
+   "ota": {
+    "per_update_uses": 163.94321427808495,
+    "per_update_bits": 16,
+    "once_uses": 192,
+    "updates_at_T": 198
+   },
+   "dig_seed": {
+    "per_update_uses": 159.65928566850977,
+    "per_update_bits": 96,
+    "once_uses": 0,
+    "updates_at_T": 205
+   },
+   "none": {
+    "per_update_uses": 128,
+    "per_update_bits": 0,
+    "once_uses": 0,
+    "updates_at_T": 256
+   }
+  }
+ },
+ {
+  "cell": {
+   "name": "E2_tunnel_los_vehicle_people_s10",
+   "block": "E2",
+   "scenario": "tunnel_los",
+   "mover": "vehicle_people",
+   "speed_mps": 6.944444444444445,
+   "snr_ul": 10,
+   "snr_dl": 10,
+   "d": 0.4051,
+   "spectrum": "vm",
+   "kappa": 10,
+   "K": 2.29,
+   "beta_deg": 0.0
+  },
+  "ota_cfg": {
+   "f": 0.25,
+   "lr": 0.03,
+   "npp": 64
+  },
+  "dig_cfg": {
+   "B": 2,
+   "Np": 1,
+   "f": 0.25,
+   "lr": 0.03
+  },
+  "rho_eff": [
+   -0.7998535630937119,
+   0.5889434035876449
+  ],
+  "T": {
+   "ce_ota": 0.0678714169596308,
+   "ce_dig": 0.07383769808378474,
+   "ce_none": 0.3131087146710601,
+   "delta": -0.005966281124153952,
+   "ci": [
+    -0.007522523694715939,
+    -0.004501379108095891
+   ],
+   "class": "tie",
+   "none_noninferior": false,
+   "acc_ota": 0.9905242919921875,
+   "acc_dig": 0.9904518127441406,
+   "acc_none": 0.9030036926269531,
+   "ref_dig_grad_best_ce": 0.08768048609402206
+  },
+  "4T": {
+   "ce_ota": 0.048026260983315805,
+   "ce_dig": 0.05086346259706452,
+   "ce_none": 0.24270416435456488,
+   "delta": -0.002837201613748717,
+   "ci": [
+    -0.004953671835127397,
+    -0.0007470814525031316
+   ],
+   "class": "tie",
+   "none_noninferior": false,
+   "acc_ota": 0.9894294738769531,
+   "acc_dig": 0.9890594482421875,
+   "acc_none": 0.9166336059570312,
+   "ref_dig_grad_best_ce": 0.05140862029850976
+  },
+  "uses_ota_to_dig_T": 27150.838791848335,
+  "uses_ratio_dig_over_ota": 1.2068872071030874,
+  "ledger": {
+   "ota": {
+    "per_update_uses": 163.8009260261724,
+    "per_update_bits": 16,
+    "once_uses": 192,
+    "updates_at_T": 198
+   },
+   "dig_seed": {
+    "per_update_uses": 196.81481641875817,
+    "per_update_bits": 256,
+    "once_uses": 0,
+    "updates_at_T": 166
+   },
+   "none": {
+    "per_update_uses": 128,
+    "per_update_bits": 0,
+    "once_uses": 0,
+    "updates_at_T": 256
+   }
+  }
+ },
+ {
+  "cell": {
+   "name": "E2_iso_vehicle_materials_s10",
+   "block": "E2",
+   "scenario": "iso",
+   "mover": "vehicle_materials",
+   "speed_mps": 11.11111111111111,
+   "snr_ul": 10,
+   "snr_dl": 10,
+   "d": 0.6481,
+   "spectrum": "iso"
+  },
+  "ota_cfg": {
+   "f": 0.25,
+   "lr": 0.03,
+   "npp": 64
+  },
+  "dig_cfg": {
+   "B": 4,
+   "Np": 4,
+   "f": 0.0625,
+   "lr": 0.03
+  },
+  "rho_eff": [
+   -0.3914058545131627,
+   -1.3877787807814457e-17
+  ],
+  "T": {
+   "ce_ota": 0.41530208633242405,
+   "ce_dig": 0.37695991706007104,
+   "ce_none": 0.5331246040460211,
+   "delta": 0.038342169272353,
+   "ci": [
+    0.02989167332811979,
+    0.04672173430940286
+   ],
+   "class": "dig",
+   "none_noninferior": false,
+   "acc_ota": 0.8825263977050781,
+   "acc_dig": 0.89678955078125,
+   "acc_none": 0.8290214538574219,
+   "ref_dig_grad_best_ce": 0.41929456869234866
+  },
+  "4T": {
+   "ce_ota": 0.38668049887302214,
+   "ce_dig": 0.3486656892060102,
+   "ce_none": 0.431227850364698,
+   "delta": 0.03801480966701197,
+   "ci": [
+    0.01427262948034425,
+    0.060929379962587495
+   ],
+   "class": "dig",
+   "none_noninferior": false,
+   "acc_ota": 0.8708457946777344,
+   "acc_dig": 0.8857154846191406,
+   "acc_none": 0.83990478515625,
+   "ref_dig_grad_best_ce": 0.3104607313458112
+  },
+  "uses_ota_to_dig_T": Infinity,
+  "uses_ratio_dig_over_ota": 0.0,
+  "ledger": {
+   "ota": {
+    "per_update_uses": 163.94321427808495,
+    "per_update_bits": 16,
+    "once_uses": 192,
+    "updates_at_T": 198
+   },
+   "dig_seed": {
+    "per_update_uses": 159.65928566850977,
+    "per_update_bits": 96,
+    "once_uses": 0,
+    "updates_at_T": 205
+   },
+   "none": {
+    "per_update_uses": 128,
+    "per_update_bits": 0,
+    "once_uses": 0,
+    "updates_at_T": 256
+   }
+  }
+ },
+ {
+  "cell": {
+   "name": "E2_tunnel_vehicle_materials_s10",
+   "block": "E2",
+   "scenario": "tunnel",
+   "mover": "vehicle_materials",
+   "speed_mps": 11.11111111111111,
+   "snr_ul": 10,
+   "snr_dl": 10,
+   "d": 0.6481,
+   "spectrum": "vm",
+   "kappa": 10
+  },
+  "ota_cfg": {
+   "f": 0.25,
+   "lr": 0.03,
+   "npp": 64
+  },
+  "dig_cfg": {
+   "B": 4,
+   "Np": 4,
+   "f": 0.0625,
+   "lr": 0.03
+  },
+  "rho_eff": [
+   -0.714113417174194,
+   -0.6421502123270031
+  ],
+  "T": {
+   "ce_ota": 0.3581554651781519,
+   "ce_dig": 0.37695991706007104,
+   "ce_none": 0.5331246040460211,
+   "delta": -0.018804451881919183,
+   "ci": [
+    -0.024404716982421932,
+    -0.013434928519421973
+   ],
+   "class": "tie",
+   "none_noninferior": false,
+   "acc_ota": 0.9060134887695312,
+   "acc_dig": 0.89678955078125,
+   "acc_none": 0.8290214538574219,
+   "ref_dig_grad_best_ce": 0.41929456869234866
+  },
+  "4T": {
+   "ce_ota": 0.296101297029464,
+   "ce_dig": 0.3486656892060102,
+   "ce_none": 0.431227850364698,
+   "delta": -0.05256439217654625,
+   "ci": [
+    -0.06883576735664196,
+    -0.036719389124027266
+   ],
+   "class": "ota",
+   "none_noninferior": false,
+   "acc_ota": 0.9041862487792969,
+   "acc_dig": 0.8857154846191406,
+   "acc_none": 0.83990478515625,
+   "ref_dig_grad_best_ce": 0.3104607313458112
+  },
+  "uses_ota_to_dig_T": 27170.70661531721,
+  "uses_ratio_dig_over_ota": 1.2060047044020332,
+  "ledger": {
+   "ota": {
+    "per_update_uses": 163.94321427808495,
+    "per_update_bits": 16,
+    "once_uses": 192,
+    "updates_at_T": 198
+   },
+   "dig_seed": {
+    "per_update_uses": 159.65928566850977,
+    "per_update_bits": 96,
+    "once_uses": 0,
+    "updates_at_T": 205
+   },
+   "none": {
+    "per_update_uses": 128,
+    "per_update_bits": 0,
+    "once_uses": 0,
+    "updates_at_T": 256
+   }
+  }
+ },
+ {
+  "cell": {
+   "name": "E2_tunnel_wide_vehicle_materials_s10",
+   "block": "E2",
+   "scenario": "tunnel_wide",
+   "mover": "vehicle_materials",
+   "speed_mps": 11.11111111111111,
+   "snr_ul": 10,
+   "snr_dl": 10,
+   "d": 0.6481,
+   "spectrum": "vm",
+   "kappa": 5
+  },
+  "ota_cfg": {
+   "f": 0.25,
+   "lr": 0.03,
+   "npp": 64
+  },
+  "dig_cfg": {
+   "B": 4,
+   "Np": 4,
+   "f": 0.0625,
+   "lr": 0.03
+  },
+  "rho_eff": [
+   -0.7293749312861949,
+   -0.47251648835693705
+  ],
+  "T": {
+   "ce_ota": 0.3623010213166524,
+   "ce_dig": 0.37695991706007104,
+   "ce_none": 0.5331246040460211,
+   "delta": -0.014658895743418564,
+   "ci": [
+    -0.020342360636189574,
+    -0.00931087149771031
+   ],
+   "class": "tie",
+   "none_noninferior": false,
+   "acc_ota": 0.9042510986328125,
+   "acc_dig": 0.89678955078125,
+   "acc_none": 0.8290214538574219,
+   "ref_dig_grad_best_ce": 0.41929456869234866
+  },
+  "4T": {
+   "ce_ota": 0.3043715230765834,
+   "ce_dig": 0.3486656892060102,
+   "ce_none": 0.431227850364698,
+   "delta": -0.0442941661294268,
+   "ci": [
+    -0.06153688250682723,
+    -0.028232987025297127
+   ],
+   "class": "ota",
+   "none_noninferior": false,
+   "acc_ota": 0.9010200500488281,
+   "acc_dig": 0.8857154846191406,
+   "acc_none": 0.83990478515625,
+   "ref_dig_grad_best_ce": 0.3104607313458112
+  },
+  "uses_ota_to_dig_T": 27950.02819313834,
+  "uses_ratio_dig_over_ota": 1.1723780660816814,
+  "ledger": {
+   "ota": {
+    "per_update_uses": 163.94321427808495,
+    "per_update_bits": 16,
+    "once_uses": 192,
+    "updates_at_T": 198
+   },
+   "dig_seed": {
+    "per_update_uses": 159.65928566850977,
+    "per_update_bits": 96,
+    "once_uses": 0,
+    "updates_at_T": 205
+   },
+   "none": {
+    "per_update_uses": 128,
+    "per_update_bits": 0,
+    "once_uses": 0,
+    "updates_at_T": 256
+   }
+  }
+ },
+ {
+  "cell": {
+   "name": "E2_tunnel_los_vehicle_materials_s10",
+   "block": "E2",
+   "scenario": "tunnel_los",
+   "mover": "vehicle_materials",
+   "speed_mps": 11.11111111111111,
+   "snr_ul": 10,
+   "snr_dl": 10,
+   "d": 0.6481,
+   "spectrum": "vm",
+   "kappa": 10,
+   "K": 2.29,
+   "beta_deg": 0.0
+  },
+  "ota_cfg": {
+   "f": 0.25,
+   "lr": 0.03,
+   "npp": 64
+  },
+  "dig_cfg": {
+   "B": 2,
+   "Np": 1,
+   "f": 0.25,
+   "lr": 0.03
+  },
+  "rho_eff": [
+   -0.6328760559205207,
+   -0.7533734165779188
+  ],
+  "T": {
+   "ce_ota": 0.06764232789554415,
+   "ce_dig": 0.07383769808378474,
+   "ce_none": 0.3131087146710601,
+   "delta": -0.0061953701882405815,
+   "ci": [
+    -0.007784120941979472,
+    -0.004693034146282538
+   ],
+   "class": "tie",
+   "none_noninferior": false,
+   "acc_ota": 0.9907302856445312,
+   "acc_dig": 0.9904518127441406,
+   "acc_none": 0.9030036926269531,
+   "ref_dig_grad_best_ce": 0.08768048609402206
+  },
+  "4T": {
+   "ce_ota": 0.04755907073382336,
+   "ce_dig": 0.05086346259706452,
+   "ce_none": 0.24270416435456488,
+   "delta": -0.0033043918632411707,
+   "ci": [
+    -0.005464699197216389,
+    -0.0012044189483725015
+   ],
+   "class": "tie",
+   "none_noninferior": false,
+   "acc_ota": 0.989593505859375,
+   "acc_dig": 0.9890594482421875,
+   "acc_none": 0.9166336059570312,
+   "ref_dig_grad_best_ce": 0.05140862029850976
+  },
+  "uses_ota_to_dig_T": 26560.482805099928,
+  "uses_ratio_dig_over_ota": 1.233712513452811,
+  "ledger": {
+   "ota": {
+    "per_update_uses": 163.8009260261724,
+    "per_update_bits": 16,
+    "once_uses": 192,
+    "updates_at_T": 198
+   },
+   "dig_seed": {
+    "per_update_uses": 196.81481641875817,
+    "per_update_bits": 256,
+    "once_uses": 0,
+    "updates_at_T": 166
+   },
+   "none": {
+    "per_update_uses": 128,
+    "per_update_bits": 0,
+    "once_uses": 0,
+    "updates_at_T": 256
+   }
+  }
+ },
+ {
+  "cell": {
+   "name": "E2_iso_pedestrian_s20",
+   "block": "E2",
+   "scenario": "iso",
+   "mover": "pedestrian",
+   "speed_mps": 0.83,
+   "snr_ul": 20,
+   "snr_dl": 20,
+   "d": 0.0484,
+   "spectrum": "iso"
+  },
+  "ota_cfg": {
+   "f": 0.0625,
+   "lr": 0.03,
+   "npp": 0
+  },
+  "dig_cfg": {
+   "B": 4,
+   "Np": 1,
+   "f": 0.03125,
+   "lr": 0.03
+  },
+  "rho_eff": [
+   0.9770131519376845,
+   1.3877787807814457e-17
+  ],
+  "T": {
+   "ce_ota": 0.23795416983836537,
+   "ce_dig": 0.24528465822546347,
+   "ce_none": 0.3474197187928456,
+   "delta": -0.007330488387098128,
+   "ci": [
+    -0.011341083100744066,
+    -0.003233802214253668
+   ],
+   "class": "tie",
+   "none_noninferior": false,
+   "acc_ota": 0.9815444946289062,
+   "acc_dig": 0.9788475036621094,
+   "acc_none": 0.9599342346191406,
+   "ref_dig_grad_best_ce": 0.2945274500055124
+  },
+  "4T": {
+   "ce_ota": 0.14706447301439735,
+   "ce_dig": 0.1531965615254577,
+   "ce_none": 0.1873020512565987,
+   "delta": -0.0061320885110603615,
+   "ci": [
+    -0.013948428817328051,
+    0.0009476666293719094
+   ],
+   "class": "tie",
+   "none_noninferior": false,
+   "acc_ota": 0.9815139770507812,
+   "acc_dig": 0.9776649475097656,
+   "acc_none": 0.9788093566894531,
+   "ref_dig_grad_best_ce": 0.16305791323130517
+  },
+  "uses_ota_to_dig_T": 30808.80210075697,
+  "uses_ratio_dig_over_ota": 1.0635921478814943,
+  "ledger": {
+   "ota": {
+    "per_update_uses": 138.2017934484685,
+    "per_update_bits": 16,
+    "once_uses": 0,
+    "updates_at_T": 237
+   },
+   "dig_seed": {
+    "per_update_uses": 135.6053803454055,
+    "per_update_bits": 48,
+    "once_uses": 0,
+    "updates_at_T": 241
+   },
+   "none": {
+    "per_update_uses": 128,
+    "per_update_bits": 0,
+    "once_uses": 0,
+    "updates_at_T": 256
+   }
+  }
+ },
+ {
+  "cell": {
+   "name": "E2_tunnel_pedestrian_s20",
+   "block": "E2",
+   "scenario": "tunnel",
+   "mover": "pedestrian",
+   "speed_mps": 0.83,
+   "snr_ul": 20,
+   "snr_dl": 20,
+   "d": 0.0484,
+   "spectrum": "vm",
+   "kappa": 10
+  },
+  "ota_cfg": {
+   "f": 0.0625,
+   "lr": 0.03,
+   "npp": 0
+  },
+  "dig_cfg": {
+   "B": 4,
+   "Np": 1,
+   "f": 0.03125,
+   "lr": 0.03
+  },
+  "rho_eff": [
+   0.9584426312952057,
+   0.28442589148127906
+  ],
+  "T": {
+   "ce_ota": 0.23897618977883817,
+   "ce_dig": 0.24528465822546347,
+   "ce_none": 0.3474197187928456,
+   "delta": -0.006308468446625312,
+   "ci": [
+    -0.009414112342414448,
+    -0.0031542279483446675
+   ],
+   "class": "tie",
+   "none_noninferior": false,
+   "acc_ota": 0.9810295104980469,
+   "acc_dig": 0.9788475036621094,
+   "acc_none": 0.9599342346191406,
+   "ref_dig_grad_best_ce": 0.2945274500055124
+  },
+  "4T": {
+   "ce_ota": 0.15234617249692825,
+   "ce_dig": 0.1531965615254577,
+   "ce_none": 0.1873020512565987,
+   "delta": -0.00085038902852946,
+   "ci": [
+    -0.01248944829140409,
+    0.012489622537783981
+   ],
+   "class": "tie",
+   "none_noninferior": false,
+   "acc_ota": 0.9800491333007812,
+   "acc_dig": 0.9776649475097656,
+   "acc_none": 0.9788093566894531,
+   "ref_dig_grad_best_ce": 0.16305791323130517
+  },
+  "uses_ota_to_dig_T": 31123.12601267352,
+  "uses_ratio_dig_over_ota": 1.0528505390704224,
+  "ledger": {
+   "ota": {
+    "per_update_uses": 138.2017934484685,
+    "per_update_bits": 16,
+    "once_uses": 0,
+    "updates_at_T": 237
+   },
+   "dig_seed": {
+    "per_update_uses": 135.6053803454055,
+    "per_update_bits": 48,
+    "once_uses": 0,
+    "updates_at_T": 241
+   },
+   "none": {
+    "per_update_uses": 128,
+    "per_update_bits": 0,
+    "once_uses": 0,
+    "updates_at_T": 256
+   }
+  }
+ },
+ {
+  "cell": {
+   "name": "E2_tunnel_wide_pedestrian_s20",
+   "block": "E2",
+   "scenario": "tunnel_wide",
+   "mover": "pedestrian",
+   "speed_mps": 0.83,
+   "snr_ul": 20,
+   "snr_dl": 20,
+   "d": 0.0484,
+   "spectrum": "vm",
+   "kappa": 5
+  },
+  "ota_cfg": {
+   "f": 0.0625,
+   "lr": 0.03,
+   "npp": 0
+  },
+  "dig_cfg": {
+   "B": 4,
+   "Np": 1,
+   "f": 0.03125,
+   "lr": 0.03
+  },
+  "rho_eff": [
+   0.9622775593726772,
+   0.26811295871021623
+  ],
+  "T": {
+   "ce_ota": 0.23838508544806314,
+   "ce_dig": 0.24528465822546347,
+   "ce_none": 0.3474197187928456,
+   "delta": -0.006899572777400349,
+   "ci": [
+    -0.010101612022312939,
+    -0.003625761786151428
+   ],
+   "class": "tie",
+   "none_noninferior": false,
+   "acc_ota": 0.9813156127929688,
+   "acc_dig": 0.9788475036621094,
+   "acc_none": 0.9599342346191406,
+   "ref_dig_grad_best_ce": 0.2945274500055124
+  },
+  "4T": {
+   "ce_ota": 0.14726871984398512,
+   "ce_dig": 0.1531965615254577,
+   "ce_none": 0.1873020512565987,
+   "delta": -0.00592784168147256,
+   "ci": [
+    -0.015501062885679907,
+    0.0032274912471000183
+   ],
+   "class": "tie",
+   "none_noninferior": false,
+   "acc_ota": 0.9818077087402344,
+   "acc_dig": 0.9776649475097656,
+   "acc_none": 0.9788093566894531,
+   "ref_dig_grad_best_ce": 0.16305791323130517
+  },
+  "uses_ota_to_dig_T": 31011.34395355751,
+  "uses_ratio_dig_over_ota": 1.0566455955302438,
+  "ledger": {
+   "ota": {
+    "per_update_uses": 138.2017934484685,
+    "per_update_bits": 16,
+    "once_uses": 0,
+    "updates_at_T": 237
+   },
+   "dig_seed": {
+    "per_update_uses": 135.6053803454055,
+    "per_update_bits": 48,
+    "once_uses": 0,
+    "updates_at_T": 241
+   },
+   "none": {
+    "per_update_uses": 128,
+    "per_update_bits": 0,
+    "once_uses": 0,
+    "updates_at_T": 256
+   }
+  }
+ },
+ {
+  "cell": {
+   "name": "E2_tunnel_los_pedestrian_s20",
+   "block": "E2",
+   "scenario": "tunnel_los",
+   "mover": "pedestrian",
+   "speed_mps": 0.83,
+   "snr_ul": 20,
+   "snr_dl": 20,
+   "d": 0.0484,
+   "spectrum": "vm",
+   "kappa": 10,
+   "K": 2.29,
+   "beta_deg": 0.0
+  },
+  "ota_cfg": {
+   "f": 0.25,
+   "lr": 0.03,
+   "npp": 0
+  },
+  "dig_cfg": {
+   "B": 2,
+   "Np": 1,
+   "f": 0.25,
+   "lr": 0.03
+  },
+  "rho_eff": [
+   0.9554303775423643,
+   0.2948767733784756
+  ],
+  "T": {
+   "ce_ota": 0.04644462104674646,
+   "ce_dig": 0.048359414540821946,
+   "ce_none": 0.17840025117354685,
+   "delta": -0.0019147934940754955,
+   "ci": [
+    -0.0025458598622568065,
+    -0.0012578666371254757
+   ],
+   "class": "tie",
+   "none_noninferior": false,
+   "acc_ota": 0.998687744140625,
+   "acc_dig": 0.998626708984375,
+   "acc_none": 0.9671401977539062,
+   "ref_dig_grad_best_ce": 0.05565550667550204
+  },
+  "4T": {
+   "ce_ota": 0.02815050748488562,
+   "ce_dig": 0.02833368654176655,
+   "ce_none": 0.09563469500667021,
+   "delta": -0.00018317905688093117,
+   "ci": [
+    -0.0011297315637170866,
+    0.0008366979042860337
+   ],
+   "class": "tie",
+   "none_noninferior": false,
+   "acc_ota": 0.9987030029296875,
+   "acc_dig": 0.9986953735351562,
+   "acc_none": 0.9825019836425781,
+   "ref_dig_grad_best_ce": 0.030418531292741507
+  },
+  "uses_ota_to_dig_T": 30477.44271276311,
+  "uses_ratio_dig_over_ota": 1.0751558229089104,
+  "ledger": {
+   "ota": {
+    "per_update_uses": 162.1490304896313,
+    "per_update_bits": 16,
+    "once_uses": 0,
+    "updates_at_T": 202
+   },
+   "dig_seed": {
+    "per_update_uses": 170.38448783410067,
+    "per_update_bits": 256,
+    "once_uses": 0,
+    "updates_at_T": 192
+   },
+   "none": {
+    "per_update_uses": 128,
+    "per_update_bits": 0,
+    "once_uses": 0,
+    "updates_at_T": 256
+   }
+  }
+ },
+ {
+  "cell": {
+   "name": "E2_iso_rail_train_s20",
+   "block": "E2",
+   "scenario": "iso",
+   "mover": "rail_train",
+   "speed_mps": 4.0,
+   "snr_ul": 20,
+   "snr_dl": 20,
+   "d": 0.2333,
+   "spectrum": "iso"
+  },
+  "ota_cfg": {
+   "f": 0.25,
+   "lr": 0.03,
+   "npp": 0
+  },
+  "dig_cfg": {
+   "B": 4,
+   "Np": 1,
+   "f": 0.03125,
+   "lr": 0.03
+  },
+  "rho_eff": [
+   0.5307874989748709,
+   2.7755575615628914e-17
+  ],
+  "T": {
+   "ce_ota": 0.2510762761915187,
+   "ce_dig": 0.24528465822546347,
+   "ce_none": 0.3474197187928456,
+   "delta": 0.005791617966055216,
+   "ci": [
+    0.0025004532957602207,
+    0.009016375237943394
+   ],
+   "class": "tie",
+   "none_noninferior": false,
+   "acc_ota": 0.9823532104492188,
+   "acc_dig": 0.9788475036621094,
+   "acc_none": 0.9599342346191406,
+   "ref_dig_grad_best_ce": 0.2945274500055124
+  },
+  "4T": {
+   "ce_ota": 0.14788885390307158,
+   "ce_dig": 0.1531965615254577,
+   "ce_none": 0.1873020512565987,
+   "delta": -0.00530770762238613,
+   "ci": [
+    -0.013347340615675536,
+    0.0015039546978508165
+   ],
+   "class": "tie",
+   "none_noninferior": false,
+   "acc_ota": 0.9844474792480469,
+   "acc_dig": 0.9776649475097656,
+   "acc_none": 0.9788093566894531,
+   "ref_dig_grad_best_ce": 0.16305791323130517
+  },
+  "uses_ota_to_dig_T": 34620.87505471445,
+  "uses_ratio_dig_over_ota": 0.9464809872140381,
+  "ledger": {
+   "ota": {
+    "per_update_uses": 162.2017934484685,
+    "per_update_bits": 16,
+    "once_uses": 0,
+    "updates_at_T": 202
+   },
+   "dig_seed": {
+    "per_update_uses": 135.6053803454055,
+    "per_update_bits": 48,
+    "once_uses": 0,
+    "updates_at_T": 241
+   },
+   "none": {
+    "per_update_uses": 128,
+    "per_update_bits": 0,
+    "once_uses": 0,
+    "updates_at_T": 256
+   }
+  }
+ },
+ {
+  "cell": {
+   "name": "E2_tunnel_rail_train_s20",
+   "block": "E2",
+   "scenario": "tunnel",
+   "mover": "rail_train",
+   "speed_mps": 4.0,
+   "snr_ul": 20,
+   "snr_dl": 20,
+   "d": 0.2333,
+   "spectrum": "vm",
+   "kappa": 10
+  },
+  "ota_cfg": {
+   "f": 0.0625,
+   "lr": 0.03,
+   "npp": 64
+  },
+  "dig_cfg": {
+   "B": 4,
+   "Np": 1,
+   "f": 0.03125,
+   "lr": 0.03
+  },
+  "rho_eff": [
+   0.17773878095464324,
+   0.9783743556322264
+  ],
+  "T": {
+   "ce_ota": 0.23792195172923625,
+   "ce_dig": 0.24528465822546347,
+   "ce_none": 0.3474197187928456,
+   "delta": -0.007362706496227246,
+   "ci": [
+    -0.010983796793175332,
+    -0.0036279121470119665
+   ],
+   "class": "tie",
+   "none_noninferior": false,
+   "acc_ota": 0.9820289611816406,
+   "acc_dig": 0.9788475036621094,
+   "acc_none": 0.9599342346191406,
+   "ref_dig_grad_best_ce": 0.2945274500055124
+  },
+  "4T": {
+   "ce_ota": 0.1506489584321693,
+   "ce_dig": 0.1531965615254577,
+   "ce_none": 0.1873020512565987,
+   "delta": -0.0025476030932884133,
+   "ci": [
+    -0.013705331541458173,
+    0.010230665210088806
+   ],
+   "class": "tie",
+   "none_noninferior": false,
+   "acc_ota": 0.9813919067382812,
+   "acc_dig": 0.9776649475097656,
+   "acc_none": 0.9788093566894531,
+   "ref_dig_grad_best_ce": 0.16305791323130517
+  },
+  "uses_ota_to_dig_T": 30762.69155330569,
+  "uses_ratio_dig_over_ota": 1.0651863782211484,
+  "ledger": {
+   "ota": {
+    "per_update_uses": 138.2017934484685,
+    "per_update_bits": 16,
+    "once_uses": 192,
+    "updates_at_T": 235
+   },
+   "dig_seed": {
+    "per_update_uses": 135.6053803454055,
+    "per_update_bits": 48,
+    "once_uses": 0,
+    "updates_at_T": 241
+   },
+   "none": {
+    "per_update_uses": 128,
+    "per_update_bits": 0,
+    "once_uses": 0,
+    "updates_at_T": 256
+   }
+  }
+ },
+ {
+  "cell": {
+   "name": "E2_tunnel_wide_rail_train_s20",
+   "block": "E2",
+   "scenario": "tunnel_wide",
+   "mover": "rail_train",
+   "speed_mps": 4.0,
+   "snr_ul": 20,
+   "snr_dl": 20,
+   "d": 0.2333,
+   "spectrum": "vm",
+   "kappa": 5
+  },
+  "ota_cfg": {
+   "f": 0.0625,
+   "lr": 0.03,
+   "npp": 64
+  },
+  "dig_cfg": {
+   "B": 4,
+   "Np": 1,
+   "f": 0.03125,
+   "lr": 0.03
+  },
+  "rho_eff": [
+   0.24740940288930774,
+   0.944768496878094
+  ],
+  "T": {
+   "ce_ota": 0.23834378229350722,
+   "ce_dig": 0.24528465822546347,
+   "ce_none": 0.3474197187928456,
+   "delta": -0.00694087593195625,
+   "ci": [
+    -0.010741467352662987,
+    -0.0031094421267048996
+   ],
+   "class": "tie",
+   "none_noninferior": false,
+   "acc_ota": 0.9817657470703125,
+   "acc_dig": 0.9788475036621094,
+   "acc_none": 0.9599342346191406,
+   "ref_dig_grad_best_ce": 0.2945274500055124
+  },
+  "4T": {
+   "ce_ota": 0.1500222423950669,
+   "ce_dig": 0.1531965615254577,
+   "ce_none": 0.1873020512565987,
+   "delta": -0.0031743191303907903,
+   "ci": [
+    -0.011146696643160944,
+    0.004339632127821571
+   ],
+   "class": "tie",
+   "none_noninferior": false,
+   "acc_ota": 0.9809303283691406,
+   "acc_dig": 0.9776649475097656,
+   "acc_none": 0.9788093566894531,
+   "ref_dig_grad_best_ce": 0.16305791323130517
+  },
+  "uses_ota_to_dig_T": 31055.13615218456,
+  "uses_ratio_dig_over_ota": 1.0551555736037226,
+  "ledger": {
+   "ota": {
+    "per_update_uses": 138.2017934484685,
+    "per_update_bits": 16,
+    "once_uses": 192,
+    "updates_at_T": 235
+   },
+   "dig_seed": {
+    "per_update_uses": 135.6053803454055,
+    "per_update_bits": 48,
+    "once_uses": 0,
+    "updates_at_T": 241
+   },
+   "none": {
+    "per_update_uses": 128,
+    "per_update_bits": 0,
+    "once_uses": 0,
+    "updates_at_T": 256
+   }
+  }
+ },
+ {
+  "cell": {
+   "name": "E2_tunnel_los_rail_train_s20",
+   "block": "E2",
+   "scenario": "tunnel_los",
+   "mover": "rail_train",
+   "speed_mps": 4.0,
+   "snr_ul": 20,
+   "snr_dl": 20,
+   "d": 0.2333,
+   "spectrum": "vm",
+   "kappa": 10,
+   "K": 2.29,
+   "beta_deg": 0.0
+  },
+  "ota_cfg": {
+   "f": 0.25,
+   "lr": 0.03,
+   "npp": 64
+  },
+  "dig_cfg": {
+   "B": 2,
+   "Np": 1,
+   "f": 0.25,
+   "lr": 0.03
+  },
+  "rho_eff": [
+   0.1269258193535876,
+   0.9895985752286651
+  ],
+  "T": {
+   "ce_ota": 0.046910564616267296,
+   "ce_dig": 0.048359414540821946,
+   "ce_none": 0.17840025117354685,
+   "delta": -0.0014488499245546575,
+   "ci": [
+    -0.0020018959951568858,
+    -0.0008891961324406135
+   ],
+   "class": "tie",
+   "none_noninferior": false,
+   "acc_ota": 0.9987106323242188,
+   "acc_dig": 0.998626708984375,
+   "acc_none": 0.9671401977539062,
+   "ref_dig_grad_best_ce": 0.05565550667550204
+  },
+  "4T": {
+   "ce_ota": 0.0289511561943178,
+   "ce_dig": 0.02833368654176655,
+   "ce_none": 0.09563469500667021,
+   "delta": 0.0006174696525512497,
+   "ci": [
+    -0.0004243670686738005,
+    0.0017815867770932057
+   ],
+   "class": "tie",
+   "none_noninferior": false,
+   "acc_ota": 0.9987335205078125,
+   "acc_dig": 0.9986953735351562,
+   "acc_none": 0.9825019836425781,
+   "ref_dig_grad_best_ce": 0.030418531292741507
+  },
+  "uses_ota_to_dig_T": 30984.159705899772,
+  "uses_ratio_dig_over_ota": 1.057572653608565,
+  "ledger": {
+   "ota": {
+    "per_update_uses": 162.1490304896313,
+    "per_update_bits": 16,
+    "once_uses": 192,
+    "updates_at_T": 200
+   },
+   "dig_seed": {
+    "per_update_uses": 170.38448783410067,
+    "per_update_bits": 256,
+    "once_uses": 0,
+    "updates_at_T": 192
+   },
+   "none": {
+    "per_update_uses": 128,
+    "per_update_bits": 0,
+    "once_uses": 0,
+    "updates_at_T": 256
+   }
+  }
+ },
+ {
+  "cell": {
+   "name": "E2_iso_vehicle_people_s20",
+   "block": "E2",
+   "scenario": "iso",
+   "mover": "vehicle_people",
+   "speed_mps": 6.944444444444445,
+   "snr_ul": 20,
+   "snr_dl": 20,
+   "d": 0.4051,
+   "spectrum": "iso"
+  },
+  "ota_cfg": {
+   "f": 0.0625,
+   "lr": 0.01,
+   "npp": 64
+  },
+  "dig_cfg": {
+   "B": 4,
+   "Np": 1,
+   "f": 0.03125,
+   "lr": 0.03
+  },
+  "rho_eff": [
+   -0.0706525017496978,
+   0.0
+  ],
+  "T": {
+   "ce_ota": 0.36235801636863085,
+   "ce_dig": 0.24528465822546347,
+   "ce_none": 0.3474197187928456,
+   "delta": 0.11707335814316738,
+   "ci": [
+    0.10649590722353601,
+    0.12794999158289888
+   ],
+   "class": "dig",
+   "none_noninferior": false,
+   "acc_ota": 0.9534988403320312,
+   "acc_dig": 0.9788475036621094,
+   "acc_none": 0.9599342346191406,
+   "ref_dig_grad_best_ce": 0.2945274500055124
+  },
+  "4T": {
+   "ce_ota": 0.2307679599371926,
+   "ce_dig": 0.1531965615254577,
+   "ce_none": 0.1873020512565987,
+   "delta": 0.07757139841173488,
+   "ci": [
+    0.05316180411980794,
+    0.10591672390318391
+   ],
+   "class": "dig",
+   "none_noninferior": false,
+   "acc_ota": 0.9545402526855469,
+   "acc_dig": 0.9776649475097656,
+   "acc_none": 0.9788093566894531,
+   "ref_dig_grad_best_ce": 0.16305791323130517
+  },
+  "uses_ota_to_dig_T": 102798.51685937942,
+  "uses_ratio_dig_over_ota": 0.31875946269559646,
+  "ledger": {
+   "ota": {
+    "per_update_uses": 138.2017934484685,
+    "per_update_bits": 16,
+    "once_uses": 192,
+    "updates_at_T": 235
+   },
+   "dig_seed": {
+    "per_update_uses": 135.6053803454055,
+    "per_update_bits": 48,
+    "once_uses": 0,
+    "updates_at_T": 241
+   },
+   "none": {
+    "per_update_uses": 128,
+    "per_update_bits": 0,
+    "once_uses": 0,
+    "updates_at_T": 256
+   }
+  }
+ },
+ {
+  "cell": {
+   "name": "E2_tunnel_vehicle_people_s20",
+   "block": "E2",
+   "scenario": "tunnel",
+   "mover": "vehicle_people",
+   "speed_mps": 6.944444444444445,
+   "snr_ul": 20,
+   "snr_dl": 20,
+   "d": 0.4051,
+   "spectrum": "vm",
+   "kappa": 10
+  },
+  "ota_cfg": {
+   "f": 0.0625,
+   "lr": 0.03,
+   "npp": 64
+  },
+  "dig_cfg": {
+   "B": 4,
+   "Np": 1,
+   "f": 0.03125,
+   "lr": 0.03
+  },
+  "rho_eff": [
+   -0.7366953280554086,
+   0.6516431609382998
+  ],
+  "T": {
+   "ce_ota": 0.2400316519275894,
+   "ce_dig": 0.24528465822546347,
+   "ce_none": 0.3474197187928456,
+   "delta": -0.005253006297874069,
+   "ci": [
+    -0.008632013761283789,
+    -0.0018277490595861427
+   ],
+   "class": "tie",
+   "none_noninferior": false,
+   "acc_ota": 0.9810791015625,
+   "acc_dig": 0.9788475036621094,
+   "acc_none": 0.9599342346191406,
+   "ref_dig_grad_best_ce": 0.2945274500055124
+  },
+  "4T": {
+   "ce_ota": 0.14617097092098608,
+   "ce_dig": 0.1531965615254577,
+   "ce_none": 0.1873020512565987,
+   "delta": -0.007025590604471618,
+   "ci": [
+    -0.015137602649202156,
+    -4.0961548956842504e-05
+   ],
+   "class": "tie",
+   "none_noninferior": false,
+   "acc_ota": 0.9824600219726562,
+   "acc_dig": 0.9776649475097656,
+   "acc_none": 0.9788093566894531,
+   "ref_dig_grad_best_ce": 0.16305791323130517
+  },
+  "uses_ota_to_dig_T": 31303.684092563413,
+  "uses_ratio_dig_over_ota": 1.0467777499640833,
+  "ledger": {
+   "ota": {
+    "per_update_uses": 138.2017934484685,
+    "per_update_bits": 16,
+    "once_uses": 192,
+    "updates_at_T": 235
+   },
+   "dig_seed": {
+    "per_update_uses": 135.6053803454055,
+    "per_update_bits": 48,
+    "once_uses": 0,
+    "updates_at_T": 241
+   },
+   "none": {
+    "per_update_uses": 128,
+    "per_update_bits": 0,
+    "once_uses": 0,
+    "updates_at_T": 256
+   }
+  }
+ },
+ {
+  "cell": {
+   "name": "E2_tunnel_wide_vehicle_people_s20",
+   "block": "E2",
+   "scenario": "tunnel_wide",
+   "mover": "vehicle_people",
+   "speed_mps": 6.944444444444445,
+   "snr_ul": 20,
+   "snr_dl": 20,
+   "d": 0.4051,
+   "spectrum": "vm",
+   "kappa": 5
+  },
+  "ota_cfg": {
+   "f": 0.0625,
+   "lr": 0.03,
+   "npp": 64
+  },
+  "dig_cfg": {
+   "B": 4,
+   "Np": 1,
+   "f": 0.03125,
+   "lr": 0.03
+  },
+  "rho_eff": [
+   -0.6227432280367013,
+   0.7002136323385898
+  ],
+  "T": {
+   "ce_ota": 0.2414250741406207,
+   "ce_dig": 0.24528465822546347,
+   "ce_none": 0.3474197187928456,
+   "delta": -0.0038595840848427545,
+   "ci": [
+    -0.007450955965088872,
+    -0.00013605946792266034
+   ],
+   "class": "tie",
+   "none_noninferior": false,
+   "acc_ota": 0.9807815551757812,
+   "acc_dig": 0.9788475036621094,
+   "acc_none": 0.9599342346191406,
+   "ref_dig_grad_best_ce": 0.2945274500055124
+  },
+  "4T": {
+   "ce_ota": 0.14922392165283105,
+   "ce_dig": 0.1531965615254577,
+   "ce_none": 0.1873020512565987,
+   "delta": -0.003972639872626648,
+   "ci": [
+    -0.012965760506595161,
+    0.0038684635503177787
+   ],
+   "class": "tie",
+   "none_noninferior": false,
+   "acc_ota": 0.9809646606445312,
+   "acc_dig": 0.9776649475097656,
+   "acc_none": 0.9788093566894531,
+   "ref_dig_grad_best_ce": 0.16305791323130517
+  },
+  "uses_ota_to_dig_T": 31714.74055503113,
+  "uses_ratio_dig_over_ota": 1.0332104071020622,
+  "ledger": {
+   "ota": {
+    "per_update_uses": 138.2017934484685,
+    "per_update_bits": 16,
+    "once_uses": 192,
+    "updates_at_T": 235
+   },
+   "dig_seed": {
+    "per_update_uses": 135.6053803454055,
+    "per_update_bits": 48,
+    "once_uses": 0,
+    "updates_at_T": 241
+   },
+   "none": {
+    "per_update_uses": 128,
+    "per_update_bits": 0,
+    "once_uses": 0,
+    "updates_at_T": 256
+   }
+  }
+ },
+ {
+  "cell": {
+   "name": "E2_tunnel_los_vehicle_people_s20",
+   "block": "E2",
+   "scenario": "tunnel_los",
+   "mover": "vehicle_people",
+   "speed_mps": 6.944444444444445,
+   "snr_ul": 20,
+   "snr_dl": 20,
+   "d": 0.4051,
+   "spectrum": "vm",
+   "kappa": 10,
+   "K": 2.29,
+   "beta_deg": 0.0
+  },
+  "ota_cfg": {
+   "f": 0.25,
+   "lr": 0.03,
+   "npp": 64
+  },
+  "dig_cfg": {
+   "B": 2,
+   "Np": 1,
+   "f": 0.25,
+   "lr": 0.03
+  },
+  "rho_eff": [
+   -0.7998535630937119,
+   0.5889434035876449
+  ],
+  "T": {
+   "ce_ota": 0.04697689245665493,
+   "ce_dig": 0.048359414540821946,
+   "ce_none": 0.17840025117354685,
+   "delta": -0.001382522084167022,
+   "ci": [
+    -0.0019427581619781572,
+    -0.0008095981459179598
+   ],
+   "class": "tie",
+   "none_noninferior": false,
+   "acc_ota": 0.9986724853515625,
+   "acc_dig": 0.998626708984375,
+   "acc_none": 0.9671401977539062,
+   "ref_dig_grad_best_ce": 0.05565550667550204
+  },
+  "4T": {
+   "ce_ota": 0.028770100511996174,
+   "ce_dig": 0.02833368654176655,
+   "ce_none": 0.09563469500667021,
+   "delta": 0.0004364139702296223,
+   "ci": [
+    -0.0006075810848698293,
+    0.0015383518523436946
+   ],
+   "class": "tie",
+   "none_noninferior": false,
+   "acc_ota": 0.9987602233886719,
+   "acc_dig": 0.9986953735351562,
+   "acc_none": 0.9825019836425781,
+   "ref_dig_grad_best_ce": 0.030418531292741507
+  },
+  "uses_ota_to_dig_T": 30921.87808935809,
+  "uses_ratio_dig_over_ota": 1.059702774369234,
+  "ledger": {
+   "ota": {
+    "per_update_uses": 162.1490304896313,
+    "per_update_bits": 16,
+    "once_uses": 192,
+    "updates_at_T": 200
+   },
+   "dig_seed": {
+    "per_update_uses": 170.38448783410067,
+    "per_update_bits": 256,
+    "once_uses": 0,
+    "updates_at_T": 192
+   },
+   "none": {
+    "per_update_uses": 128,
+    "per_update_bits": 0,
+    "once_uses": 0,
+    "updates_at_T": 256
+   }
+  }
+ },
+ {
+  "cell": {
+   "name": "E2_iso_vehicle_materials_s20",
+   "block": "E2",
+   "scenario": "iso",
+   "mover": "vehicle_materials",
+   "speed_mps": 11.11111111111111,
+   "snr_ul": 20,
+   "snr_dl": 20,
+   "d": 0.6481,
+   "spectrum": "iso"
+  },
+  "ota_cfg": {
+   "f": 0.25,
+   "lr": 0.03,
+   "npp": 64
+  },
+  "dig_cfg": {
+   "B": 4,
+   "Np": 1,
+   "f": 0.03125,
+   "lr": 0.03
+  },
+  "rho_eff": [
+   -0.3914058545131627,
+   -1.3877787807814457e-17
+  ],
+  "T": {
+   "ce_ota": 0.26439417415260946,
+   "ce_dig": 0.24528465822546347,
+   "ce_none": 0.3474197187928456,
+   "delta": 0.019109515927146,
+   "ci": [
+    0.01482971358688829,
+    0.02331417022625553
+   ],
+   "class": "tie",
+   "none_noninferior": false,
+   "acc_ota": 0.9794845581054688,
+   "acc_dig": 0.9788475036621094,
+   "acc_none": 0.9599342346191406,
+   "ref_dig_grad_best_ce": 0.2945274500055124
+  },
+  "4T": {
+   "ce_ota": 0.15853986369812528,
+   "ce_dig": 0.1531965615254577,
+   "ce_none": 0.1873020512565987,
+   "delta": 0.0053433021726675915,
+   "ci": [
+    -0.005452686240138394,
+    0.01524382640585652
+   ],
+   "class": "tie",
+   "none_noninferior": false,
+   "acc_ota": 0.9791336059570312,
+   "acc_dig": 0.9776649475097656,
+   "acc_none": 0.9788093566894531,
+   "ref_dig_grad_best_ce": 0.16305791323130517
+  },
+  "uses_ota_to_dig_T": 38560.14797381198,
+  "uses_ratio_dig_over_ota": 0.8497892700581516,
+  "ledger": {
+   "ota": {
+    "per_update_uses": 162.2017934484685,
+    "per_update_bits": 16,
+    "once_uses": 192,
+    "updates_at_T": 200
+   },
+   "dig_seed": {
+    "per_update_uses": 135.6053803454055,
+    "per_update_bits": 48,
+    "once_uses": 0,
+    "updates_at_T": 241
+   },
+   "none": {
+    "per_update_uses": 128,
+    "per_update_bits": 0,
+    "once_uses": 0,
+    "updates_at_T": 256
+   }
+  }
+ },
+ {
+  "cell": {
+   "name": "E2_tunnel_vehicle_materials_s20",
+   "block": "E2",
+   "scenario": "tunnel",
+   "mover": "vehicle_materials",
+   "speed_mps": 11.11111111111111,
+   "snr_ul": 20,
+   "snr_dl": 20,
+   "d": 0.6481,
+   "spectrum": "vm",
+   "kappa": 10
+  },
+  "ota_cfg": {
+   "f": 0.0625,
+   "lr": 0.03,
+   "npp": 64
+  },
+  "dig_cfg": {
+   "B": 4,
+   "Np": 1,
+   "f": 0.03125,
+   "lr": 0.03
+  },
+  "rho_eff": [
+   -0.714113417174194,
+   -0.6421502123270031
+  ],
+  "T": {
+   "ce_ota": 0.2401719161414752,
+   "ce_dig": 0.24528465822546347,
+   "ce_none": 0.3474197187928456,
+   "delta": -0.005112742083988282,
+   "ci": [
+    -0.008209314446862579,
+    -0.0019676603579423867
+   ],
+   "class": "tie",
+   "none_noninferior": false,
+   "acc_ota": 0.9807395935058594,
+   "acc_dig": 0.9788475036621094,
+   "acc_none": 0.9599342346191406,
+   "ref_dig_grad_best_ce": 0.2945274500055124
+  },
+  "4T": {
+   "ce_ota": 0.14464883154697183,
+   "ce_dig": 0.1531965615254577,
+   "ce_none": 0.1873020512565987,
+   "delta": -0.008547729978485883,
+   "ci": [
+    -0.016820319651916955,
+    -0.0013961225234202842
+   ],
+   "class": "tie",
+   "none_noninferior": false,
+   "acc_ota": 0.982940673828125,
+   "acc_dig": 0.9776649475097656,
+   "acc_none": 0.9788093566894531,
+   "ref_dig_grad_best_ce": 0.16305791323130517
+  },
+  "uses_ota_to_dig_T": 31458.74793152905,
+  "uses_ratio_dig_over_ota": 1.0416180603029903,
+  "ledger": {
+   "ota": {
+    "per_update_uses": 138.2017934484685,
+    "per_update_bits": 16,
+    "once_uses": 192,
+    "updates_at_T": 235
+   },
+   "dig_seed": {
+    "per_update_uses": 135.6053803454055,
+    "per_update_bits": 48,
+    "once_uses": 0,
+    "updates_at_T": 241
+   },
+   "none": {
+    "per_update_uses": 128,
+    "per_update_bits": 0,
+    "once_uses": 0,
+    "updates_at_T": 256
+   }
+  }
+ },
+ {
+  "cell": {
+   "name": "E2_tunnel_wide_vehicle_materials_s20",
+   "block": "E2",
+   "scenario": "tunnel_wide",
+   "mover": "vehicle_materials",
+   "speed_mps": 11.11111111111111,
+   "snr_ul": 20,
+   "snr_dl": 20,
+   "d": 0.6481,
+   "spectrum": "vm",
+   "kappa": 5
+  },
+  "ota_cfg": {
+   "f": 0.0625,
+   "lr": 0.03,
+   "npp": 64
+  },
+  "dig_cfg": {
+   "B": 4,
+   "Np": 1,
+   "f": 0.03125,
+   "lr": 0.03
+  },
+  "rho_eff": [
+   -0.7293749312861949,
+   -0.47251648835693705
+  ],
+  "T": {
+   "ce_ota": 0.2425540587462575,
+   "ce_dig": 0.24528465822546347,
+   "ce_none": 0.3474197187928456,
+   "delta": -0.0027305994792060032,
+   "ci": [
+    -0.006232781894393143,
+    0.0009541277528745759
+   ],
+   "class": "tie",
+   "none_noninferior": false,
+   "acc_ota": 0.9812202453613281,
+   "acc_dig": 0.9788475036621094,
+   "acc_none": 0.9599342346191406,
+   "ref_dig_grad_best_ce": 0.2945274500055124
+  },
+  "4T": {
+   "ce_ota": 0.15075345087455133,
+   "ce_dig": 0.1531965615254577,
+   "ce_none": 0.1873020512565987,
+   "delta": -0.0024431106509063714,
+   "ci": [
+    -0.012662266274813825,
+    0.0076434080760340506
+   ],
+   "class": "tie",
+   "none_noninferior": false,
+   "acc_ota": 0.9798965454101562,
+   "acc_dig": 0.9776649475097656,
+   "acc_none": 0.9788093566894531,
+   "ref_dig_grad_best_ce": 0.16305791323130517
+  },
+  "uses_ota_to_dig_T": 32121.483901481515,
+  "uses_ratio_dig_over_ota": 1.0201272176746687,
+  "ledger": {
+   "ota": {
+    "per_update_uses": 138.2017934484685,
+    "per_update_bits": 16,
+    "once_uses": 192,
+    "updates_at_T": 235
+   },
+   "dig_seed": {
+    "per_update_uses": 135.6053803454055,
+    "per_update_bits": 48,
+    "once_uses": 0,
+    "updates_at_T": 241
+   },
+   "none": {
+    "per_update_uses": 128,
+    "per_update_bits": 0,
+    "once_uses": 0,
+    "updates_at_T": 256
+   }
+  }
+ },
+ {
+  "cell": {
+   "name": "E2_tunnel_los_vehicle_materials_s20",
+   "block": "E2",
+   "scenario": "tunnel_los",
+   "mover": "vehicle_materials",
+   "speed_mps": 11.11111111111111,
+   "snr_ul": 20,
+   "snr_dl": 20,
+   "d": 0.6481,
+   "spectrum": "vm",
+   "kappa": 10,
+   "K": 2.29,
+   "beta_deg": 0.0
+  },
+  "ota_cfg": {
+   "f": 0.25,
+   "lr": 0.03,
+   "npp": 64
+  },
+  "dig_cfg": {
+   "B": 2,
+   "Np": 1,
+   "f": 0.25,
+   "lr": 0.03
+  },
+  "rho_eff": [
+   -0.6328760559205207,
+   -0.7533734165779188
+  ],
+  "T": {
+   "ce_ota": 0.04688827150153484,
+   "ce_dig": 0.048359414540821946,
+   "ce_none": 0.17840025117354685,
+   "delta": -0.0014711430392871164,
+   "ci": [
+    -0.002099490700360832,
+    -0.0008260084811056711
+   ],
+   "class": "tie",
+   "none_noninferior": false,
+   "acc_ota": 0.9986457824707031,
+   "acc_dig": 0.998626708984375,
+   "acc_none": 0.9671401977539062,
+   "ref_dig_grad_best_ce": 0.05565550667550204
+  },
+  "4T": {
+   "ce_ota": 0.028592802108661407,
+   "ce_dig": 0.02833368654176655,
+   "ce_none": 0.09563469500667021,
+   "delta": 0.00025911556689485785,
+   "ci": [
+    -0.0006954925881528372,
+    0.0012366406338899254
+   ],
+   "class": "tie",
+   "none_noninferior": false,
+   "acc_ota": 0.9987564086914062,
+   "acc_dig": 0.9986953735351562,
+   "acc_none": 0.9825019836425781,
+   "ref_dig_grad_best_ce": 0.030418531292741507
+  },
+  "uses_ota_to_dig_T": 30758.967489668255,
+  "uses_ratio_dig_over_ota": 1.0653153429485749,
+  "ledger": {
+   "ota": {
+    "per_update_uses": 162.1490304896313,
+    "per_update_bits": 16,
+    "once_uses": 192,
+    "updates_at_T": 200
+   },
+   "dig_seed": {
+    "per_update_uses": 170.38448783410067,
+    "per_update_bits": 256,
+    "once_uses": 0,
+    "updates_at_T": 192
+   },
+   "none": {
+    "per_update_uses": 128,
+    "per_update_bits": 0,
+    "once_uses": 0,
+    "updates_at_T": 256
+   }
+  }
+ }
+]

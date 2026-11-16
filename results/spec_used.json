@@ -1,0 +1,1062 @@
+{
+ "protocol": "mine-ota-backhaul same-ledger v1, amendment 1",
+ "T": 32768,
+ "checkpoints": [
+  4096,
+  8192,
+  12288,
+  16384,
+  20480,
+  24576,
+  28672,
+  32768,
+  36864,
+  40960,
+  45056,
+  49152,
+  53248,
+  57344,
+  61440,
+  65536,
+  69632,
+  73728,
+  77824,
+  81920,
+  86016,
+  90112,
+  94208,
+  98304,
+  102400,
+  106496,
+  110592,
+  114688,
+  118784,
+  122880,
+  126976,
+  131072
+ ],
+ "tune_seeds": [
+  100,
+  101,
+  102,
+  103
+ ],
+ "primary_seeds": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29,
+  30,
+  31
+ ],
+ "workers": 9,
+ "families": {
+  "ota": {
+   "npp": [
+    0,
+    64
+   ],
+   "f": [
+    1.0,
+    0.25,
+    0.0625,
+    0.03125
+   ],
+   "lr": [
+    0.01,
+    0.03
+   ]
+  },
+  "dig_seed": {
+   "B": [
+    1,
+    2,
+    4,
+    8
+   ],
+   "Np": [
+    1,
+    4
+   ],
+   "f": [
+    1.0,
+    0.25,
+    0.0625,
+    0.03125
+   ],
+   "lr": [
+    0.01,
+    0.03
+   ]
+  },
+  "dig_grad": {
+   "B": [
+    4
+   ],
+   "Np": [
+    1
+   ],
+   "f": [
+    1.0,
+    0.25
+   ],
+   "lr": [
+    0.03
+   ]
+  }
+ },
+ "carrier_GHz": 3.5,
+ "return_delay_ms": 5.0,
+ "cells": [
+  {
+   "name": "E1_s-10_d0.0",
+   "block": "E1",
+   "snr_ul": 10,
+   "snr_dl": -10,
+   "d": 0.0,
+   "spectrum": "iso"
+  },
+  {
+   "name": "E1_s-10_d0.1",
+   "block": "E1",
+   "snr_ul": 10,
+   "snr_dl": -10,
+   "d": 0.1,
+   "spectrum": "iso"
+  },
+  {
+   "name": "E1_s-10_d0.2",
+   "block": "E1",
+   "snr_ul": 10,
+   "snr_dl": -10,
+   "d": 0.2,
+   "spectrum": "iso"
+  },
+  {
+   "name": "E1_s-10_d0.3",
+   "block": "E1",
+   "snr_ul": 10,
+   "snr_dl": -10,
+   "d": 0.3,
+   "spectrum": "iso"
+  },
+  {
+   "name": "E1_s-10_d0.4",
+   "block": "E1",
+   "snr_ul": 10,
+   "snr_dl": -10,
+   "d": 0.4,
+   "spectrum": "iso"
+  },
+  {
+   "name": "E1_s-10_d0.61",
+   "block": "E1",
+   "snr_ul": 10,
+   "snr_dl": -10,
+   "d": 0.61,
+   "spectrum": "iso"
+  },
+  {
+   "name": "E1_s-5_d0.0",
+   "block": "E1",
+   "snr_ul": 10,
+   "snr_dl": -5,
+   "d": 0.0,
+   "spectrum": "iso"
+  },
+  {
+   "name": "E1_s-5_d0.1",
+   "block": "E1",
+   "snr_ul": 10,
+   "snr_dl": -5,
+   "d": 0.1,
+   "spectrum": "iso"
+  },
+  {
+   "name": "E1_s-5_d0.2",
+   "block": "E1",
+   "snr_ul": 10,
+   "snr_dl": -5,
+   "d": 0.2,
+   "spectrum": "iso"
+  },
+  {
+   "name": "E1_s-5_d0.3",
+   "block": "E1",
+   "snr_ul": 10,
+   "snr_dl": -5,
+   "d": 0.3,
+   "spectrum": "iso"
+  },
+  {
+   "name": "E1_s-5_d0.4",
+   "block": "E1",
+   "snr_ul": 10,
+   "snr_dl": -5,
+   "d": 0.4,
+   "spectrum": "iso"
+  },
+  {
+   "name": "E1_s-5_d0.61",
+   "block": "E1",
+   "snr_ul": 10,
+   "snr_dl": -5,
+   "d": 0.61,
+   "spectrum": "iso"
+  },
+  {
+   "name": "E1_s0_d0.0",
+   "block": "E1",
+   "snr_ul": 10,
+   "snr_dl": 0,
+   "d": 0.0,
+   "spectrum": "iso"
+  },
+  {
+   "name": "E1_s0_d0.1",
+   "block": "E1",
+   "snr_ul": 10,
+   "snr_dl": 0,
+   "d": 0.1,
+   "spectrum": "iso"
+  },
+  {
+   "name": "E1_s0_d0.2",
+   "block": "E1",
+   "snr_ul": 10,
+   "snr_dl": 0,
+   "d": 0.2,
+   "spectrum": "iso"
+  },
+  {
+   "name": "E1_s0_d0.3",
+   "block": "E1",
+   "snr_ul": 10,
+   "snr_dl": 0,
+   "d": 0.3,
+   "spectrum": "iso"
+  },
+  {
+   "name": "E1_s0_d0.4",
+   "block": "E1",
+   "snr_ul": 10,
+   "snr_dl": 0,
+   "d": 0.4,
+   "spectrum": "iso"
+  },
+  {
+   "name": "E1_s0_d0.61",
+   "block": "E1",
+   "snr_ul": 10,
+   "snr_dl": 0,
+   "d": 0.61,
+   "spectrum": "iso"
+  },
+  {
+   "name": "E1_s5_d0.0",
+   "block": "E1",
+   "snr_ul": 10,
+   "snr_dl": 5,
+   "d": 0.0,
+   "spectrum": "iso"
+  },
+  {
+   "name": "E1_s5_d0.1",
+   "block": "E1",
+   "snr_ul": 10,
+   "snr_dl": 5,
+   "d": 0.1,
+   "spectrum": "iso"
+  },
+  {
+   "name": "E1_s5_d0.2",
+   "block": "E1",
+   "snr_ul": 10,
+   "snr_dl": 5,
+   "d": 0.2,
+   "spectrum": "iso"
+  },
+  {
+   "name": "E1_s5_d0.3",
+   "block": "E1",
+   "snr_ul": 10,
+   "snr_dl": 5,
+   "d": 0.3,
+   "spectrum": "iso"
+  },
+  {
+   "name": "E1_s5_d0.4",
+   "block": "E1",
+   "snr_ul": 10,
+   "snr_dl": 5,
+   "d": 0.4,
+   "spectrum": "iso"
+  },
+  {
+   "name": "E1_s5_d0.61",
+   "block": "E1",
+   "snr_ul": 10,
+   "snr_dl": 5,
+   "d": 0.61,
+   "spectrum": "iso"
+  },
+  {
+   "name": "E1_s10_d0.0",
+   "block": "E1",
+   "snr_ul": 10,
+   "snr_dl": 10,
+   "d": 0.0,
+   "spectrum": "iso"
+  },
+  {
+   "name": "E1_s10_d0.1",
+   "block": "E1",
+   "snr_ul": 10,
+   "snr_dl": 10,
+   "d": 0.1,
+   "spectrum": "iso"
+  },
+  {
+   "name": "E1_s10_d0.2",
+   "block": "E1",
+   "snr_ul": 10,
+   "snr_dl": 10,
+   "d": 0.2,
+   "spectrum": "iso"
+  },
+  {
+   "name": "E1_s10_d0.3",
+   "block": "E1",
+   "snr_ul": 10,
+   "snr_dl": 10,
+   "d": 0.3,
+   "spectrum": "iso"
+  },
+  {
+   "name": "E1_s10_d0.4",
+   "block": "E1",
+   "snr_ul": 10,
+   "snr_dl": 10,
+   "d": 0.4,
+   "spectrum": "iso"
+  },
+  {
+   "name": "E1_s10_d0.61",
+   "block": "E1",
+   "snr_ul": 10,
+   "snr_dl": 10,
+   "d": 0.61,
+   "spectrum": "iso"
+  },
+  {
+   "name": "E1_s15_d0.0",
+   "block": "E1",
+   "snr_ul": 10,
+   "snr_dl": 15,
+   "d": 0.0,
+   "spectrum": "iso"
+  },
+  {
+   "name": "E1_s15_d0.1",
+   "block": "E1",
+   "snr_ul": 10,
+   "snr_dl": 15,
+   "d": 0.1,
+   "spectrum": "iso"
+  },
+  {
+   "name": "E1_s15_d0.2",
+   "block": "E1",
+   "snr_ul": 10,
+   "snr_dl": 15,
+   "d": 0.2,
+   "spectrum": "iso"
+  },
+  {
+   "name": "E1_s15_d0.3",
+   "block": "E1",
+   "snr_ul": 10,
+   "snr_dl": 15,
+   "d": 0.3,
+   "spectrum": "iso"
+  },
+  {
+   "name": "E1_s15_d0.4",
+   "block": "E1",
+   "snr_ul": 10,
+   "snr_dl": 15,
+   "d": 0.4,
+   "spectrum": "iso"
+  },
+  {
+   "name": "E1_s15_d0.61",
+   "block": "E1",
+   "snr_ul": 10,
+   "snr_dl": 15,
+   "d": 0.61,
+   "spectrum": "iso"
+  },
+  {
+   "name": "E1_s20_d0.0",
+   "block": "E1",
+   "snr_ul": 10,
+   "snr_dl": 20,
+   "d": 0.0,
+   "spectrum": "iso"
+  },
+  {
+   "name": "E1_s20_d0.1",
+   "block": "E1",
+   "snr_ul": 10,
+   "snr_dl": 20,
+   "d": 0.1,
+   "spectrum": "iso"
+  },
+  {
+   "name": "E1_s20_d0.2",
+   "block": "E1",
+   "snr_ul": 10,
+   "snr_dl": 20,
+   "d": 0.2,
+   "spectrum": "iso"
+  },
+  {
+   "name": "E1_s20_d0.3",
+   "block": "E1",
+   "snr_ul": 10,
+   "snr_dl": 20,
+   "d": 0.3,
+   "spectrum": "iso"
+  },
+  {
+   "name": "E1_s20_d0.4",
+   "block": "E1",
+   "snr_ul": 10,
+   "snr_dl": 20,
+   "d": 0.4,
+   "spectrum": "iso"
+  },
+  {
+   "name": "E1_s20_d0.61",
+   "block": "E1",
+   "snr_ul": 10,
+   "snr_dl": 20,
+   "d": 0.61,
+   "spectrum": "iso"
+  },
+  {
+   "name": "E2_iso_pedestrian_s5",
+   "block": "E2",
+   "scenario": "iso",
+   "mover": "pedestrian",
+   "speed_mps": 0.83,
+   "snr_ul": 5,
+   "snr_dl": 5,
+   "d": 0.0484,
+   "spectrum": "iso"
+  },
+  {
+   "name": "E2_tunnel_pedestrian_s5",
+   "block": "E2",
+   "scenario": "tunnel",
+   "mover": "pedestrian",
+   "speed_mps": 0.83,
+   "snr_ul": 5,
+   "snr_dl": 5,
+   "d": 0.0484,
+   "spectrum": "vm",
+   "kappa": 10
+  },
+  {
+   "name": "E2_tunnel_wide_pedestrian_s5",
+   "block": "E2",
+   "scenario": "tunnel_wide",
+   "mover": "pedestrian",
+   "speed_mps": 0.83,
+   "snr_ul": 5,
+   "snr_dl": 5,
+   "d": 0.0484,
+   "spectrum": "vm",
+   "kappa": 5
+  },
+  {
+   "name": "E2_tunnel_los_pedestrian_s5",
+   "block": "E2",
+   "scenario": "tunnel_los",
+   "mover": "pedestrian",
+   "speed_mps": 0.83,
+   "snr_ul": 5,
+   "snr_dl": 5,
+   "d": 0.0484,
+   "spectrum": "vm",
+   "kappa": 10,
+   "K": 2.29,
+   "beta_deg": 0.0
+  },
+  {
+   "name": "E2_iso_rail_train_s5",
+   "block": "E2",
+   "scenario": "iso",
+   "mover": "rail_train",
+   "speed_mps": 4.0,
+   "snr_ul": 5,
+   "snr_dl": 5,
+   "d": 0.2333,
+   "spectrum": "iso"
+  },
+  {
+   "name": "E2_tunnel_rail_train_s5",
+   "block": "E2",
+   "scenario": "tunnel",
+   "mover": "rail_train",
+   "speed_mps": 4.0,
+   "snr_ul": 5,
+   "snr_dl": 5,
+   "d": 0.2333,
+   "spectrum": "vm",
+   "kappa": 10
+  },
+  {
+   "name": "E2_tunnel_wide_rail_train_s5",
+   "block": "E2",
+   "scenario": "tunnel_wide",
+   "mover": "rail_train",
+   "speed_mps": 4.0,
+   "snr_ul": 5,
+   "snr_dl": 5,
+   "d": 0.2333,
+   "spectrum": "vm",
+   "kappa": 5
+  },
+  {
+   "name": "E2_tunnel_los_rail_train_s5",
+   "block": "E2",
+   "scenario": "tunnel_los",
+   "mover": "rail_train",
+   "speed_mps": 4.0,
+   "snr_ul": 5,
+   "snr_dl": 5,
+   "d": 0.2333,
+   "spectrum": "vm",
+   "kappa": 10,
+   "K": 2.29,
+   "beta_deg": 0.0
+  },
+  {
+   "name": "E2_iso_vehicle_people_s5",
+   "block": "E2",
+   "scenario": "iso",
+   "mover": "vehicle_people",
+   "speed_mps": 6.944444444444445,
+   "snr_ul": 5,
+   "snr_dl": 5,
+   "d": 0.4051,
+   "spectrum": "iso"
+  },
+  {
+   "name": "E2_tunnel_vehicle_people_s5",
+   "block": "E2",
+   "scenario": "tunnel",
+   "mover": "vehicle_people",
+   "speed_mps": 6.944444444444445,
+   "snr_ul": 5,
+   "snr_dl": 5,
+   "d": 0.4051,
+   "spectrum": "vm",
+   "kappa": 10
+  },
+  {
+   "name": "E2_tunnel_wide_vehicle_people_s5",
+   "block": "E2",
+   "scenario": "tunnel_wide",
+   "mover": "vehicle_people",
+   "speed_mps": 6.944444444444445,
+   "snr_ul": 5,
+   "snr_dl": 5,
+   "d": 0.4051,
+   "spectrum": "vm",
+   "kappa": 5
+  },
+  {
+   "name": "E2_tunnel_los_vehicle_people_s5",
+   "block": "E2",
+   "scenario": "tunnel_los",
+   "mover": "vehicle_people",
+   "speed_mps": 6.944444444444445,
+   "snr_ul": 5,
+   "snr_dl": 5,
+   "d": 0.4051,
+   "spectrum": "vm",
+   "kappa": 10,
+   "K": 2.29,
+   "beta_deg": 0.0
+  },
+  {
+   "name": "E2_iso_vehicle_materials_s5",
+   "block": "E2",
+   "scenario": "iso",
+   "mover": "vehicle_materials",
+   "speed_mps": 11.11111111111111,
+   "snr_ul": 5,
+   "snr_dl": 5,
+   "d": 0.6481,
+   "spectrum": "iso"
+  },
+  {
+   "name": "E2_tunnel_vehicle_materials_s5",
+   "block": "E2",
+   "scenario": "tunnel",
+   "mover": "vehicle_materials",
+   "speed_mps": 11.11111111111111,
+   "snr_ul": 5,
+   "snr_dl": 5,
+   "d": 0.6481,
+   "spectrum": "vm",
+   "kappa": 10
+  },
+  {
+   "name": "E2_tunnel_wide_vehicle_materials_s5",
+   "block": "E2",
+   "scenario": "tunnel_wide",
+   "mover": "vehicle_materials",
+   "speed_mps": 11.11111111111111,
+   "snr_ul": 5,
+   "snr_dl": 5,
+   "d": 0.6481,
+   "spectrum": "vm",
+   "kappa": 5
+  },
+  {
+   "name": "E2_tunnel_los_vehicle_materials_s5",
+   "block": "E2",
+   "scenario": "tunnel_los",
+   "mover": "vehicle_materials",
+   "speed_mps": 11.11111111111111,
+   "snr_ul": 5,
+   "snr_dl": 5,
+   "d": 0.6481,
+   "spectrum": "vm",
+   "kappa": 10,
+   "K": 2.29,
+   "beta_deg": 0.0
+  },
+  {
+   "name": "E2_iso_pedestrian_s10",
+   "block": "E2",
+   "scenario": "iso",
+   "mover": "pedestrian",
+   "speed_mps": 0.83,
+   "snr_ul": 10,
+   "snr_dl": 10,
+   "d": 0.0484,
+   "spectrum": "iso"
+  },
+  {
+   "name": "E2_tunnel_pedestrian_s10",
+   "block": "E2",
+   "scenario": "tunnel",
+   "mover": "pedestrian",
+   "speed_mps": 0.83,
+   "snr_ul": 10,
+   "snr_dl": 10,
+   "d": 0.0484,
+   "spectrum": "vm",
+   "kappa": 10
+  },
+  {
+   "name": "E2_tunnel_wide_pedestrian_s10",
+   "block": "E2",
+   "scenario": "tunnel_wide",
+   "mover": "pedestrian",
+   "speed_mps": 0.83,
+   "snr_ul": 10,
+   "snr_dl": 10,
+   "d": 0.0484,
+   "spectrum": "vm",
+   "kappa": 5
+  },
+  {
+   "name": "E2_tunnel_los_pedestrian_s10",
+   "block": "E2",
+   "scenario": "tunnel_los",
+   "mover": "pedestrian",
+   "speed_mps": 0.83,
+   "snr_ul": 10,
+   "snr_dl": 10,
+   "d": 0.0484,
+   "spectrum": "vm",
+   "kappa": 10,
+   "K": 2.29,
+   "beta_deg": 0.0
+  },
+  {
+   "name": "E2_iso_rail_train_s10",
+   "block": "E2",
+   "scenario": "iso",
+   "mover": "rail_train",
+   "speed_mps": 4.0,
+   "snr_ul": 10,
+   "snr_dl": 10,
+   "d": 0.2333,
+   "spectrum": "iso"
+  },
+  {
+   "name": "E2_tunnel_rail_train_s10",
+   "block": "E2",
+   "scenario": "tunnel",
+   "mover": "rail_train",
+   "speed_mps": 4.0,
+   "snr_ul": 10,
+   "snr_dl": 10,
+   "d": 0.2333,
+   "spectrum": "vm",
+   "kappa": 10
+  },
+  {
+   "name": "E2_tunnel_wide_rail_train_s10",
+   "block": "E2",
+   "scenario": "tunnel_wide",
+   "mover": "rail_train",
+   "speed_mps": 4.0,
+   "snr_ul": 10,
+   "snr_dl": 10,
+   "d": 0.2333,
+   "spectrum": "vm",
+   "kappa": 5
+  },
+  {
+   "name": "E2_tunnel_los_rail_train_s10",
+   "block": "E2",
+   "scenario": "tunnel_los",
+   "mover": "rail_train",
+   "speed_mps": 4.0,
+   "snr_ul": 10,
+   "snr_dl": 10,
+   "d": 0.2333,
+   "spectrum": "vm",
+   "kappa": 10,
+   "K": 2.29,
+   "beta_deg": 0.0
+  },
+  {
+   "name": "E2_iso_vehicle_people_s10",
+   "block": "E2",
+   "scenario": "iso",
+   "mover": "vehicle_people",
+   "speed_mps": 6.944444444444445,
+   "snr_ul": 10,
+   "snr_dl": 10,
+   "d": 0.4051,
+   "spectrum": "iso"
+  },
+  {
+   "name": "E2_tunnel_vehicle_people_s10",
+   "block": "E2",
+   "scenario": "tunnel",
+   "mover": "vehicle_people",
+   "speed_mps": 6.944444444444445,
+   "snr_ul": 10,
+   "snr_dl": 10,
+   "d": 0.4051,
+   "spectrum": "vm",
+   "kappa": 10
+  },
+  {
+   "name": "E2_tunnel_wide_vehicle_people_s10",
+   "block": "E2",
+   "scenario": "tunnel_wide",
+   "mover": "vehicle_people",
+   "speed_mps": 6.944444444444445,
+   "snr_ul": 10,
+   "snr_dl": 10,
+   "d": 0.4051,
+   "spectrum": "vm",
+   "kappa": 5
+  },
+  {
+   "name": "E2_tunnel_los_vehicle_people_s10",
+   "block": "E2",
+   "scenario": "tunnel_los",
+   "mover": "vehicle_people",
+   "speed_mps": 6.944444444444445,
+   "snr_ul": 10,
+   "snr_dl": 10,
+   "d": 0.4051,
+   "spectrum": "vm",
+   "kappa": 10,
+   "K": 2.29,
+   "beta_deg": 0.0
+  },
+  {
+   "name": "E2_iso_vehicle_materials_s10",
+   "block": "E2",
+   "scenario": "iso",
+   "mover": "vehicle_materials",
+   "speed_mps": 11.11111111111111,
+   "snr_ul": 10,
+   "snr_dl": 10,
+   "d": 0.6481,
+   "spectrum": "iso"
+  },
+  {
+   "name": "E2_tunnel_vehicle_materials_s10",
+   "block": "E2",
+   "scenario": "tunnel",
+   "mover": "vehicle_materials",
+   "speed_mps": 11.11111111111111,
+   "snr_ul": 10,
+   "snr_dl": 10,
+   "d": 0.6481,
+   "spectrum": "vm",
+   "kappa": 10
+  },
+  {
+   "name": "E2_tunnel_wide_vehicle_materials_s10",
+   "block": "E2",
+   "scenario": "tunnel_wide",
+   "mover": "vehicle_materials",
+   "speed_mps": 11.11111111111111,
+   "snr_ul": 10,
+   "snr_dl": 10,
+   "d": 0.6481,
+   "spectrum": "vm",
+   "kappa": 5
+  },
+  {
+   "name": "E2_tunnel_los_vehicle_materials_s10",
+   "block": "E2",
+   "scenario": "tunnel_los",
+   "mover": "vehicle_materials",
+   "speed_mps": 11.11111111111111,
+   "snr_ul": 10,
+   "snr_dl": 10,
+   "d": 0.6481,
+   "spectrum": "vm",
+   "kappa": 10,
+   "K": 2.29,
+   "beta_deg": 0.0
+  },
+  {
+   "name": "E2_iso_pedestrian_s20",
+   "block": "E2",
+   "scenario": "iso",
+   "mover": "pedestrian",
+   "speed_mps": 0.83,
+   "snr_ul": 20,
+   "snr_dl": 20,
+   "d": 0.0484,
+   "spectrum": "iso"
+  },
+  {
+   "name": "E2_tunnel_pedestrian_s20",
+   "block": "E2",
+   "scenario": "tunnel",
+   "mover": "pedestrian",
+   "speed_mps": 0.83,
+   "snr_ul": 20,
+   "snr_dl": 20,
+   "d": 0.0484,
+   "spectrum": "vm",
+   "kappa": 10
+  },
+  {
+   "name": "E2_tunnel_wide_pedestrian_s20",
+   "block": "E2",
+   "scenario": "tunnel_wide",
+   "mover": "pedestrian",
+   "speed_mps": 0.83,
+   "snr_ul": 20,
+   "snr_dl": 20,
+   "d": 0.0484,
+   "spectrum": "vm",
+   "kappa": 5
+  },
+  {
+   "name": "E2_tunnel_los_pedestrian_s20",
+   "block": "E2",
+   "scenario": "tunnel_los",
+   "mover": "pedestrian",
+   "speed_mps": 0.83,
+   "snr_ul": 20,
+   "snr_dl": 20,
+   "d": 0.0484,
+   "spectrum": "vm",
+   "kappa": 10,
+   "K": 2.29,
+   "beta_deg": 0.0
+  },
+  {
+   "name": "E2_iso_rail_train_s20",
+   "block": "E2",
+   "scenario": "iso",
+   "mover": "rail_train",
+   "speed_mps": 4.0,
+   "snr_ul": 20,
+   "snr_dl": 20,
+   "d": 0.2333,
+   "spectrum": "iso"
+  },
+  {
+   "name": "E2_tunnel_rail_train_s20",
+   "block": "E2",
+   "scenario": "tunnel",
+   "mover": "rail_train",
+   "speed_mps": 4.0,
+   "snr_ul": 20,
+   "snr_dl": 20,
+   "d": 0.2333,
+   "spectrum": "vm",
+   "kappa": 10
+  },
+  {
+   "name": "E2_tunnel_wide_rail_train_s20",
+   "block": "E2",
+   "scenario": "tunnel_wide",
+   "mover": "rail_train",
+   "speed_mps": 4.0,
+   "snr_ul": 20,
+   "snr_dl": 20,
+   "d": 0.2333,
+   "spectrum": "vm",
+   "kappa": 5
+  },
+  {
+   "name": "E2_tunnel_los_rail_train_s20",
+   "block": "E2",
+   "scenario": "tunnel_los",
+   "mover": "rail_train",
+   "speed_mps": 4.0,
+   "snr_ul": 20,
+   "snr_dl": 20,
+   "d": 0.2333,
+   "spectrum": "vm",
+   "kappa": 10,
+   "K": 2.29,
+   "beta_deg": 0.0
+  },
+  {
+   "name": "E2_iso_vehicle_people_s20",
+   "block": "E2",
+   "scenario": "iso",
+   "mover": "vehicle_people",
+   "speed_mps": 6.944444444444445,
+   "snr_ul": 20,
+   "snr_dl": 20,
+   "d": 0.4051,
+   "spectrum": "iso"
+  },
+  {
+   "name": "E2_tunnel_vehicle_people_s20",
+   "block": "E2",
+   "scenario": "tunnel",
+   "mover": "vehicle_people",
+   "speed_mps": 6.944444444444445,
+   "snr_ul": 20,
+   "snr_dl": 20,
+   "d": 0.4051,
+   "spectrum": "vm",
+   "kappa": 10
+  },
+  {
+   "name": "E2_tunnel_wide_vehicle_people_s20",
+   "block": "E2",
+   "scenario": "tunnel_wide",
+   "mover": "vehicle_people",
+   "speed_mps": 6.944444444444445,
+   "snr_ul": 20,
+   "snr_dl": 20,
+   "d": 0.4051,
+   "spectrum": "vm",
+   "kappa": 5
+  },
+  {
+   "name": "E2_tunnel_los_vehicle_people_s20",
+   "block": "E2",
+   "scenario": "tunnel_los",
+   "mover": "vehicle_people",
+   "speed_mps": 6.944444444444445,
+   "snr_ul": 20,
+   "snr_dl": 20,
+   "d": 0.4051,
+   "spectrum": "vm",
+   "kappa": 10,
+   "K": 2.29,
+   "beta_deg": 0.0
+  },
+  {
+   "name": "E2_iso_vehicle_materials_s20",
+   "block": "E2",
+   "scenario": "iso",
+   "mover": "vehicle_materials",
+   "speed_mps": 11.11111111111111,
+   "snr_ul": 20,
+   "snr_dl": 20,
+   "d": 0.6481,
+   "spectrum": "iso"
+  },
+  {
+   "name": "E2_tunnel_vehicle_materials_s20",
+   "block": "E2",
+   "scenario": "tunnel",
+   "mover": "vehicle_materials",
+   "speed_mps": 11.11111111111111,
+   "snr_ul": 20,
+   "snr_dl": 20,
+   "d": 0.6481,
+   "spectrum": "vm",
+   "kappa": 10
+  },
+  {
+   "name": "E2_tunnel_wide_vehicle_materials_s20",
+   "block": "E2",
+   "scenario": "tunnel_wide",
+   "mover": "vehicle_materials",
+   "speed_mps": 11.11111111111111,
+   "snr_ul": 20,
+   "snr_dl": 20,
+   "d": 0.6481,
+   "spectrum": "vm",
+   "kappa": 5
+  },
+  {
+   "name": "E2_tunnel_los_vehicle_materials_s20",
+   "block": "E2",
+   "scenario": "tunnel_los",
+   "mover": "vehicle_materials",
+   "speed_mps": 11.11111111111111,
+   "snr_ul": 20,
+   "snr_dl": 20,
+   "d": 0.6481,
+   "spectrum": "vm",
+   "kappa": 10,
+   "K": 2.29,
+   "beta_deg": 0.0
+  }
+ ]
+}

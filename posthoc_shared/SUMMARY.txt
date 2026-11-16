@@ -1,0 +1,11 @@
+Post hoc (not preregistered): shared-scale digital family, 32 seeds, paired with main_a1 OTA*
+E1_s-10_d0.0                     OTA 0.4846  DIG(per-block) 0.5881  DIG(shared) 0.5746  Delta_vs_shared -0.0900 [-0.1014,-0.0788] ota
+E1_s-5_d0.0                      OTA 0.4257  DIG(per-block) 0.4588  DIG(shared) 0.4574  Delta_vs_shared -0.0317 [-0.0381,-0.0252] ota
+E2_tunnel_pedestrian_s5          OTA 0.6693  DIG(per-block) 0.7063  DIG(shared) 0.6983  Delta_vs_shared -0.0290 [-0.0351,-0.0235] ota
+E2_tunnel_pedestrian_s10         OTA 0.3561  DIG(per-block) 0.3770  DIG(shared) 0.3754  Delta_vs_shared -0.0193 [-0.0229,-0.0155] tie
+E2_tunnel_rail_train_s5          OTA 0.6693  DIG(per-block) 0.7063  DIG(shared) 0.6983  Delta_vs_shared -0.0290 [-0.0340,-0.0241] ota
+E2_tunnel_rail_train_s10         OTA 0.3572  DIG(per-block) 0.3770  DIG(shared) 0.3754  Delta_vs_shared -0.0182 [-0.0216,-0.0149] tie
+E2_tunnel_vehicle_people_s5      OTA 0.6694  DIG(per-block) 0.7063  DIG(shared) 0.6983  Delta_vs_shared -0.0289 [-0.0353,-0.0228] ota
+E2_tunnel_vehicle_people_s10     OTA 0.3570  DIG(per-block) 0.3770  DIG(shared) 0.3754  Delta_vs_shared -0.0184 [-0.0219,-0.0148] tie
+E2_tunnel_vehicle_materials_s5   OTA 0.6685  DIG(per-block) 0.7063  DIG(shared) 0.6983  Delta_vs_shared -0.0298 [-0.0355,-0.0244] ota
+E2_tunnel_vehicle_materials_s10  OTA 0.3582  DIG(per-block) 0.3770  DIG(shared) 0.3754  Delta_vs_shared -0.0173 [-0.0214,-0.0130] tie

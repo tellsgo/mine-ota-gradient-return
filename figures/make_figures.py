@@ -1,5 +1,5 @@
-"""Figures for the letter. Data: claims.json and primary.json of a run directory.
-Usage: python3 make_figures.py /path/to/study/main_v1"""
+"""Figures 1 and 2 of the letter. Data: claims.json and primary.json of a run directory.
+Usage: python3 make_figures.py ../out   (or a directory holding results/claims.json and an unzipped primary.json)"""
 import json, os, sys
 import numpy as np
 import matplotlib
@@ -25,7 +25,8 @@ for r in e1:
     C[i, j] = r['T']['class'] + ('*' if r['T']['none_noninferior'] else '')
 cmap = LinearSegmentedColormap.from_list('div', ['#1c5cab', '#86b6ef', '#f0efec', '#f0a3a2', '#c03535'])
 norm = TwoSlopeNorm(vmin=-0.1, vcenter=0.0, vmax=0.1)
-fig, ax = plt.subplots(figsize=(3.45, 2.4))
+fig, ax = plt.subplots(figsize=(3.45, 2.55))
+fig.subplots_adjust(left=0.16, right=0.84, top=0.83, bottom=0.23)
 im = ax.imshow(np.clip(D, -0.1, 0.1), cmap=cmap, norm=norm, origin='lower', aspect='auto')
 for i in range(len(ds)):
     for j in range(len(snrs)):
@@ -48,14 +49,16 @@ ax2 = ax.twinx()
 ax2.set_ylim(ax.get_ylim())
 ax2.set_yticks(range(len(ds)))
 ax2.set_yticklabels(['%+.2f' % rho[d] for d in ds], fontsize=7)
-ax2.set_ylabel(r'$\rho=J_0(2\pi d)$', fontsize=8)
+ax2.set_ylabel(r'Isotropic: $\rho=J_0(2\pi d)$', fontsize=8)
 for a in (ax, ax2):
     a.tick_params(length=2, width=0.5, labelsize=7)
-cb = fig.colorbar(im, ax=[ax, ax2], orientation='horizontal', location='top', fraction=0.06, pad=0.03, aspect=40, ticks=[-0.1, -0.05, 0, 0.05, 0.1])
+cb = fig.colorbar(im, ax=[ax, ax2], orientation='horizontal', location='top', fraction=0.06, pad=0.03, aspect=40, extend='both', ticks=[-0.1, -0.05, 0, 0.05, 0.1])
 cb.ax.tick_params(length=2, width=0.5, labelsize=6.5)
-cb.set_label(r'$\Delta$ = CE(analog) $-$ CE(digital) at budget $T$', fontsize=7)
+cb.set_label(r'$\Delta$ = CE(analog) $-$ CE(digital), both tuned, at budget $T$', fontsize=7)
 cb.outline.set_linewidth(0.5)
-fig.savefig(os.path.join(here, 'fig1_phase.pdf'), bbox_inches='tight', pad_inches=0.02)
+fig.text(0.5, 0.01, r'$\circ$: sending nothing back within 0.02 of the better link',
+         ha='center', va='bottom', fontsize=6.5)
+fig.savefig(os.path.join(here, 'fig1_phase.pdf'))
 plt.close(fig)
 
 # ---- Fig. 2: learning curves at the personnel-vehicle point, SNR 10 dB
@@ -75,23 +78,26 @@ def dig_curve(snr):
 fig, ax = plt.subplots(figsize=(3.45, 1.8))
 series = [(curves('E2_tunnel_vehicle_people_s10', 'ota'), '#2a78d6', '-', 'Analog, single cluster ($\\kappa=10$)'),
           (curves('E2_iso_vehicle_people_s10', 'ota'), '#2a78d6', '--', 'Analog, isotropic'),
-          (dig_curve(10), '#eb6834', '-', 'Digital (tuned)'),
-          (curves('E2_tunnel_vehicle_people_s10', 'none'), '#6b6a66', ':', 'Nothing sent back')]
+          (dig_curve(10), '#eb6834', '-', 'Digital (tuned), either spectrum'),
+          (curves('E2_tunnel_vehicle_people_s10', 'none'), '#6b6a66', ':', 'Nothing sent back, either spectrum')]
 for (x, m, se), col, ls, lab in series:
     ax.plot(x / 1e3, m, color=col, ls=ls, lw=1.4, label=lab)
     ax.fill_between(x / 1e3, m - se, m + se, color=col, alpha=0.15, lw=0)
-ax.axvline(32.768, color='#9a9994', lw=0.6)
+ax.vlines(32.768, 0.2, 0.62, color='#9a9994', lw=0.6)
 ax.text(33.3, 0.22, '$T$', fontsize=7, color='#6b6a66')
-ax.set_xlabel('Channel uses ($\\times 10^3$), one ledger for all schemes')
+ax.set_xlabel('Channel uses ($\\times 10^3$)')
 ax.set_ylabel('Test cross-entropy')
 ax.set_xlim(0, 65.6)
-ax.set_ylim(0.2, 1.05)
+upper = max(np.max(m + se) for (_, m, se), _, _, _ in series)
+ax.set_ylim(0.2, upper + 0.04 * (upper - 0.2))
 ax.tick_params(length=2, width=0.5, labelsize=7)
 for s in ('top', 'right'):
     ax.spines[s].set_visible(False)
 ax.grid(axis='y', color='#e6e5e1', lw=0.5)
-ax.legend(fontsize=6.5, frameon=False, loc='upper right')
-fig.tight_layout(pad=0.3)
+ax.legend(fontsize=6, frameon=False, loc='upper right',
+          handlelength=1.6, labelspacing=0.16, borderaxespad=0.25,
+          title='Personnel vehicle, 25 km/h, 10 dB both ways\n' + r'bands: $\pm$1 s.e. (32 runs)', title_fontsize=6)
+fig.subplots_adjust(left=0.14, right=0.985, top=0.98, bottom=0.24)
 fig.savefig(os.path.join(here, 'fig2_curves.pdf'))
 plt.close(fig)
 print('ok')
